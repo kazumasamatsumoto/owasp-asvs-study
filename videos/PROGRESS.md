@@ -2,6 +2,8 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 18 本、公開日の古い順）
+
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | SQL インジェクション | CWE-89 | labs/lab01 | sqlInjection | 予約済 | [rvmQNVNCDXw](https://youtu.be/rvmQNVNCDXw) | 4:08 | 2026-11-21 7:00 |
