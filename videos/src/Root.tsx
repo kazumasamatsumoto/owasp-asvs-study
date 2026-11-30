@@ -56,6 +56,12 @@ import rlDurations from './videos/rateLimit/durations.json';
 import { SCRIPT as ED } from './videos/errorDisclosure/script';
 import { SCENES as ED_SCENES } from './videos/errorDisclosure/Scenes';
 import edDurations from './videos/errorDisclosure/durations.json';
+import { SCRIPT as OPENREDIRECT } from './videos/openRedirect/script';
+import { SCENES as OPENREDIRECT_SCENES } from './videos/openRedirect/Scenes';
+import openRedirectDurations from './videos/openRedirect/durations.json';
+import { SCRIPT as HARDCODEDCREDENTIALS } from './videos/hardcodedCredentials/script';
+import { SCENES as HARDCODEDCREDENTIALS_SCENES } from './videos/hardcodedCredentials/Scenes';
+import hardcodedCredentialsDurations from './videos/hardcodedCredentials/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -83,6 +89,8 @@ const ci2 = makeVideo('codeInjection', CI2, CI2_SCENES, ci2Durations, { credit }
 const mauthn = makeVideo('missingAuthentication', MAUTHN, MAUTHN_SCENES, mauthnDurations, { credit });
 const rl = makeVideo('rateLimit', RL, RL_SCENES, rlDurations, { credit });
 const ed = makeVideo('errorDisclosure', ED, ED_SCENES, edDurations, { credit });
+const openRedirect = makeVideo('openRedirect', OPENREDIRECT, OPENREDIRECT_SCENES, openRedirectDurations, { credit });
+const hardcodedCredentials = makeVideo('hardcodedCredentials', HARDCODEDCREDENTIALS, HARDCODEDCREDENTIALS_SCENES, hardcodedCredentialsDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -105,5 +113,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MissingAuthentication" component={mauthn.Video} durationInFrames={mauthn.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="RateLimit" component={rl.Video} durationInFrames={rl.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ErrorDisclosure" component={ed.Video} durationInFrames={ed.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="OpenRedirect" component={openRedirect.Video} durationInFrames={openRedirect.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="HardcodedCredentials" component={hardcodedCredentials.Video} durationInFrames={hardcodedCredentials.frames} fps={FPS} width={1920} height={1080} />
   </>
 );

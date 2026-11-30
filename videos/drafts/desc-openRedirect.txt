@@ -1,0 +1,17 @@
+本物のお店でログインしただけなのに、そのままよそのサイトへ送られてしまう。オープンリダイレクトを、ホテルのドアマンの例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 オープンリダイレクトとは
+0:13 1. ホテルのドアマンで考える
+0:55 2. 実際に動かしてみる
+1:37 3. 実際に起きた事件（Oracle SSO CVE-2012-0518）
+2:04 4. 防ぐには（自分のサイトの中の道だけを許す）
+2:49 まとめ
+3:11 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab19_open_redirect のソースそのままです。お店とよそのサイトは作り物の名前で、実際の通信はしていません。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab19_open_redirect
+
+関連: CWE-601 ／ OWASP Top 10:2025 A01 Broken Access Control ／ ASVS V3.7.2
+CVSS は NVD の値（CVE-2012-0518: 4.7 AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N）。CISA の悪用確認リストに 2022-03-28 に追加されています。細かい手口は公表されていません。
+
+VOICEVOX:青山龍星

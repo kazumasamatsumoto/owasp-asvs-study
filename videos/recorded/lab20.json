@@ -1,0 +1,35 @@
+{
+  "exercise": {
+    "found": [
+      {
+        "line": 7,
+        "text": "ADMIN_PASSWORD = \"Shop-Admin-2024\""
+      }
+    ],
+    "leaked": "Shop-Admin-2024",
+    "tried": "Shop-Admin-2024",
+    "attacker": {
+      "A": true,
+      "B": true
+    },
+    "owner": {
+      "A": false,
+      "B": false
+    },
+    "quiz_empty_env": true
+  },
+  "solution": {
+    "found": [],
+    "leaked": null,
+    "tried": "Shop-Admin-2024",
+    "attacker": {
+      "A": false,
+      "B": false
+    },
+    "owner": {
+      "A": true,
+      "B": true
+    },
+    "quiz_empty_env": false
+  }
+}

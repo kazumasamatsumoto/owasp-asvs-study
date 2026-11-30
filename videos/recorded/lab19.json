@@ -1,0 +1,55 @@
+{
+  "site": "https://shop.example/login",
+  "exercise": {
+    "normal": {
+      "next": "/mypage",
+      "location": "/mypage",
+      "dest": "https://shop.example/mypage",
+      "host": "shop.example"
+    },
+    "absolute": {
+      "next": "https://evil.example/login",
+      "location": "https://evil.example/login",
+      "dest": "https://evil.example/login",
+      "host": "evil.example"
+    },
+    "scheme_relative": {
+      "next": "//evil.example/login",
+      "location": "//evil.example/login",
+      "dest": "https://evil.example/login",
+      "host": "evil.example"
+    },
+    "backslash": {
+      "next": "/\\evil.example",
+      "location": "/\\evil.example",
+      "dest": "https://evil.example",
+      "host": "evil.example"
+    }
+  },
+  "solution": {
+    "normal": {
+      "next": "/mypage",
+      "location": "/mypage",
+      "dest": "https://shop.example/mypage",
+      "host": "shop.example"
+    },
+    "absolute": {
+      "next": "https://evil.example/login",
+      "location": "/",
+      "dest": "https://shop.example/",
+      "host": "shop.example"
+    },
+    "scheme_relative": {
+      "next": "//evil.example/login",
+      "location": "/",
+      "dest": "https://shop.example/",
+      "host": "shop.example"
+    },
+    "backslash": {
+      "next": "/\\evil.example",
+      "location": "/",
+      "dest": "https://shop.example/",
+      "host": "shop.example"
+    }
+  }
+}
