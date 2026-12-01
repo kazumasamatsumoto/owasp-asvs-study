@@ -75,7 +75,7 @@ npx remotion ffmpeg -i out/X.mp4 -c:v libx264 -preset slow -b:v <kbps> -pass 2 -
   時刻はリストを座標でクリックせず、`role=option` の「7:00」「19:00」を文字で選ぶ。
 - チェックが「問題は検出されませんでした」になってから「スケジュールを設定」で保存する。
 - 再生リストに「Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）」を選ぶ（https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ 。並びは公開日の古い順なので、予約中のものも公開日の順に入る）。
-- 保存したら `PROGRESS.md` と `PUBLISH-SCHEDULE.json` に追記し、手元の書き出し（`out/<名前>.mp4`・`out/<名前>-upload.mp4`）と圧縮の途中ファイル（`out/*.log`・`out/*.mbtree`）はゴミ箱に移す（必要になったら書き出し直す）。
+- 保存したら `PROGRESS.md` と `PUBLISH-SCHEDULE.json` に追記し、手元の書き出し（`out/<名前>.mp4`・`out/<名前>-upload.mp4`）、圧縮の途中ファイル（`out/*.log`・`out/*.mbtree`）、声（`public/voice/<名前>/`）、書き出しのキャッシュと確認用の静止画（`out/bundle*`・`out/stills*`）はゴミ箱に移す。場面の長さは `src/videos/<名前>/durations.json` に残るので、作り直すときは声を作り直してから書き出す。
 
 ### ショート（縦型）
 
