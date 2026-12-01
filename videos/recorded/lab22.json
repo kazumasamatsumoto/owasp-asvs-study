@@ -1,0 +1,78 @@
+{
+  "forms": {
+    "normal": {
+      "name": "たろう",
+      "email": "taro@example.com"
+    },
+    "attack": {
+      "name": "たろう",
+      "email": "taro@example.com",
+      "role": "admin",
+      "points": 999999
+    },
+    "quiz": {
+      "name": "じろう",
+      "role": "admin"
+    }
+  },
+  "exercise": {
+    "normal": {
+      "ok": true,
+      "member": {
+        "name": "たろう",
+        "email": "taro@example.com",
+        "role": "member",
+        "points": 0
+      }
+    },
+    "attack": {
+      "ok": true,
+      "member": {
+        "name": "たろう",
+        "email": "taro@example.com",
+        "role": "admin",
+        "points": 999999
+      }
+    },
+    "quiz": {
+      "ok": true,
+      "member": {
+        "name": "じろう",
+        "email": "old@example.com",
+        "role": "admin",
+        "points": 0
+      }
+    }
+  },
+  "solution": {
+    "normal": {
+      "ok": true,
+      "member": {
+        "name": "たろう",
+        "email": "taro@example.com",
+        "role": "member",
+        "points": 0
+      }
+    },
+    "attack": {
+      "ok": false,
+      "error": "変えられない項目: points, role",
+      "member": {
+        "name": "たろう",
+        "email": "old@example.com",
+        "role": "member",
+        "points": 0
+      }
+    },
+    "quiz": {
+      "ok": false,
+      "error": "変えられない項目: role",
+      "member": {
+        "name": "たろう",
+        "email": "old@example.com",
+        "role": "member",
+        "points": 0
+      }
+    }
+  }
+}

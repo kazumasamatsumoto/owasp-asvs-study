@@ -18,5 +18,7 @@
   { "id": "dN8rdVZmxrY", "video": "rateLimit", "cwe": "CWE-307", "at": "2026-12-08T07:00:00+09:00" },
   { "id": "djATHLnygVE", "video": "errorDisclosure", "cwe": "CWE-209", "at": "2026-12-09T07:00:00+09:00" },
   { "id": "S-Keep9Roxs", "video": "openRedirect", "cwe": "CWE-601", "at": "2026-12-01T19:00:00+09:00" },
-  { "id": "Fb7Uju6_sXE", "video": "hardcodedCredentials", "cwe": "CWE-798", "at": "2026-12-02T19:00:00+09:00" }
+  { "id": "Fb7Uju6_sXE", "video": "hardcodedCredentials", "cwe": "CWE-798", "at": "2026-12-02T19:00:00+09:00" },
+  { "id": "wwInMj4NVBM", "video": "xxe", "cwe": "CWE-611", "at": "2026-12-03T19:00:00+09:00" },
+  { "id": "DwCTw3ZkSbU", "video": "massAssignment", "cwe": "CWE-915", "at": "2026-12-04T19:00:00+09:00" }
 ]

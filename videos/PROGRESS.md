@@ -26,8 +26,8 @@
 | 18 | エラーで内部情報が漏れる | CWE-209 | labs/lab18 | errorDisclosure | 予約済 | [djATHLnygVE](https://youtu.be/djATHLnygVE) | 4:19 | 2026-12-09 7:00 |
 | 19 | オープンリダイレクト | CWE-601 | labs/lab19 | openRedirect | 予約済 | [S-Keep9Roxs](https://youtu.be/S-Keep9Roxs) | 3:42 | 2026-12-01 19:00 |
 | 20 | パスワードや鍵をコードに書く | CWE-798 | labs/lab20 | hardcodedCredentials | 予約済 | [Fb7Uju6_sXE](https://youtu.be/Fb7Uju6_sXE) | 3:39 | 2026-12-02 19:00 |
-| 21 | XXE（XML の外部実体） | CWE-611 | — |  | 未 |  |  |  |
-| 22 | マスアサインメント（送った項目がそのまま保存される） | CWE-915 | — |  | 未 |  |  |  |
+| 21 | XXE（XML の外部実体） | CWE-611 | labs/lab21 | xxe | 予約済 | [wwInMj4NVBM](https://youtu.be/wwInMj4NVBM) | 3:44 | 2026-12-03 19:00 |
+| 22 | マスアサインメント（送った項目がそのまま保存される） | CWE-915 | labs/lab22 | massAssignment | 予約済 | [DwCTw3ZkSbU](https://youtu.be/DwCTw3ZkSbU) | 3:53 | 2026-12-04 19:00 |
 | 23 | 予測できる乱数（リセット用トークン） | CWE-330 | — |  | 未 |  |  |  |
 | 24 | 競合状態（クーポンの二重使用） | CWE-367 | — |  | 未 |  |  |  |
 | 25 | ReDoS（正規表現で止まる） | CWE-1333 | — |  | 未 |  |  |  |

@@ -1,0 +1,45 @@
+{
+  "sent": {
+    "normal": "<order><item>りんご 3 個</item><note>玄関に置いてください</note></order>",
+    "xxe": "<!DOCTYPE order [<!ENTITY x SYSTEM \"file:///srv/shop/config.ini\">]><order><item>りんご 3 個</item><note>&x;</note></order>"
+  },
+  "exercise": {
+    "normal": {
+      "ok": true,
+      "fields": {
+        "item": "りんご 3 個",
+        "note": "玄関に置いてください"
+      }
+    },
+    "xxe": {
+      "ok": true,
+      "fields": {
+        "item": "りんご 3 個",
+        "note": "db_password = shop-db-7731"
+      }
+    },
+    "bomb": {
+      "ok": true,
+      "len": 1000,
+      "error": null
+    }
+  },
+  "solution": {
+    "normal": {
+      "ok": true,
+      "fields": {
+        "item": "りんご 3 個",
+        "note": "玄関に置いてください"
+      }
+    },
+    "xxe": {
+      "ok": false,
+      "error": "DOCTYPE は受け付けない"
+    },
+    "bomb": {
+      "ok": false,
+      "len": 0,
+      "error": "DOCTYPE は受け付けない"
+    }
+  }
+}

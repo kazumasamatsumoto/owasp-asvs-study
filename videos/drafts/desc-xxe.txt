@@ -1,0 +1,17 @@
+ふつうの注文を送っただけで、返ってきた控えにサーバーの設定ファイルの中身が載ってしまう。XML の外部実体（XXE）の弱点を、注文用紙の「別紙」の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 XXE（XML の外部実体）とは
+0:17 1. 注文用紙の「別紙」で考える
+1:02 2. 実際に動かしてみる
+1:42 3. 実際に起きた事件（Zimbra CVE-2019-9670）
+2:08 4. 防ぐには（外部実体を切り、DOCTYPE は断る）
+2:45 まとめ
+3:08 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab21_xxe のソースそのままです。お店の設定ファイルとパスワードは作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab21_xxe
+
+関連: CWE-611 ／ OWASP Top 10:2025 A02 Security Misconfiguration ／ ASVS V1.5.1
+CVSS は NVD の値（CVE-2019-9670: 9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H）。CISA の悪用確認リストに 2022-01-10 に追加されています。
+
+VOICEVOX:青山龍星

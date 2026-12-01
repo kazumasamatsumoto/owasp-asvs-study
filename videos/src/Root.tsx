@@ -62,6 +62,12 @@ import openRedirectDurations from './videos/openRedirect/durations.json';
 import { SCRIPT as HARDCODEDCREDENTIALS } from './videos/hardcodedCredentials/script';
 import { SCENES as HARDCODEDCREDENTIALS_SCENES } from './videos/hardcodedCredentials/Scenes';
 import hardcodedCredentialsDurations from './videos/hardcodedCredentials/durations.json';
+import { SCRIPT as XXE } from './videos/xxe/script';
+import { SCENES as XXE_SCENES } from './videos/xxe/Scenes';
+import xxeDurations from './videos/xxe/durations.json';
+import { SCRIPT as MASSASSIGNMENT } from './videos/massAssignment/script';
+import { SCENES as MASSASSIGNMENT_SCENES } from './videos/massAssignment/Scenes';
+import massAssignmentDurations from './videos/massAssignment/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -91,6 +97,8 @@ const rl = makeVideo('rateLimit', RL, RL_SCENES, rlDurations, { credit });
 const ed = makeVideo('errorDisclosure', ED, ED_SCENES, edDurations, { credit });
 const openRedirect = makeVideo('openRedirect', OPENREDIRECT, OPENREDIRECT_SCENES, openRedirectDurations, { credit });
 const hardcodedCredentials = makeVideo('hardcodedCredentials', HARDCODEDCREDENTIALS, HARDCODEDCREDENTIALS_SCENES, hardcodedCredentialsDurations, { credit });
+const xxe = makeVideo('xxe', XXE, XXE_SCENES, xxeDurations, { credit });
+const massAssignment = makeVideo('massAssignment', MASSASSIGNMENT, MASSASSIGNMENT_SCENES, massAssignmentDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -115,5 +123,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ErrorDisclosure" component={ed.Video} durationInFrames={ed.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="OpenRedirect" component={openRedirect.Video} durationInFrames={openRedirect.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="HardcodedCredentials" component={hardcodedCredentials.Video} durationInFrames={hardcodedCredentials.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="Xxe" component={xxe.Video} durationInFrames={xxe.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="MassAssignment" component={massAssignment.Video} durationInFrames={massAssignment.frames} fps={FPS} width={1920} height={1080} />
   </>
 );

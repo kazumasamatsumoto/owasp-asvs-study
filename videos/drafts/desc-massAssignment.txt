@@ -1,0 +1,17 @@
+プロフィールの名前を直しただけのはずが、管理者になってポイントも増えている。送った項目がそのまま保存されるマスアサインメントの弱点を、会員の変更届の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 マスアサインメントとは
+0:17 1. 会員の変更届で考える
+1:01 2. 実際に動かしてみる
+1:41 3. 実際に起きた事件（Netmaker CVE-2023-32079）
+2:09 4. 防ぐには（変えてよい項目を画面ごとに決める）
+2:55 まとめ
+3:18 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab22_mass_assignment のソースそのままです。会員とメールアドレスは作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab22_mass_assignment
+
+関連: CWE-915 ／ OWASP Top 10:2025 A08 Software or Data Integrity Failures ／ ASVS V15.3.3
+CVSS は NVD の値（CVE-2023-32079: 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H）。
+
+VOICEVOX:青山龍星
