@@ -75,7 +75,7 @@ npx remotion ffmpeg -i out/X.mp4 -c:v libx264 -preset slow -b:v <kbps> -pass 2 -
   時刻はリストを座標でクリックせず、`role=option` の「7:00」「19:00」を文字で選ぶ。
 - チェックが「問題は検出されませんでした」になってから「スケジュールを設定」で保存する。
 - 再生リストに「Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）」を選ぶ（https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ 。並びは公開日の古い順なので、予約中のものも公開日の順に入る）。
-- 保存したら `PROGRESS.md` と `PUBLISH-SCHEDULE.json` に追記する。
+- 保存したら `PROGRESS.md` と `PUBLISH-SCHEDULE.json` に追記し、手元の書き出し（`out/<名前>.mp4`・`out/<名前>-upload.mp4`）と圧縮の途中ファイル（`out/*.log`・`out/*.mbtree`）はゴミ箱に移す（必要になったら書き出し直す）。
 
 ### ショート（縦型）
 
@@ -103,6 +103,10 @@ YouTube Studio の「クリップとショート動画」は横の動画の中�
   （12/2〜12/9 は 7:00 が埋まっているので、19:00 から埋まっていく。）
 - **毎日の自動作成**：1 回の実行で、いちばん早い空きから 2 本作る。いちばん早い空きが 3 日以上先なら、作らずに終わる。
   PROGRESS.md に「未」の行が無ければ、CWE Top 25 や Web で重要な CWE から次のテーマを足してから作る。
+- **自動作成の仕組み**：[automation/daily.sh](automation/daily.sh) を launchd（[automation/com.owaps.security-videos.plist](automation/com.owaps.security-videos.plist)）が毎日 0:15 に呼び、`claude -p` を 1 本ずつ 2 回動かす。
+  ログインは無人実行用の鍵（`claude setup-token` で作り、リポジトリの外の `~/.config/claude-unattended/oauth-token` に置いたもの）を使う。ログは `~/Library/Logs/owaps-security-videos/`。
+  入れるとき：`cp automation/com.owaps.security-videos.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.owaps.security-videos.plist`
+  止めるとき：`launchctl bootout gui/$(id -u)/com.owaps.security-videos`
 
 ## 台本の下書き
 

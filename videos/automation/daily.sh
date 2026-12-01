@@ -1,0 +1,37 @@
+#!/bin/zsh
+# セキュリティ解説動画の毎日の自動作成。launchd（com.owaps.security-videos）から毎日 0:15 に呼ばれる。
+# 1 回の実行で、予約の空きに 1 本ずつ、最大 2 本（MAKE_COUNT）作って YouTube に予約投稿する。
+# 手順の中身は videos/README.md。ここではそれを読ませて、Claude Code を非対話で動かすだけ。
+set -u
+REPO="$HOME/coding/owaps"
+LOG_DIR="$HOME/Library/Logs/owaps-security-videos"
+mkdir -p "$LOG_DIR"
+export PATH="$HOME/.local/bin:$HOME/.volta/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+cd "$REPO" || exit 1
+# 無人実行用のログイン（claude setup-token で作った鍵）。リポジトリの外に置き、中身は表示しない
+TOKEN_FILE="$HOME/.config/claude-unattended/oauth-token"
+if [ -r "$TOKEN_FILE" ]; then
+  export CLAUDE_CODE_OAUTH_TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
+fi
+LOG="$LOG_DIR/$(date +%Y%m%d).log"
+LOCK="$LOG_DIR/.lock"
+mkdir "$LOCK" 2>/dev/null || { echo "--- $(date) 別の実行中なので飛ばす" >>"$LOG"; exit 0; }
+trap 'rmdir "$LOCK" 2>/dev/null' EXIT
+
+MAKE_COUNT=${MAKE_COUNT:-2}
+for n in $(seq 1 "$MAKE_COUNT"); do
+  echo "--- make $n/$MAKE_COUNT $(date)" >>"$LOG"
+  PROMPT="セキュリティ解説動画の毎日の回です（ユーザーの依頼「Angularとセキュリティを毎日1本ずつ学ぶ感じでお願いします。」2026-11-21、「1日2本にしてくれる？」2026-12-01）。videos/README.md の手順と「守ること」に従って、1 本作って YouTube に予約投稿してください（この実行の $n 本目）。
+1. README の「予約の空き」で、いちばん早い空き枠（毎日 7:00 と 19:00、今から 6 時間以上先で videos/PUBLISH-SCHEDULE.json に無いもの）を 1 つ選ぶ。いちばん早い空きが 3 日以上先なら、作らずに「空きが先なので作らない」とだけ報告して終える。テーマは videos/PROGRESS.md で「状態」が「未」の行を上から使う（無ければ Web で重要な CWE を足す）。作りかけ（src/videos に場面があるのに予約済でない行）があれば先に仕上げる。
+2. 対応する labs/ を手元で動かして記録を録り（recorded/labNN.json）、画面のコードは切り出しスクリプトで作って verify-code.mjs で「すべて一致」を確かめる。Lab が無い行は、脆弱版と修正版とテストを足してから作る。
+3. 例えを 1 つ決め、台本→声（VOICEVOX が http://127.0.0.1:50021 で動いていなければ、作らずに理由を報告して終える。エンジンを止めたり 2 つ目を起動したりしない）→場面→静止画を目で見て崩れを直す→書き出し→10MB 未満に圧縮。CVE の CVSS は NVD の API で確かめた値だけを使う。
+4. Claude in Chrome で README の Studio の URL から上げ、選んだ枠の日時（GMT+0900）で予約し、再生リスト「Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）」に入れる。Chrome に別の studio.youtube.com のアップロード画面のタブ（別のシリーズのアップロード中）があれば、触らずに数分待ってから進める。「このページを表示する権限がありません」になったら README の手順で school.angular.ai のアカウントの「のんかろりー2」に切り替える（パスワードを求められたら入れずに報告して終える）。チェックが「問題は検出されませんでした」になってから保存し、自分で開いたタブは閉じる。
+5. 保存できたら、その動画の書き出し（videos/out/<名前>.mp4 と <名前>-upload.mp4）と圧縮の途中ファイル（out/*.log, out/*.mbtree）をゴミ箱（trash コマンド）に移す。
+6. PROGRESS.md と PUBLISH-SCHEDULE.json を更新し、コミットして push（push はユーザーが許可済み）。PR は出さない。
+7. 別のセッション（Angular・Rust の動画）のリポジトリ・作業フォルダ・Chrome のタブには触らない。不具合や判断に迷うことがあったら、無理に進めず止めて報告に書く。
+8. 最後に日本語で短く報告（タイトル・URL・公開日時・長さ・気づいた問題）。"
+  claude -p "$PROMPT" --permission-mode auto --chrome --model opus >>"$LOG" 2>&1 || break
+  # 空きが先で作らなかったときは 2 本目も作らない
+  tail -n 20 "$LOG" | grep -q '空きが先' && break
+done
+echo "--- exit $(date)" >>"$LOG"
