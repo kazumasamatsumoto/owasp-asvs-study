@@ -1,4 +1,6 @@
-import { Composition } from 'remotion';
+import { Composition, Still } from 'remotion';
+import { Thumbnail } from './parts/Thumbnail';
+import { THUMBS } from './thumbs';
 import { makeVideo } from './makeVideo';
 import { makeShort, SHORT_H, SHORT_W } from './makeShort';
 import { FPS } from './theme';
@@ -68,6 +70,9 @@ import xxeDurations from './videos/xxe/durations.json';
 import { SCRIPT as MASSASSIGNMENT } from './videos/massAssignment/script';
 import { SCENES as MASSASSIGNMENT_SCENES } from './videos/massAssignment/Scenes';
 import massAssignmentDurations from './videos/massAssignment/durations.json';
+import { SCRIPT as PREDICTABLERANDOM } from './videos/predictableRandom/script';
+import { SCENES as PREDICTABLERANDOM_SCENES } from './videos/predictableRandom/Scenes';
+import predictableRandomDurations from './videos/predictableRandom/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -99,6 +104,7 @@ const openRedirect = makeVideo('openRedirect', OPENREDIRECT, OPENREDIRECT_SCENES
 const hardcodedCredentials = makeVideo('hardcodedCredentials', HARDCODEDCREDENTIALS, HARDCODEDCREDENTIALS_SCENES, hardcodedCredentialsDurations, { credit });
 const xxe = makeVideo('xxe', XXE, XXE_SCENES, xxeDurations, { credit });
 const massAssignment = makeVideo('massAssignment', MASSASSIGNMENT, MASSASSIGNMENT_SCENES, massAssignmentDurations, { credit });
+const predictableRandom = makeVideo('predictableRandom', PREDICTABLERANDOM, PREDICTABLERANDOM_SCENES, predictableRandomDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -125,5 +131,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="HardcodedCredentials" component={hardcodedCredentials.Video} durationInFrames={hardcodedCredentials.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Xxe" component={xxe.Video} durationInFrames={xxe.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="MassAssignment" component={massAssignment.Video} durationInFrames={massAssignment.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="PredictableRandom" component={predictableRandom.Video} durationInFrames={predictableRandom.frames} fps={FPS} width={1920} height={1080} />
+    {Object.entries(THUMBS).map(([id, thumb]) => (
+      <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
+    ))}
   </>
 );

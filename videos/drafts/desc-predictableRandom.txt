@@ -1,0 +1,17 @@
+パスワードを忘れたときに届くリセット用のトークンが、受け付けた時刻から作られていたら、他人でも当てられてしまう。予測できる乱数の弱点を、コインロッカーの暗証番号の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 予測できる乱数とは
+0:14 1. コインロッカーの暗証番号で考える
+1:04 2. 実際に動かしてみる（29 回目で当たる）
+1:53 3. 実際に起きた事件（Anuko Time Tracker CVE-2021-21352）
+2:22 4. 防ぐには（secrets で 256 ビットのトークン）
+3:03 まとめ
+3:27 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab23_predictable_random のソースそのままです。会員・メールアドレス・時刻は作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab23_predictable_random
+
+関連: CWE-330 ／ OWASP Top 10:2025 A04 Cryptographic Failures ／ ASVS V11.5.1
+CVSS は NVD の値（CVE-2021-21352: 9.1 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N）。
+
+VOICEVOX:青山龍星

@@ -1,0 +1,72 @@
+{
+  "requestedAt": "10:00:00",
+  "attackerClock": "10:00:02",
+  "window": 30,
+  "exercise": {
+    "mail": "f0158b9dd783753e",
+    "tries": 29,
+    "first": [
+      {
+        "n": 1,
+        "seed": "09:59:32",
+        "token": "1c077850d7ab43af",
+        "result": null
+      },
+      {
+        "n": 2,
+        "seed": "09:59:33",
+        "token": "64e263d4a5d72f85",
+        "result": null
+      },
+      {
+        "n": 3,
+        "seed": "09:59:34",
+        "token": "e9840c858bc9d9af",
+        "result": null
+      }
+    ],
+    "hit": {
+      "n": 29,
+      "seed": "10:00:00",
+      "token": "f0158b9dd783753e",
+      "result": "hanako@example.com"
+    },
+    "owner": null,
+    "quiz": {
+      "hanako": "f0158b9dd783753e",
+      "jiro": "f0158b9dd783753e",
+      "same": true
+    }
+  },
+  "solution": {
+    "mail": "hKDP7o9Mj2iPjarIANGfq-kwlANjzsBBvEKT1xtiDtQ",
+    "tries": 61,
+    "first": [
+      {
+        "n": 1,
+        "seed": "09:59:32",
+        "token": "1c077850d7ab43af",
+        "result": null
+      },
+      {
+        "n": 2,
+        "seed": "09:59:33",
+        "token": "64e263d4a5d72f85",
+        "result": null
+      },
+      {
+        "n": 3,
+        "seed": "09:59:34",
+        "token": "e9840c858bc9d9af",
+        "result": null
+      }
+    ],
+    "hit": null,
+    "owner": "hanako@example.com",
+    "quiz": {
+      "hanako": "w0YeWkYAyGptY8aRm4akt5usnAmCbvPFzXLOD9BN2IQ",
+      "jiro": "GHtoIib0Qf82ocKGuuHVwKBA2tmCtQh_MremXaQSmUs",
+      "same": false
+    }
+  }
+}

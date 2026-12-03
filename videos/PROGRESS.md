@@ -28,7 +28,7 @@
 | 20 | パスワードや鍵をコードに書く | CWE-798 | labs/lab20 | hardcodedCredentials | 予約済 | [Fb7Uju6_sXE](https://youtu.be/Fb7Uju6_sXE) | 3:39 | 2026-12-02 19:00 |
 | 21 | XXE（XML の外部実体） | CWE-611 | labs/lab21 | xxe | 予約済 | [wwInMj4NVBM](https://youtu.be/wwInMj4NVBM) | 3:44 | 2026-12-03 19:00 |
 | 22 | マスアサインメント（送った項目がそのまま保存される） | CWE-915 | labs/lab22 | massAssignment | 予約済 | [DwCTw3ZkSbU](https://youtu.be/DwCTw3ZkSbU) | 3:53 | 2026-12-04 19:00 |
-| 23 | 予測できる乱数（リセット用トークン） | CWE-330 | — |  | 未 |  |  |  |
+| 23 | 予測できる乱数（リセット用トークン） | CWE-330 | labs/lab23 | predictableRandom | 予約済 | [sIxkJNWsKD4](https://youtu.be/sIxkJNWsKD4) | 4:03 | 2026-12-05 19:00 |
 | 24 | 【事件編】Log4Shell（ログに書いた文字で乗っ取られる） | CWE-917（CVE-2021-44228） | — |  | 未 |  |  |  |
 | 25 | 【診断編】脆弱性診断とペネトレーションテストは何が違う | — | — |  | 未 |  |  |  |
 | 26 | 競合状態（クーポンの二重使用） | CWE-367 | — |  | 未 |  |  |  |
