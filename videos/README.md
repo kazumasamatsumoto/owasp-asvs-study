@@ -105,6 +105,13 @@ npx remotion ffmpeg -i out/X.mp4 -c:v libx264 -preset slow -b:v <kbps> -pass 2 -
 - 再生リストに「Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）」を選ぶ（https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ 。並びは公開日の古い順なので、予約中のものも公開日の順に入る）。
 - 保存したら `PROGRESS.md` と `PUBLISH-SCHEDULE.json` に追記し、手元の書き出し（`out/<名前>.mp4`・`out/<名前>-upload.mp4`）、圧縮の途中ファイル（`out/*.log`・`out/*.mbtree`）、声（`public/voice/<名前>/`）、書き出しのキャッシュと確認用の静止画（`out/bundle*`・`out/stills*`）はゴミ箱に移す。場面の長さは `src/videos/<名前>/durations.json` に残るので、作り直すときは声を作り直してから書き出す。
 
+### サムネイル
+
+- `src/thumbs.ts` に 1 行足す（`cwe`・`title`（1 行 7 文字ほどで `\n` で折る）・`hook`（何が起きるかを 10 文字ほど）・`glyph`（攻撃の決め手の文字。隣の回と変える）・`tags`（2〜4 個））。部品は `src/parts/Thumbnail.tsx`（1280×720。Rust の回と見分けるため赤と水色）。
+- `npx remotion still thumb-<名前> out/thumbs/<名前>.png --log=error` で書き出し、画像を目で見てはみ出し・重なりが無いか確かめる。画像の中には `<` `>` を書いてよい。
+- 予約を保存した後、`https://studio.youtube.com/video/<ID>/edit` を開き、`find` で「file-input (hidden)」を探して `file_upload` で PNG を渡す（ボタンは押さない。OS のダイアログが開く）。4 秒ほど待って右上の「保存」を押し、左上の小さいサムネイルが変わったのを確かめる。
+- `out/thumbs/<名前>.png` も、ほかの書き出しと一緒にゴミ箱に移す。
+
 ### ショート（縦型）
 
 ※ 2026-11-29 にユーザーが「ショート動画はいい」としたので、今は作らない（下は作り方の控え）。
