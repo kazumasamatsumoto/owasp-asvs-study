@@ -94,6 +94,9 @@ import redosDurations from './videos/redos/durations.json';
 import { SCRIPT as HEARTBLEED } from './videos/heartbleed/script';
 import { SCENES as HEARTBLEED_SCENES } from './videos/heartbleed/Scenes';
 import heartbleedDurations from './videos/heartbleed/durations.json';
+import { SCRIPT as AUTOSCANNER } from './videos/autoScanner/script';
+import { SCENES as AUTOSCANNER_SCENES } from './videos/autoScanner/Scenes';
+import autoScannerDurations from './videos/autoScanner/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -133,6 +136,7 @@ const moveit = makeVideo('moveit', MOVEIT, MOVEIT_SCENES, moveitDurations, { cre
 const webAssessmentDay = makeVideo('webAssessmentDay', WEBASSESSMENTDAY, WEBASSESSMENTDAY_SCENES, webAssessmentDayDurations, { credit });
 const redos = makeVideo('redos', REDOS, REDOS_SCENES, redosDurations, { credit });
 const heartbleed = makeVideo('heartbleed', HEARTBLEED, HEARTBLEED_SCENES, heartbleedDurations, { credit });
+const autoScanner = makeVideo('autoScanner', AUTOSCANNER, AUTOSCANNER_SCENES, autoScannerDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -167,6 +171,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="WebAssessmentDay" component={webAssessmentDay.Video} durationInFrames={webAssessmentDay.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Redos" component={redos.Video} durationInFrames={redos.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Heartbleed" component={heartbleed.Video} durationInFrames={heartbleed.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="AutoScanner" component={autoScanner.Video} durationInFrames={autoScanner.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

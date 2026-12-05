@@ -32,4 +32,5 @@ export const THUMBS: Record<string, Thumb> = {
   webAssessmentDay: { cwe: '診断編', title: 'Web診断\nの1日', hook: 'ヒアリングから報告まで', glyph: 'scope', tags: ['範囲', '報告書', '再診断'] },
   redos: { cwe: 'CWE-1333', title: 'ReDoS', hook: '27文字で2.5秒止まる', glyph: '(a+ ?)*', tags: ['正規表現', 'バックトラック', 'DoS'] },
   heartbleed: { cwe: 'CVE-2014-0160', title: 'Heartbleed', hook: '4文字送って60バイト', glyph: 'len=60', tags: ['事件編', 'OpenSSL', 'CVSS 7.5'] },
+  autoScanner: { cwe: '診断編', title: '自動\nスキャナ', hook: '管理画面に0回', glyph: '/admin', tags: ['巡回', '警告3件', '見逃し'] },
 };

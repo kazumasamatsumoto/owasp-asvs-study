@@ -28,5 +28,6 @@
   { "id": "jeCAeAzMvFE", "video": "moveit", "cwe": "CWE-89", "at": "2026-12-09T19:00:00+09:00" },
   { "id": "9knG3-K7bG8", "video": "webAssessmentDay", "cwe": "—", "at": "2026-12-10T07:00:00+09:00" },
   { "id": "Su8h4d7mdpQ", "video": "redos", "cwe": "CWE-1333", "at": "2026-12-10T19:00:00+09:00" },
-  { "id": "UhGuWuOMMUE", "video": "heartbleed", "cwe": "CWE-125", "at": "2026-12-11T07:00:00+09:00" }
+  { "id": "UhGuWuOMMUE", "video": "heartbleed", "cwe": "CWE-125", "at": "2026-12-11T07:00:00+09:00" },
+  { "id": "ETRxvjmUHf4", "video": "autoScanner", "cwe": "—", "at": "2026-12-11T19:00:00+09:00" }
 ]

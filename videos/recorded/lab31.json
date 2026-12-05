@@ -1,0 +1,187 @@
+{
+  "user": "alice",
+  "exercise": {
+    "urls": [
+      "/",
+      "/search?q=cat",
+      "/post?id=1"
+    ],
+    "alerts": [
+      [
+        "高",
+        "CWE-79",
+        "入力がそのまま HTML に出る",
+        "/search?q=",
+        "<i>zap</i>"
+      ],
+      [
+        "高",
+        "CWE-89",
+        "SQL のエラーが返る",
+        "/post?id=",
+        "'"
+      ],
+      [
+        "中",
+        "CWE-693",
+        "CSP ヘッダがない",
+        "3 ページ",
+        "—"
+      ]
+    ],
+    "requests": 10,
+    "log": {
+      "/": 2,
+      "/search": 4,
+      "/post": 4,
+      "/admin": 0
+    },
+    "replies": {
+      "search": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "<p><i>zap</i> の検索結果</p>"
+      ],
+      "sql": [
+        500,
+        {
+          "Content-Type": "text/html"
+        },
+        "エラー: OperationalError('unrecognized token: \"\\'\"')"
+      ],
+      "draft": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "<h1>まだ秘密の新商品</h1>"
+      ],
+      "admin": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "管理画面：全員のパスワードを初期化する"
+      ]
+    }
+  },
+  "solution": {
+    "urls": [
+      "/",
+      "/search?q=cat",
+      "/post?id=1"
+    ],
+    "alerts": [],
+    "requests": 10,
+    "log": {
+      "/": 2,
+      "/search": 4,
+      "/post": 4,
+      "/admin": 0
+    },
+    "replies": {
+      "search": [
+        200,
+        {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'none'"
+        },
+        "<p>&lt;i&gt;zap&lt;/i&gt; の検索結果</p>"
+      ],
+      "sql": [
+        404,
+        {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'none'"
+        },
+        "ありません"
+      ],
+      "draft": [
+        404,
+        {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'none'"
+        },
+        "ありません"
+      ],
+      "admin": [
+        403,
+        {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'none'"
+        },
+        "権限がありません"
+      ]
+    }
+  },
+  "linked": {
+    "urls": [
+      "/",
+      "/search?q=cat",
+      "/post?id=1",
+      "/admin"
+    ],
+    "alerts": [
+      [
+        "高",
+        "CWE-79",
+        "入力がそのまま HTML に出る",
+        "/search?q=",
+        "<i>zap</i>"
+      ],
+      [
+        "高",
+        "CWE-89",
+        "SQL のエラーが返る",
+        "/post?id=",
+        "'"
+      ],
+      [
+        "中",
+        "CWE-693",
+        "CSP ヘッダがない",
+        "4 ページ",
+        "—"
+      ]
+    ],
+    "requests": 12,
+    "log": {
+      "/": 2,
+      "/search": 4,
+      "/post": 4,
+      "/admin": 2
+    },
+    "replies": {
+      "search": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "<p><i>zap</i> の検索結果</p>"
+      ],
+      "sql": [
+        500,
+        {
+          "Content-Type": "text/html"
+        },
+        "エラー: OperationalError('unrecognized token: \"\\'\"')"
+      ],
+      "draft": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "<h1>まだ秘密の新商品</h1>"
+      ],
+      "admin": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "管理画面：全員のパスワードを初期化する"
+      ]
+    }
+  }
+}
