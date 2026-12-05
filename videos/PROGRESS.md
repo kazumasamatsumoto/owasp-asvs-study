@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 28 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 30 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@
 | 27 | 【事件編】MOVEit Transfer（ファイル転送の SQL インジェクション） | CWE-89（CVE-2023-34362） | labs/lab27 | moveit | 予約済 | [jeCAeAzMvFE](https://youtu.be/jeCAeAzMvFE) | 4:42 | 2026-12-09 19:00 |
 | 28 | 【診断編】Web アプリ診断の 1 日（ヒアリングから報告まで） | —（CWE-79・639・209・693 を例に） | labs/lab28 | webAssessmentDay | 予約済 | [9knG3-K7bG8](https://youtu.be/9knG3-K7bG8) | 4:59 | 2026-12-10 7:00 |
 | 29 | ReDoS（正規表現で止まる） | CWE-1333 | labs/lab29 | redos | 予約済 | [Su8h4d7mdpQ](https://youtu.be/Su8h4d7mdpQ) | 4:44 | 2026-12-10 19:00 |
-| 30 | 【事件編】Heartbleed（言われた長さだけメモリを返す） | CWE-125（CVE-2014-0160） | — |  | 未 |  |  |  |
+| 30 | 【事件編】Heartbleed（言われた長さだけメモリを返す） | CWE-125（CVE-2014-0160） | labs/lab30 | heartbleed | 予約済 | [UhGuWuOMMUE](https://youtu.be/UhGuWuOMMUE) | 5:12 | 2026-12-11 7:00 |
 | 31 | 【診断編】自動スキャナで手元のラボを診てみる（OWASP ZAP） | — | — |  | 未 |  |  |  |
 | 32 | プロトタイプ汚染 | CWE-1321 | — |  | 未 |  |  |  |
 | 33 | 【事件編】Apache Struts と Equifax（ヘッダの式が実行される） | CWE-20（CVE-2017-5638） | — |  | 未 |  |  |  |

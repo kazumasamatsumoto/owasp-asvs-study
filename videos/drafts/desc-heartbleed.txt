@@ -1,0 +1,17 @@
+2014 年に見つかった Heartbleed（CVE-2014-0160）は、暗号通信のライブラリ OpenSSL のハートビート（生存確認）で、相手が書いてきた長さを確かめずにメモリを読んで返し、サーバーのメモリの中身が漏れた脆弱性です。何が起きたかを NVD と OpenSSL の告知で確かめ、電話の復唱係の例えと、同じ仕組みだけを持つ手元の小さなハートビートを実際に動かした記録で解説します。
+
+0:00 Heartbleed とは
+0:18 1. どんなソフトで、何が起きたか（NVD の CVSS 7.5）
+1:19 2. 電話の復唱係で考える
+2:11 3. 手元で再現する（4 文字送って長さ 60 で、ほかの人のセッションが漏れる）
+3:20 4. どう直すか（届いた長さと比べる・修正版に更新）
+4:09 まとめ
+4:37 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab30_heartbeat_overread のソースそのままです。本物の OpenSSL や攻撃コードは使っていません。メモリは Python の bytearray（96 バイト）で、セッション・名前・パスワードは作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab30_heartbeat_overread
+
+関連: CVE-2014-0160 ／ CWE-125 ／ OWASP Top 10:2025 A03 Software Supply Chain Failures ／ ASVS V1.4.1・V15.2.1
+CVSS は NVD の値（CVE-2014-0160: 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N）。弱点があったのは OpenSSL 1.0.1 から 1.0.1f で、1.0.1g で修正（OpenSSL Security Advisory 2014-04-07）。CISA の Known Exploited Vulnerabilities に 2022-05-04 追加。
+
+VOICEVOX:青山龍星

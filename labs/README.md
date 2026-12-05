@@ -52,5 +52,6 @@ python3 labs/run.py --solution   # 模範解答がテストを通ることの確
 | [27](lab27_file_transfer_sqli/) | ファイル転送の SQL インジェクション（MOVEit Transfer の仕組み） | V1.2.4, V15.2.1 | V1 / V15 |
 | [28](lab28_web_assessment_day/) | Web アプリ診断の 1 日（範囲を決める・洗い出す・調べる・報告・再診断） | V1.2.1, V3.4.3, V8.2.2, V16.5.1 | V1 / V3 / V8 / V16 |
 | [29](lab29_redos/) | ReDoS（くり返しの中のくり返しで、正規表現が止まる） | V1.3.12 | V1 |
+| [30](lab30_heartbeat_overread/) | 言われた長さだけメモリを返す（Heartbleed の仕組み） | V1.4.1, V15.2.1 | V1 / V15 |
 
 > ⚠️ これらは学習用の最小実装です。本番では実績あるフレームワーク・ライブラリの機能を使ってください。

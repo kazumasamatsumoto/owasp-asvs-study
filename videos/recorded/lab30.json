@@ -1,0 +1,58 @@
+{
+  "secrets": "session=7f3a9c21;user=sato;pw=fake-pass-42;",
+  "cases": {
+    "normal": {
+      "payload": "BIRD",
+      "length": 4
+    },
+    "leak": {
+      "payload": "BIRD",
+      "length": 60
+    },
+    "max": {
+      "payload": "A",
+      "length": 65535
+    },
+    "quiz": {
+      "payload": "HI",
+      "length": 30
+    }
+  },
+  "memory": "................session=7f3a9c21;user=sato;pw=fake-pass-42;.....................................",
+  "exercise": {
+    "normal": {
+      "bytes": 4,
+      "text": "BIRD"
+    },
+    "leak": {
+      "bytes": 60,
+      "text": "BIRD............session=7f3a9c21;user=sato;pw=fake-pass-42;."
+    },
+    "max": {
+      "bytes": 96,
+      "text": "A...............session=7f3a9c21;user=sato;pw=fake-pass-42;....................................."
+    },
+    "quiz": {
+      "bytes": 30,
+      "text": "HI..............session=7f3a9c"
+    }
+  },
+  "solution": {
+    "normal": {
+      "bytes": 4,
+      "text": "BIRD"
+    },
+    "leak": {
+      "bytes": 0,
+      "text": ""
+    },
+    "max": {
+      "bytes": 0,
+      "text": ""
+    },
+    "quiz": {
+      "bytes": 0,
+      "text": ""
+    }
+  }
+}
