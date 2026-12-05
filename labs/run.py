@@ -33,9 +33,14 @@ def main() -> int:
         suite = unittest.defaultTestLoader.discover(str(d), pattern="test_*.py", top_level_dir=str(d))
         result = unittest.TextTestRunner(verbosity=1).run(suite)
         total_ok &= result.wasSuccessful()
-        sys.path.remove(str(d)) if str(d) in sys.path else None
-        for mod in ("exercise", "solution", "test_lab", "_target"):
-            sys.modules.pop(mod, None)
+        # 次の演習に持ち越さない：この演習のフォルダから読んだモジュールをすべて外す。
+        # （checks.py のような同じ名前の補助ファイルが複数の演習にあると、前の演習のものが使われてしまう）
+        while str(d) in sys.path:
+            sys.path.remove(str(d))
+        for name, mod in list(sys.modules.items()):
+            f = getattr(mod, "__file__", None)
+            if name in ("exercise", "solution", "test_lab", "_target") or (f and Path(f).resolve().is_relative_to(d)):
+                sys.modules.pop(name, None)
     print("\n✅ すべて合格" if total_ok else "\n❌ 失敗したテストがあります")
     return 0 if total_ok else 1
 

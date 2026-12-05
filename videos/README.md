@@ -92,6 +92,7 @@ npx remotion ffmpeg -i out/X.mp4 -c:v libx264 -preset slow -b:v <kbps> -pass 2 -
 - CVE の CVSS や CWE は NVD で確かめた値を使う。
 - 1 本で完結させる（「前回の」「次回の」と言わない。クイズの答えも同じ動画で出す）。
 - 画面・字幕に個人のパスやメールアドレスを出さない。
+- Lab を足したら、push の前に `python3 labs/run.py --solution` を**全部の Lab で**動かして「すべて合格」を確かめる（その Lab だけだと、ほかの Lab との食い違いに気づかない。GitHub Actions はこれを動かす）。
 
 ### YouTube へのアップロード
 
