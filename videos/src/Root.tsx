@@ -73,6 +73,9 @@ import massAssignmentDurations from './videos/massAssignment/durations.json';
 import { SCRIPT as PREDICTABLERANDOM } from './videos/predictableRandom/script';
 import { SCENES as PREDICTABLERANDOM_SCENES } from './videos/predictableRandom/Scenes';
 import predictableRandomDurations from './videos/predictableRandom/durations.json';
+import { SCRIPT as LOG4SHELL } from './videos/log4shell/script';
+import { SCENES as LOG4SHELL_SCENES } from './videos/log4shell/Scenes';
+import log4shellDurations from './videos/log4shell/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -105,6 +108,7 @@ const hardcodedCredentials = makeVideo('hardcodedCredentials', HARDCODEDCREDENTI
 const xxe = makeVideo('xxe', XXE, XXE_SCENES, xxeDurations, { credit });
 const massAssignment = makeVideo('massAssignment', MASSASSIGNMENT, MASSASSIGNMENT_SCENES, massAssignmentDurations, { credit });
 const predictableRandom = makeVideo('predictableRandom', PREDICTABLERANDOM, PREDICTABLERANDOM_SCENES, predictableRandomDurations, { credit });
+const log4shell = makeVideo('log4shell', LOG4SHELL, LOG4SHELL_SCENES, log4shellDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -132,6 +136,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Xxe" component={xxe.Video} durationInFrames={xxe.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="MassAssignment" component={massAssignment.Video} durationInFrames={massAssignment.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PredictableRandom" component={predictableRandom.Video} durationInFrames={predictableRandom.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="Log4shell" component={log4shell.Video} durationInFrames={log4shell.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

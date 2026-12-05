@@ -1,0 +1,17 @@
+2021 年に見つかった Log4Shell（CVE-2021-44228）は、ログに書くだけの文字の中の命令を、ログの部品が実行してしまった事件です。何が起きたかを NVD の情報で確かめ、ホテルの宿泊名簿の例えと、同じ仕組みだけを持つ手元の小さなロガーを実際に動かした記録で解説します。
+
+0:00 Log4Shell とは
+0:16 1. どんなソフトで、何が起きたか（NVD の CVSS 10.0）
+0:59 2. ホテルの宿泊名簿で考える
+1:45 3. 手元で再現する（ブラウザの名前 1 行でプログラムが動く）
+2:53 4. どう直されたか（ただの文字として書く・修正版に更新）
+3:45 まとめ
+4:16 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab24_log_lookup のソースそのままです。本物の Log4j や攻撃コードは使っていません。外のサーバーは偽物の関数で、本物の通信はしていません。パスワードは作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab24_log_lookup
+
+関連: CVE-2021-44228 ／ CWE-917 ／ OWASP Top 10:2025 A05 Injection・A03 Software Supply Chain Failures ／ ASVS V16.4.1・V15.2.1
+CVSS は NVD の値（CVE-2021-44228: 10.0 AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H）。CISA の Known Exploited Vulnerabilities に 2021-12-10 追加。
+
+VOICEVOX:青山龍星

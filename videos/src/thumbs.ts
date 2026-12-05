@@ -25,4 +25,5 @@ export const THUMBS: Record<string, Thumb> = {
   xxe: { cwe: 'CWE-611', title: 'XXE', hook: 'ファイルが返ってくる', glyph: '<!ENTITY', tags: ['DOCTYPE', 'SYSTEM', 'file://'] },
   massAssignment: { cwe: 'CWE-915', title: 'マス\nアサインメント', hook: '名前を直して管理者に', glyph: 'role=admin', tags: ['role', 'points', '許可リスト'] },
   predictableRandom: { cwe: 'CWE-330', title: '予測できる\n乱数', hook: 'リセット用URLが当たる', glyph: 'seed(time)', tags: ['random', 'time()', 'secrets'] },
+  log4shell: { cwe: 'CVE-2021-44228', title: 'Log4\nShell', hook: 'ログの1行で乗っ取り', glyph: '${jndi:', tags: ['事件編', 'Log4j', 'CVSS 10.0'] },
 };
