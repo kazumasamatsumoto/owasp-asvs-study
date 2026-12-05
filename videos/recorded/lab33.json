@@ -1,0 +1,58 @@
+{
+  "env": {
+    "DB_PASSWORD": "fake-db-pass"
+  },
+  "cases": {
+    "normal": "multipart/form-data; boundary=x",
+    "wrong": "text/plain",
+    "attack": "%{run(whoami)}",
+    "leak": "%{env.DB_PASSWORD}",
+    "quiz": "text/%{env.DB_PASSWORD}"
+  },
+  "exercise": {
+    "normal": {
+      "response": "200 受け取りました",
+      "ran": []
+    },
+    "wrong": {
+      "response": "400 形式が違います: text/plain",
+      "ran": []
+    },
+    "attack": {
+      "response": "400 形式が違います: tomcat",
+      "ran": [
+        "whoami"
+      ]
+    },
+    "leak": {
+      "response": "400 形式が違います: fake-db-pass",
+      "ran": []
+    },
+    "quiz": {
+      "response": "400 形式が違います: text/fake-db-pass",
+      "ran": []
+    }
+  },
+  "solution": {
+    "normal": {
+      "response": "200 受け取りました",
+      "ran": []
+    },
+    "wrong": {
+      "response": "400 形式が違います",
+      "ran": []
+    },
+    "attack": {
+      "response": "400 形式が違います",
+      "ran": []
+    },
+    "leak": {
+      "response": "400 形式が違います",
+      "ran": []
+    },
+    "quiz": {
+      "response": "400 形式が違います",
+      "ran": []
+    }
+  }
+}

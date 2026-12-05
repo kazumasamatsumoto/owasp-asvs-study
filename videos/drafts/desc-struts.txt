@@ -1,0 +1,19 @@
+2017 年に見つかった Apache Struts 2 の CVE-2017-5638 は、ファイルを受け取る部品が、Content-Type ヘッダの形式違いのエラー文言の中の式を計算してしまい、ヘッダに式を書くだけでサーバーでコマンドが動いた脆弱性です。アメリカの信用情報会社 Equifax の大きな情報漏えいの入り口にもなりました。何が起きたかを NVD・Apache の告知・アメリカ会計検査院（GAO）の報告で確かめ、宅配の受付と倉庫ロボットの例えと、同じ仕組みだけを持つ手元の小さなサーバーを実際に動かした記録で解説します。
+
+0:00 Apache Struts の CVE-2017-5638 とは
+0:23 1. どんなソフトで、何が起きたか（NVD の CVSS 9.8）
+1:10 Equifax で何が起きたか（GAO の報告より）
+1:35 2. 宅配の受付と倉庫ロボットで考える
+2:24 3. 手元で再現する（ヘッダの式でコマンドが動き、パスワードも出る）
+3:28 4. どう直すか（エラーは決まった文言だけ・修正版に更新）
+4:22 まとめ
+4:54 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab33_header_expression のソースそのままです。本物の Struts や攻撃コードは使っていません。コマンドは偽物（動かされたコマンドを覚えるだけ）で、パスワードは作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab33_header_expression
+
+関連: CVE-2017-5638 ／ CWE-755 ／ OWASP Top 10:2025 A03 Software Supply Chain Failures ／ ASVS V1.3.2・V16.5.1・V15.2.1
+CVSS は NVD の値（CVE-2017-5638: 9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H）。弱点があったのは Struts 2.3.x の 2.3.32 より前と 2.5.x の 2.5.10.1 より前で、2.3.32 と 2.5.10.1 で修正（Apache Struts Security Bulletin S2-045）。CISA の Known Exploited Vulnerabilities に 2021-11-03 追加。
+Equifax の経緯は GAO-18-559（2018 年 8 月）より：2017-03-08 に US-CERT が公表、03-10 にスキャンで苦情受付ポータルの弱点が見つけられ、05-13 から 07-29 までデータが持ち出され、09-07 に公表。少なくとも 1 億 4550 万人分。
+
+VOICEVOX:青山龍星

@@ -33,5 +33,6 @@ export const THUMBS: Record<string, Thumb> = {
   redos: { cwe: 'CWE-1333', title: 'ReDoS', hook: '27文字で2.5秒止まる', glyph: '(a+ ?)*', tags: ['正規表現', 'バックトラック', 'DoS'] },
   heartbleed: { cwe: 'CVE-2014-0160', title: 'Heartbleed', hook: '4文字送って60バイト', glyph: 'len=60', tags: ['事件編', 'OpenSSL', 'CVSS 7.5'] },
   prototypePollution: { cwe: 'CWE-1321', title: 'プロトタイプ\n汚染', hook: '1回で全員が管理者', glyph: '__proto__', tags: ['ひな形', 'ディープマージ', 'lodash'] },
+  struts: { cwe: 'CVE-2017-5638', title: 'Apache\nStruts', hook: 'ヘッダの式でコマンド', glyph: '%{run(', tags: ['事件編', 'Equifax', 'CVSS 9.8'] },
   autoScanner: { cwe: '診断編', title: '自動\nスキャナ', hook: '管理画面に0回', glyph: '/admin', tags: ['巡回', '警告3件', '見逃し'] },
 };
