@@ -76,6 +76,9 @@ import predictableRandomDurations from './videos/predictableRandom/durations.jso
 import { SCRIPT as LOG4SHELL } from './videos/log4shell/script';
 import { SCENES as LOG4SHELL_SCENES } from './videos/log4shell/Scenes';
 import log4shellDurations from './videos/log4shell/durations.json';
+import { SCRIPT as ASSESSMENTVSPENTEST } from './videos/assessmentVsPentest/script';
+import { SCENES as ASSESSMENTVSPENTEST_SCENES } from './videos/assessmentVsPentest/Scenes';
+import assessmentVsPentestDurations from './videos/assessmentVsPentest/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -109,6 +112,7 @@ const xxe = makeVideo('xxe', XXE, XXE_SCENES, xxeDurations, { credit });
 const massAssignment = makeVideo('massAssignment', MASSASSIGNMENT, MASSASSIGNMENT_SCENES, massAssignmentDurations, { credit });
 const predictableRandom = makeVideo('predictableRandom', PREDICTABLERANDOM, PREDICTABLERANDOM_SCENES, predictableRandomDurations, { credit });
 const log4shell = makeVideo('log4shell', LOG4SHELL, LOG4SHELL_SCENES, log4shellDurations, { credit });
+const assessmentVsPentest = makeVideo('assessmentVsPentest', ASSESSMENTVSPENTEST, ASSESSMENTVSPENTEST_SCENES, assessmentVsPentestDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -137,6 +141,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MassAssignment" component={massAssignment.Video} durationInFrames={massAssignment.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PredictableRandom" component={predictableRandom.Video} durationInFrames={predictableRandom.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Log4shell" component={log4shell.Video} durationInFrames={log4shell.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="AssessmentVsPentest" component={assessmentVsPentest.Video} durationInFrames={assessmentVsPentest.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}
