@@ -8,12 +8,16 @@ LOG_DIR="$HOME/Library/Logs/owaps-security-videos"
 mkdir -p "$LOG_DIR"
 export PATH="$HOME/.local/bin:$HOME/.volta/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 cd "$REPO" || exit 1
-# 無人実行用のログイン（claude setup-token で作った鍵）。リポジトリの外に置き、中身は表示しない
-TOKEN_FILE="$HOME/.config/claude-unattended/oauth-token"
-if [ -r "$TOKEN_FILE" ]; then
-  export CLAUDE_CODE_OAUTH_TOKEN="$(tr -d '[:space:]' < "$TOKEN_FILE")"
-fi
+# ログインは、この Mac でふだん使っている Claude Code のログインをそのまま使う。
+# 無人実行用の鍵（claude setup-token、CLAUDE_CODE_OAUTH_TOKEN）は使わない：
+# その鍵だと Claude in Chrome のツールが出てこず、アップロードの手前で毎回止まる（2026-12-03〜05 に 6 回。12-05 に確かめた）。
+unset CLAUDE_CODE_OAUTH_TOKEN
 LOG="$LOG_DIR/$(date +%Y%m%d).log"
+# アップロードには Chrome（Claude の拡張）が要る。閉じていたら裏で開いて、拡張がつながるのを少し待つ
+if ! pgrep -xq "Google Chrome"; then
+  echo "--- $(date) Chrome が閉じていたので開く" >>"$LOG"
+  open -ga "Google Chrome" && sleep 20
+fi
 LOCK="$LOG_DIR/.lock"
 mkdir "$LOCK" 2>/dev/null || { echo "--- $(date) 別の実行中なので飛ばす" >>"$LOG"; exit 0; }
 trap 'rmdir "$LOCK" 2>/dev/null' EXIT

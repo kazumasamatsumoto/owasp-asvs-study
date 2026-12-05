@@ -139,7 +139,8 @@ YouTube Studio の「クリップとショート動画」は横の動画の中�
 - **毎日の自動作成**：1 回の実行で、いちばん早い空きから 2 本作る。いちばん早い空きが 3 日以上先なら、作らずに終わる。
   PROGRESS.md に「未」の行が無ければ、CWE Top 25 や Web で重要な CWE から次のテーマを足してから作る。
 - **自動作成の仕組み**：[automation/daily.sh](automation/daily.sh) を launchd（[automation/com.owaps.security-videos.plist](automation/com.owaps.security-videos.plist)）が毎日 0:15 に呼び、`claude -p` を 1 本ずつ 2 回動かす。
-  ログインは無人実行用の鍵（`claude setup-token` で作り、リポジトリの外の `~/.config/claude-unattended/oauth-token` に置いたもの）を使う。ログは `~/Library/Logs/owaps-security-videos/`。
+  ログインは、この Mac でふだん使っている Claude Code のログインをそのまま使う（無人実行用の鍵 `claude setup-token` だと Claude in Chrome のツールが出ず、アップロードできない）。
+  Chrome が閉じていたら `daily.sh` が開く。Mac がスリープ中・ログアウト中だと動かない。ログは `~/Library/Logs/owaps-security-videos/`。
   入れるとき：`cp automation/com.owaps.security-videos.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.owaps.security-videos.plist`
   止めるとき：`launchctl bootout gui/$(id -u)/com.owaps.security-videos`
 
