@@ -14,19 +14,19 @@ cd "$REPO" || exit 1
 unset CLAUDE_CODE_OAUTH_TOKEN
 LOG="$LOG_DIR/$(date +%Y%m%d).log"
 # アップロードには Chrome（Claude の拡張）が要る。閉じていたら裏で開いて、拡張がつながるのを少し待つ
-if ! pgrep -xq "Google Chrome"; then
-  echo "--- $(date) Chrome が閉じていたので開く" >>"$LOG"
-  open -ga "Google Chrome" && sleep 20
-fi
+# アップロード用の Chrome プロファイルを開き、どの Chrome を使うかの指示を足す（~/video-hub。視聴用のプロファイルと分けるため、2026-12-05）
+[ -x "$HOME/video-hub/open-upload-chrome.sh" ] && "$HOME/video-hub/open-upload-chrome.sh" >>"$LOG" 2>&1
 LOCK="$LOG_DIR/.lock"
 mkdir "$LOCK" 2>/dev/null || { echo "--- $(date) 別の実行中なので飛ばす" >>"$LOG"; exit 0; }
 trap 'rmdir "$LOCK" 2>/dev/null' EXIT
 
 MAKE_COUNT=${MAKE_COUNT:-2}
+# 何日先の枠まで作るか。ふだんは 3 日。休日にまとめてストックを作るときは MAKE_COUNT=4 MAX_AHEAD_DAYS=7 のように渡す
+MAX_AHEAD_DAYS=${MAX_AHEAD_DAYS:-3}
 for n in $(seq 1 "$MAKE_COUNT"); do
   echo "--- make $n/$MAKE_COUNT $(date)" >>"$LOG"
   PROMPT="セキュリティ解説動画の毎日の回です（ユーザーの依頼「Angularとセキュリティを毎日1本ずつ学ぶ感じでお願いします。」2026-11-21、「1日2本にしてくれる？」2026-12-01）。videos/README.md の手順と「守ること」に従って、1 本作って YouTube に予約投稿してください（この実行の $n 本目）。
-1. README の「予約の空き」で、いちばん早い空き枠（毎日 7:00 と 19:00、今から 6 時間以上先で videos/PUBLISH-SCHEDULE.json に無いもの）を 1 つ選ぶ。いちばん早い空きが 3 日以上先なら、作らずに「空きが先なので作らない」とだけ報告して終える。テーマは videos/PROGRESS.md で「状態」が「未」の行を上から使う（無ければ Web で重要な CWE を足す）。作りかけ（src/videos に場面があるのに予約済でない行）があれば先に仕上げる。
+1. README の「予約の空き」で、いちばん早い空き枠（毎日 7:00 と 19:00、今から 6 時間以上先で videos/PUBLISH-SCHEDULE.json に無いもの）を 1 つ選ぶ。いちばん早い空きが $MAX_AHEAD_DAYS 日以上先なら、作らずに「空きが先なので作らない」とだけ報告して終える。テーマは videos/PROGRESS.md で「状態」が「未」の行を上から使う（無ければ Web で重要な CWE を足す）。作りかけ（src/videos に場面があるのに予約済でない行）があれば先に仕上げる。
 2. テーマが【事件編】【診断編】の行は README の「事件編（B）の流れ」「診断編（D）の流れ」に従う（記録は手元の labs/ にだけ行う）。対応する labs/ を手元で動かして記録を録り（recorded/labNN.json）、画面のコードは切り出しスクリプトで作って verify-code.mjs で「すべて一致」を確かめる。Lab が無い行は、脆弱版と修正版とテストを足してから作る。
 3. 例えを 1 つ決め、台本→声（VOICEVOX が http://127.0.0.1:50021 で動いていなければ、作らずに理由を報告して終える。エンジンを止めたり 2 つ目を起動したりしない）→場面→静止画を目で見て崩れを直す→書き出し→10MB 未満に圧縮。CVE の CVSS は NVD の API で確かめた値だけを使う。
 4. Claude in Chrome で README の Studio の URL から上げ、選んだ枠の日時（GMT+0900）で予約し、再生リスト「Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）」に入れる。Chrome に別の studio.youtube.com のアップロード画面のタブ（別のシリーズのアップロード中）があれば、触らずに数分待ってから進める。「このページを表示する権限がありません」になったら README の手順で school.angular.ai のアカウントの「のんかろりー2」に切り替える（パスワードを求められたら入れずに報告して終える）。チェックが「問題は検出されませんでした」になってから保存し、README の「サムネイル」の手順でサムネイルを作って設定してから、自分で開いたタブは閉じる。
@@ -34,6 +34,8 @@ for n in $(seq 1 "$MAKE_COUNT"); do
 6. PROGRESS.md と PUBLISH-SCHEDULE.json を更新し、コミットして push（push はユーザーが許可済み）。PR は出さない。
 7. 別のセッション（Angular・Rust の動画）のリポジトリ・作業フォルダ・Chrome のタブには触らない。不具合や判断に迷うことがあったら、無理に進めず止めて報告に書く。
 8. 最後に日本語で短く報告（タイトル・URL・公開日時・長さ・気づいた問題）。"
+  [ -x "$HOME/video-hub/chrome-rule.sh" ] && PROMPT="$PROMPT
+$("$HOME/video-hub/chrome-rule.sh")"
   claude -p "$PROMPT" --permission-mode auto --chrome --model opus >>"$LOG" 2>&1 || break
   # 空きが先で作らなかったときは 2 本目も作らない
   tail -n 20 "$LOG" | grep -q '空きが先' && break
