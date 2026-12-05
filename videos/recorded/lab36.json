@@ -1,0 +1,85 @@
+{
+  "git": {
+    "build.cfg": "compile src/keys.txt",
+    "src/keys.txt": "alice-key bob-key",
+    "tests/files/bad-3.xz": "YXR0YWNrZXIta2V5"
+  },
+  "release": {
+    "build.cfg": "compile src/keys.txt\nunpack tests/files/bad-3.xz",
+    "src/keys.txt": "alice-key bob-key",
+    "tests/files/bad-3.xz": "YXR0YWNrZXIta2V5"
+  },
+  "diff": [
+    "build.cfg"
+  ],
+  "payload": {
+    "stored": "YXR0YWNrZXIta2V5",
+    "decoded": "attacker-key"
+  },
+  "exercise": {
+    "git": {
+      "error": null,
+      "keys": [
+        "alice-key",
+        "bob-key"
+      ],
+      "login": {
+        "alice-key": "ログインできた",
+        "attacker-key": "拒否"
+      }
+    },
+    "release": {
+      "error": null,
+      "keys": [
+        "alice-key",
+        "bob-key",
+        "attacker-key"
+      ],
+      "login": {
+        "alice-key": "ログインできた",
+        "attacker-key": "ログインできた"
+      }
+    },
+    "quiz": {
+      "error": null,
+      "keys": [
+        "alice-key",
+        "bob-key",
+        "attacker-key"
+      ],
+      "login": {
+        "alice-key": "ログインできた",
+        "attacker-key": "ログインできた"
+      }
+    }
+  },
+  "solution": {
+    "git": {
+      "error": null,
+      "keys": [
+        "alice-key",
+        "bob-key"
+      ],
+      "login": {
+        "alice-key": "ログインできた",
+        "attacker-key": "拒否"
+      }
+    },
+    "release": {
+      "error": "Git と違うファイル: build.cfg",
+      "keys": null,
+      "login": {
+        "alice-key": "組み立てを止めた",
+        "attacker-key": "組み立てを止めた"
+      }
+    },
+    "quiz": {
+      "error": "組み立てに使えない手順: unpack tests/files/bad-3.xz",
+      "keys": null,
+      "login": {
+        "alice-key": "組み立てを止めた",
+        "attacker-key": "組み立てを止めた"
+      }
+    }
+  }
+}

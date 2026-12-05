@@ -1,0 +1,20 @@
+2024 年に見つかった xz utils の CVE-2024-3094 は、圧縮ライブラリ liblzma の 5.6.0・5.6.1 の配布用ファイル（tarball）に、裏口が仕込まれていた事件です。Git のソースはきれいなままで、配布用ファイルにだけ、テスト用ファイルに見せかけた中身を取り出して組み込む手順が足されていました。何が起きたかを NVD・CISA・開発元の説明・見つけた開発者の報告で確かめ、錠前の工場の例えと、同じ仕組みだけを持つ手元の小さな組み立て処理を実際に動かした記録で解説します。
+
+0:00 xz utils の CVE-2024-3094 とは
+0:23 1. どんなソフトで、何が起きたか（NVD の CVSS 10.0）
+1:14 どうやって見つかったか・仕掛けの分かれ方
+1:55 2. 錠前の工場で考える
+2:39 3. 手元で再現する（配布用ファイルから組み立てると、攻撃者の鍵が通る）
+3:45 4. どう防ぐか（Git と照らし合わせる・テスト用ファイルを組み立てに使わない）
+4:47 まとめ
+5:19 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab36_release_backdoor のソースそのままです。本物の xz utils や攻撃コードは使っていません。鍵も中身もすべて作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab36_release_backdoor
+
+関連: CVE-2024-3094 ／ CWE-506 ／ OWASP Top 10:2025 A03 Software Supply Chain Failures ／ ASVS V15.2.4・V15.2.3・V15.2.1
+CVSS は NVD の値（CVE-2024-3094: 10.0 AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H）。影響は xz 5.6.0・5.6.1。CISA の Known Exploited Vulnerabilities には載っていません。
+CISA の注意喚起（2024-03-29）は、XZ Utils 5.4.6 Stable など問題の無い版に戻すよう案内。開発元（tukaani.org）によると、問題の無い新しい版は 2024-05-29 に公開。
+見つけた経緯は oss-security への報告（2024-03-29）より：Debian の開発中の版で ssh のログインが遅くなり（約 0.3 秒 → 約 0.8 秒）、調べて見つかりました。
+
+VOICEVOX:青山龍星

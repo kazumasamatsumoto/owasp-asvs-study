@@ -37,4 +37,5 @@ export const THUMBS: Record<string, Thumb> = {
   autoScanner: { cwe: '診断編', title: '自動\nスキャナ', hook: '管理画面に0回', glyph: '/admin', tags: ['巡回', '警告3件', '見逃し'] },
   assessmentReport: { cwe: '診断編', title: '診断\n報告書', hook: 'どこから読む？', glyph: 'No.1', tags: ['危険度', '再現手順', '再診断'] },
   clickjacking: { cwe: 'CWE-1021', title: 'クリック\nジャッキング', hook: '押したら消えた', glyph: 'opacity:0', tags: ['透明な枠', 'iframe', 'frame-ancestors'] },
+  xzUtils: { cwe: 'CVE-2024-3094', title: 'xz utils\nの裏口', hook: 'Git はきれいなのに', glyph: 'unpack', tags: ['事件編', 'サプライチェーン', 'CVSS 10.0'] },
 };

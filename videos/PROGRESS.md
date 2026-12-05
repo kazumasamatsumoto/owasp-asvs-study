@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 35 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 36 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@
 | 33 | 【事件編】Apache Struts と Equifax（ヘッダの式が実行される） | CWE-755（CVE-2017-5638） | labs/lab33 | struts | 予約済 | [N2nnB_7U5uQ](https://youtu.be/N2nnB_7U5uQ) | 5:30 | 2026-12-12 19:00 |
 | 34 | 【診断編】診断報告書の読み方（危険度・再現手順・対策） | —（CWE-639・209・1004・200 を例に） | labs/lab34 | assessmentReport | 予約済 | [99kO_piq5Mc](https://youtu.be/99kO_piq5Mc) | 5:29 | 2026-12-13 7:00 |
 | 35 | クリックジャッキング | CWE-1021 | labs/lab35 | clickjacking | 予約済 | [zJqslYFogjs](https://youtu.be/zJqslYFogjs) | 4:36 | 2026-12-13 19:00 |
-| 36 | 【事件編】xz utils（圧縮ライブラリに仕込まれた裏口） | CWE-506（CVE-2024-3094） | — |  | 未 |  |  |  |
+| 36 | 【事件編】xz utils（圧縮ライブラリに仕込まれた裏口） | CWE-506（CVE-2024-3094） | labs/lab36 | xzUtils | 予約済 | [v9d0ixnIiy8](https://youtu.be/v9d0ixnIiy8) | 5:56 | 2026-12-14 7:00 |
 | 37 | 【診断編】ソースコード診断（Semgrep で危ない書き方を探す） | — | — |  | 未 |  |  |  |
 | 38 | ログへの機密情報の書き込み | CWE-532 | — |  | 未 |  |  |  |
 | 39 | 【事件編】Citrix Bleed（セッションがメモリから漏れる） | CWE-119（CVE-2023-4966） | — |  | 未 |  |  |  |
