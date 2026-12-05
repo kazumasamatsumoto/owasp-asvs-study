@@ -1,0 +1,71 @@
+{
+  "normal": {
+    "prefs": {
+      "theme": "dark"
+    }
+  },
+  "attack": {
+    "__class__": {
+      "is_admin": true
+    }
+  },
+  "direct": {
+    "is_admin": true
+  },
+  "exercise": {
+    "normal": {
+      "result": "ok",
+      "theme": "dark",
+      "lang": "ja"
+    },
+    "before": {
+      "alice": false,
+      "mallory": false
+    },
+    "attack": {
+      "result": "ok"
+    },
+    "after": {
+      "alice": true,
+      "mallory": true,
+      "bob": true
+    },
+    "classValue": true,
+    "direct": {
+      "result": "ok",
+      "after": {
+        "alice": false,
+        "mallory": true
+      }
+    }
+  },
+  "solution": {
+    "normal": {
+      "result": "ok",
+      "theme": "dark",
+      "lang": "ja"
+    },
+    "before": {
+      "alice": false,
+      "mallory": false
+    },
+    "attack": {
+      "result": "error",
+      "error": "変更できない項目: __class__"
+    },
+    "after": {
+      "alice": false,
+      "mallory": false,
+      "bob": false
+    },
+    "classValue": "（クラスに無い）",
+    "direct": {
+      "result": "error",
+      "error": "変更できない項目: is_admin",
+      "after": {
+        "alice": false,
+        "mallory": false
+      }
+    }
+  }
+}

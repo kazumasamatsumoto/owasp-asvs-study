@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 31 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 32 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@
 | 29 | ReDoS（正規表現で止まる） | CWE-1333 | labs/lab29 | redos | 予約済 | [Su8h4d7mdpQ](https://youtu.be/Su8h4d7mdpQ) | 4:44 | 2026-12-10 19:00 |
 | 30 | 【事件編】Heartbleed（言われた長さだけメモリを返す） | CWE-125（CVE-2014-0160） | labs/lab30 | heartbleed | 予約済 | [UhGuWuOMMUE](https://youtu.be/UhGuWuOMMUE) | 5:12 | 2026-12-11 7:00 |
 | 31 | 【診断編】自動スキャナで手元のラボを診てみる（ZAP と同じ流れの自作スキャナ） | —（CWE-79・89・693・639・862 を例に） | labs/lab31 | autoScanner | 予約済 | [ETRxvjmUHf4](https://youtu.be/ETRxvjmUHf4) | 5:31 | 2026-12-11 19:00 |
-| 32 | プロトタイプ汚染 | CWE-1321 | — |  | 未 |  |  |  |
+| 32 | プロトタイプ汚染（全員のひな形を書き換える） | CWE-1321 | labs/lab32 | prototypePollution | 予約済 | [liP05GLM3cc](https://youtu.be/liP05GLM3cc) | 4:54 | 2026-12-12 7:00 |
 | 33 | 【事件編】Apache Struts と Equifax（ヘッダの式が実行される） | CWE-20（CVE-2017-5638） | — |  | 未 |  |  |  |
 | 34 | 【診断編】診断報告書の読み方（危険度・再現手順・対策） | — | — |  | 未 |  |  |  |
 | 35 | クリックジャッキング | CWE-1021 | — |  | 未 |  |  |  |

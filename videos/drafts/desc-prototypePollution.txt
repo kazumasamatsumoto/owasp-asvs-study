@@ -1,0 +1,17 @@
+1 人が設定を 1 回送っただけで、本人も、ほかの人も、あとから来た人も、全員が管理者になる。届いた名前をそのままたどる「深い上書き」で、全員が共通で使うひな形（プロトタイプ）を書き換えられてしまうプロトタイプ汚染の弱点を、会社の書類のひな形の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 プロトタイプ汚染とは
+0:17 1. 書類のひな形で考える
+1:30 2. 実際に動かしてみる（1 回の送信で全員が管理者に）
+2:24 3. 実際の脆弱性（lodash CVE-2019-10744）
+3:02 4. 防ぐには（変えてよい項目を決めて、ほかは断る）
+3:50 まとめ
+4:16 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab32_prototype_pollution のソースそのままです。JavaScript の __proto__ と同じ仕組みを、Python の __class__ で再現しています。名前は作り物で、送った先は手元のプログラムの中の関数だけです。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab32_prototype_pollution
+
+関連: CWE-1321（プロトタイプ汚染）／ OWASP「Prototype Pollution Prevention Cheat Sheet」／ ASVS V15.3.6・V15.3.3
+CVSS は NVD の値（CVE-2019-10744: 9.1 AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H。NVD の CWE は CWE-1321）。
+
+VOICEVOX:青山龍星

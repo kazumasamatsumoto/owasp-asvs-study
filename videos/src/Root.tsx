@@ -96,6 +96,9 @@ import { SCENES as HEARTBLEED_SCENES } from './videos/heartbleed/Scenes';
 import heartbleedDurations from './videos/heartbleed/durations.json';
 import { SCRIPT as AUTOSCANNER } from './videos/autoScanner/script';
 import { SCENES as AUTOSCANNER_SCENES } from './videos/autoScanner/Scenes';
+import { SCRIPT as PROTOTYPEPOLLUTION } from './videos/prototypePollution/script';
+import { SCENES as PROTOTYPEPOLLUTION_SCENES } from './videos/prototypePollution/Scenes';
+import prototypePollutionDurations from './videos/prototypePollution/durations.json';
 import autoScannerDurations from './videos/autoScanner/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
@@ -137,6 +140,7 @@ const webAssessmentDay = makeVideo('webAssessmentDay', WEBASSESSMENTDAY, WEBASSE
 const redos = makeVideo('redos', REDOS, REDOS_SCENES, redosDurations, { credit });
 const heartbleed = makeVideo('heartbleed', HEARTBLEED, HEARTBLEED_SCENES, heartbleedDurations, { credit });
 const autoScanner = makeVideo('autoScanner', AUTOSCANNER, AUTOSCANNER_SCENES, autoScannerDurations, { credit });
+const prototypePollution = makeVideo('prototypePollution', PROTOTYPEPOLLUTION, PROTOTYPEPOLLUTION_SCENES, prototypePollutionDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -172,6 +176,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Redos" component={redos.Video} durationInFrames={redos.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Heartbleed" component={heartbleed.Video} durationInFrames={heartbleed.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="AutoScanner" component={autoScanner.Video} durationInFrames={autoScanner.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="PrototypePollution" component={prototypePollution.Video} durationInFrames={prototypePollution.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}
