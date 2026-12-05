@@ -1,0 +1,121 @@
+{
+  "inventory": {
+    "対象": [
+      "/search",
+      "/order"
+    ],
+    "対象外": [
+      [
+        "/checkout",
+        "本物の決済につながるので、ヒアリングで対象外にした"
+      ]
+    ]
+  },
+  "exercise": {
+    "report": [
+      [
+        "No.1",
+        "高",
+        "CWE-79",
+        "/search",
+        "入力が そのまま HTML に出る",
+        "q=<i>x</i>"
+      ],
+      [
+        "No.2",
+        "高",
+        "CWE-639",
+        "/order",
+        "番号を変えると 他人の注文が見える",
+        "id=102"
+      ],
+      [
+        "No.3",
+        "中",
+        "CWE-209",
+        "/order",
+        "エラーに DB の接続先が出る",
+        "id=abc"
+      ],
+      [
+        "No.4",
+        "低",
+        "CWE-693",
+        "/search",
+        "CSP ヘッダがない",
+        "応答ヘッダを見る"
+      ]
+    ],
+    "log": {
+      "/search": 1,
+      "/order": 2,
+      "/checkout": 0
+    }
+  },
+  "solution": {
+    "report": [],
+    "log": {
+      "/search": 1,
+      "/order": 2,
+      "/checkout": 0
+    }
+  },
+  "refused": "/checkout は対象外なので送らない",
+  "samples": {
+    "exercise": {
+      "search": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "<p><i>x</i> の検索結果</p>"
+      ],
+      "order": [
+        200,
+        {
+          "Content-Type": "text/html"
+        },
+        "ヘッドホン"
+      ],
+      "error": [
+        500,
+        {
+          "Content-Type": "text/html"
+        },
+        "エラー: ValueError(\"invalid literal for int() with base 10: 'abc'\") 接続先 postgres://shop:Shop-Pass-2026@db.internal/shop"
+      ]
+    },
+    "solution": {
+      "search": [
+        200,
+        {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'none'"
+        },
+        "<p>&lt;i&gt;x&lt;/i&gt; の検索結果</p>"
+      ],
+      "order": [
+        404,
+        {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'none'"
+        },
+        "見つかりません"
+      ],
+      "error": [
+        404,
+        {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; object-src 'none'; base-uri 'none'"
+        },
+        "見つかりません"
+      ]
+    }
+  },
+  "scope": {
+    "対象外": {
+      "/checkout": "本物の決済につながるので、ヒアリングで対象外にした"
+    },
+    "アカウント": "alice"
+  }
+}

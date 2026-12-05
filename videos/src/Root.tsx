@@ -85,6 +85,9 @@ import raceConditionDurations from './videos/raceCondition/durations.json';
 import { SCRIPT as MOVEIT } from './videos/moveit/script';
 import { SCENES as MOVEIT_SCENES } from './videos/moveit/Scenes';
 import moveitDurations from './videos/moveit/durations.json';
+import { SCRIPT as WEBASSESSMENTDAY } from './videos/webAssessmentDay/script';
+import { SCENES as WEBASSESSMENTDAY_SCENES } from './videos/webAssessmentDay/Scenes';
+import webAssessmentDayDurations from './videos/webAssessmentDay/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -121,6 +124,7 @@ const log4shell = makeVideo('log4shell', LOG4SHELL, LOG4SHELL_SCENES, log4shellD
 const assessmentVsPentest = makeVideo('assessmentVsPentest', ASSESSMENTVSPENTEST, ASSESSMENTVSPENTEST_SCENES, assessmentVsPentestDurations, { credit });
 const raceCondition = makeVideo('raceCondition', RACECONDITION, RACECONDITION_SCENES, raceConditionDurations, { credit });
 const moveit = makeVideo('moveit', MOVEIT, MOVEIT_SCENES, moveitDurations, { credit });
+const webAssessmentDay = makeVideo('webAssessmentDay', WEBASSESSMENTDAY, WEBASSESSMENTDAY_SCENES, webAssessmentDayDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -152,6 +156,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AssessmentVsPentest" component={assessmentVsPentest.Video} durationInFrames={assessmentVsPentest.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="RaceCondition" component={raceCondition.Video} durationInFrames={raceCondition.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Moveit" component={moveit.Video} durationInFrames={moveit.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="WebAssessmentDay" component={webAssessmentDay.Video} durationInFrames={webAssessmentDay.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}
