@@ -27,4 +27,5 @@ export const THUMBS: Record<string, Thumb> = {
   predictableRandom: { cwe: 'CWE-330', title: '予測できる\n乱数', hook: 'リセット用URLが当たる', glyph: 'seed(time)', tags: ['random', 'time()', 'secrets'] },
   log4shell: { cwe: 'CVE-2021-44228', title: 'Log4\nShell', hook: 'ログの1行で乗っ取り', glyph: '${jndi:', tags: ['事件編', 'Log4j', 'CVSS 10.0'] },
   assessmentVsPentest: { cwe: '診断編', title: '診断と\nペンテスト', hook: '広く見るか深く入るか', glyph: 'goal: admin', tags: ['一覧', 'ゴール', '道すじ'] },
+  raceCondition: { cwe: 'CWE-367', title: '競合状態', hook: 'クーポンが10回使えた', glyph: '×10', tags: ['TOCTOU', 'ロック', 'クーポン'] },
 };

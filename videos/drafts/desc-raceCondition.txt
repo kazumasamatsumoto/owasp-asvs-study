@@ -1,0 +1,17 @@
+1 回だけ使えるはずのクーポンが、同時に送るだけで何回も使えてしまう。「確かめてから使うまでのすき間」を突かれる競合状態の弱点を、割引券と 10 のレジの例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 競合状態とは
+0:13 1. 1 枚の割引券と 10 のレジで考える
+1:16 2. 実際に動かしてみる（10 件同時で 10 回とも値引き）
+2:03 3. 実際に起きた事件（Dirty COW CVE-2016-5195）
+2:38 4. 防ぐには（確かめると印をつけるを 1 つの操作に）
+3:20 まとめ
+3:46 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab26_race_condition のソースそのままです。クーポン・注文は作り物で、同時の送信は手元のプログラムの中だけで行っています。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab26_race_condition
+
+関連: CWE-367（TOCTOU）／ OWASP Top 10:2025 A06 Insecure Design ／ ASVS V2.3.4・V15.4.2
+CVSS は NVD の値（CVE-2016-5195: 7.0 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H。NVD の CWE は競合状態の CWE-362）。CISA の Known Exploited Vulnerabilities に掲載。
+
+VOICEVOX:青山龍星

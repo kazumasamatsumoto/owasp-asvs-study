@@ -1,0 +1,106 @@
+{
+  "code": "WELCOME-1000",
+  "n": 10,
+  "exercise": {
+    "sequential": [
+      true,
+      false
+    ],
+    "atOnce": [
+      {
+        "order": "order-01",
+        "ok": true
+      },
+      {
+        "order": "order-02",
+        "ok": true
+      },
+      {
+        "order": "order-03",
+        "ok": true
+      },
+      {
+        "order": "order-04",
+        "ok": true
+      },
+      {
+        "order": "order-05",
+        "ok": true
+      },
+      {
+        "order": "order-06",
+        "ok": true
+      },
+      {
+        "order": "order-07",
+        "ok": true
+      },
+      {
+        "order": "order-08",
+        "ok": true
+      },
+      {
+        "order": "order-09",
+        "ok": true
+      },
+      {
+        "order": "order-10",
+        "ok": true
+      }
+    ],
+    "ok": 10,
+    "discountYen": 10000,
+    "ms": 61
+  },
+  "solution": {
+    "sequential": [
+      true,
+      false
+    ],
+    "atOnce": [
+      {
+        "order": "order-01",
+        "ok": false
+      },
+      {
+        "order": "order-02",
+        "ok": false
+      },
+      {
+        "order": "order-03",
+        "ok": false
+      },
+      {
+        "order": "order-04",
+        "ok": false
+      },
+      {
+        "order": "order-05",
+        "ok": false
+      },
+      {
+        "order": "order-06",
+        "ok": false
+      },
+      {
+        "order": "order-07",
+        "ok": false
+      },
+      {
+        "order": "order-08",
+        "ok": false
+      },
+      {
+        "order": "order-09",
+        "ok": false
+      },
+      {
+        "order": "order-10",
+        "ok": true
+      }
+    ],
+    "ok": 1,
+    "discountYen": 1000,
+    "ms": 61
+  }
+}
