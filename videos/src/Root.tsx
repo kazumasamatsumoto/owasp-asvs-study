@@ -104,6 +104,9 @@ import prototypePollutionDurations from './videos/prototypePollution/durations.j
 import { SCRIPT as STRUTS } from './videos/struts/script';
 import { SCENES as STRUTS_SCENES } from './videos/struts/Scenes';
 import strutsDurations from './videos/struts/durations.json';
+import { SCRIPT as CLICKJACKING } from './videos/clickjacking/script';
+import { SCENES as CLICKJACKING_SCENES } from './videos/clickjacking/Scenes';
+import clickjackingDurations from './videos/clickjacking/durations.json';
 import autoScannerDurations from './videos/autoScanner/durations.json';
 import assessmentReportDurations from './videos/assessmentReport/durations.json';
 
@@ -149,6 +152,7 @@ const autoScanner = makeVideo('autoScanner', AUTOSCANNER, AUTOSCANNER_SCENES, au
 const assessmentReport = makeVideo('assessmentReport', ASSESSMENTREPORT, ASSESSMENTREPORT_SCENES, assessmentReportDurations, { credit });
 const prototypePollution = makeVideo('prototypePollution', PROTOTYPEPOLLUTION, PROTOTYPEPOLLUTION_SCENES, prototypePollutionDurations, { credit });
 const struts = makeVideo('struts', STRUTS, STRUTS_SCENES, strutsDurations, { credit });
+const clickjacking = makeVideo('clickjacking', CLICKJACKING, CLICKJACKING_SCENES, clickjackingDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -187,6 +191,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AssessmentReport" component={assessmentReport.Video} durationInFrames={assessmentReport.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PrototypePollution" component={prototypePollution.Video} durationInFrames={prototypePollution.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Struts" component={struts.Video} durationInFrames={struts.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="Clickjacking" component={clickjacking.Video} durationInFrames={clickjacking.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

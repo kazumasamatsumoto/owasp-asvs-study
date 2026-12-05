@@ -1,0 +1,57 @@
+{
+  "trap": "https://prize.example",
+  "exercise": {
+    "origin": "https://notes.example",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8"
+    },
+    "button": {
+      "label": "アカウントを削除",
+      "action": "delete",
+      "x": 520,
+      "y": 400,
+      "w": 240,
+      "h": 60
+    },
+    "attack": {
+      "seen": "景品を受け取る",
+      "framed": true,
+      "clicked": "アカウントを削除",
+      "deleted": true
+    },
+    "sameSite": {
+      "seen": "景品を受け取る",
+      "framed": true,
+      "clicked": "アカウントを削除",
+      "deleted": true
+    }
+  },
+  "solution": {
+    "origin": "https://notes.example",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Security-Policy": "frame-ancestors 'self'",
+      "X-Frame-Options": "SAMEORIGIN"
+    },
+    "button": {
+      "label": "アカウントを削除",
+      "action": "delete",
+      "x": 520,
+      "y": 400,
+      "w": 240,
+      "h": 60
+    },
+    "attack": {
+      "seen": "景品を受け取る",
+      "framed": false,
+      "clicked": "（何も表示されていない枠）",
+      "deleted": false
+    },
+    "sameSite": {
+      "seen": "景品を受け取る",
+      "framed": true,
+      "clicked": "アカウントを削除",
+      "deleted": true
+    }
+  }
+}

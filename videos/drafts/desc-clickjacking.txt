@@ -1,0 +1,17 @@
+見えていたのは「景品を受け取る」ボタン。押したら、アカウントが消えた。本物の画面を透明な枠（iframe）にして重ね、見えているのとは別のボタンを押させるクリックジャッキングの弱点を、透明なシートの例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 クリックジャッキングとは
+0:15 1. 透明なシートで考える
+1:07 2. 実際に動かしてみる（景品のボタンでアカウント削除）
+1:59 3. 実際の脆弱性（Jenkins CVE-2020-2105）
+2:47 4. 防ぐには（frame-ancestors で枠に入れてよいページを決める）
+3:35 まとめ
+3:57 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab35_clickjacking のソースそのままです。ブラウザの動き（枠に入れてよいかの判断・クリックの届き先）は Lab の browser.py がまねしています。名前とサイトは作り物で、動かしたのは手元のプログラムの中だけです。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab35_clickjacking
+
+関連: CWE-1021（画面の重なりや枠の制限が不十分）／ OWASP「Clickjacking Defense Cheat Sheet」／ ASVS V3.4.6
+CVSS は NVD の値（CVE-2020-2105: 5.4 AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N。NVD の CWE は CWE-1021）。
+
+VOICEVOX:青山龍星
