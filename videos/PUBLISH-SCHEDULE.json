@@ -26,5 +26,6 @@
   { "id": "a2PYBlfMluw", "video": "assessmentVsPentest", "cwe": "—", "at": "2026-12-07T19:00:00+09:00" },
   { "id": "NZhkXvHcBhM", "video": "raceCondition", "cwe": "CWE-367", "at": "2026-12-08T19:00:00+09:00" },
   { "id": "jeCAeAzMvFE", "video": "moveit", "cwe": "CWE-89", "at": "2026-12-09T19:00:00+09:00" },
-  { "id": "9knG3-K7bG8", "video": "webAssessmentDay", "cwe": "—", "at": "2026-12-10T07:00:00+09:00" }
+  { "id": "9knG3-K7bG8", "video": "webAssessmentDay", "cwe": "—", "at": "2026-12-10T07:00:00+09:00" },
+  { "id": "Su8h4d7mdpQ", "video": "redos", "cwe": "CWE-1333", "at": "2026-12-10T19:00:00+09:00" }
 ]

@@ -34,7 +34,7 @@
 | 26 | 競合状態（クーポンの二重使用） | CWE-367 | labs/lab26 | raceCondition | 予約済 | [NZhkXvHcBhM](https://youtu.be/NZhkXvHcBhM) | 4:22 | 2026-12-08 19:00 |
 | 27 | 【事件編】MOVEit Transfer（ファイル転送の SQL インジェクション） | CWE-89（CVE-2023-34362） | labs/lab27 | moveit | 予約済 | [jeCAeAzMvFE](https://youtu.be/jeCAeAzMvFE) | 4:42 | 2026-12-09 19:00 |
 | 28 | 【診断編】Web アプリ診断の 1 日（ヒアリングから報告まで） | —（CWE-79・639・209・693 を例に） | labs/lab28 | webAssessmentDay | 予約済 | [9knG3-K7bG8](https://youtu.be/9knG3-K7bG8) | 4:59 | 2026-12-10 7:00 |
-| 29 | ReDoS（正規表現で止まる） | CWE-1333 | — |  | 未 |  |  |  |
+| 29 | ReDoS（正規表現で止まる） | CWE-1333 | labs/lab29 | redos | 予約済 | [Su8h4d7mdpQ](https://youtu.be/Su8h4d7mdpQ) | 4:44 | 2026-12-10 19:00 |
 | 30 | 【事件編】Heartbleed（言われた長さだけメモリを返す） | CWE-125（CVE-2014-0160） | — |  | 未 |  |  |  |
 | 31 | 【診断編】自動スキャナで手元のラボを診てみる（OWASP ZAP） | — | — |  | 未 |  |  |  |
 | 32 | プロトタイプ汚染 | CWE-1321 | — |  | 未 |  |  |  |

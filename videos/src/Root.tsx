@@ -88,6 +88,9 @@ import moveitDurations from './videos/moveit/durations.json';
 import { SCRIPT as WEBASSESSMENTDAY } from './videos/webAssessmentDay/script';
 import { SCENES as WEBASSESSMENTDAY_SCENES } from './videos/webAssessmentDay/Scenes';
 import webAssessmentDayDurations from './videos/webAssessmentDay/durations.json';
+import { SCRIPT as REDOS } from './videos/redos/script';
+import { SCENES as REDOS_SCENES } from './videos/redos/Scenes';
+import redosDurations from './videos/redos/durations.json';
 
 const credit = 'VOICEVOX:青山龍星';
 const sqli = makeVideo('sqlInjection', SQLI, SQLI_SCENES, sqliDurations, { credit });
@@ -125,6 +128,7 @@ const assessmentVsPentest = makeVideo('assessmentVsPentest', ASSESSMENTVSPENTEST
 const raceCondition = makeVideo('raceCondition', RACECONDITION, RACECONDITION_SCENES, raceConditionDurations, { credit });
 const moveit = makeVideo('moveit', MOVEIT, MOVEIT_SCENES, moveitDurations, { credit });
 const webAssessmentDay = makeVideo('webAssessmentDay', WEBASSESSMENTDAY, WEBASSESSMENTDAY_SCENES, webAssessmentDayDurations, { credit });
+const redos = makeVideo('redos', REDOS, REDOS_SCENES, redosDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -157,6 +161,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RaceCondition" component={raceCondition.Video} durationInFrames={raceCondition.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Moveit" component={moveit.Video} durationInFrames={moveit.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="WebAssessmentDay" component={webAssessmentDay.Video} durationInFrames={webAssessmentDay.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="Redos" component={redos.Video} durationInFrames={redos.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

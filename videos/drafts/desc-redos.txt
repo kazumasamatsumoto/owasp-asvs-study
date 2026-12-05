@@ -1,0 +1,17 @@
+たった 27 文字の名前で、プログラムが 2.5 秒止まる。区切り方が何通りもある正規表現に「最後だけ合わない」文字列を渡すと、全部の道を試してしまう ReDoS の弱点を、分かれ道だらけの迷路の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 ReDoS とは
+0:18 1. 分かれ道だらけの迷路で考える
+1:26 2. 実際に動かしてみる（27 文字で 2.5 秒）
+2:22 3. 実際の脆弱性（ansi-regex CVE-2021-3807）
+2:58 4. 防ぐには（区切り方は 1 通りに、長さは先に絞る）
+3:41 まとめ
+4:03 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab29_redos のソースそのままです。名前は作り物で、時間を測ったのは手元のプログラムの中の関数だけです。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab29_redos
+
+関連: CWE-1333（効率の悪い正規表現）／ OWASP「Regular expression Denial of Service - ReDoS」／ ASVS V1.3.12
+CVSS は NVD の値（CVE-2021-3807: 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H。NVD の CWE は CWE-1333）。
+
+VOICEVOX:青山龍星

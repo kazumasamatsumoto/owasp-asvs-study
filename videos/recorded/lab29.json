@@ -1,0 +1,112 @@
+{
+  "pattern": {
+    "exercise": "^([a-zA-Z0-9]+ ?)*$",
+    "solution": "^[a-zA-Z0-9]+( [a-zA-Z0-9]+)*$"
+  },
+  "normal": "Taro Yamada",
+  "exercise": {
+    "normal": {
+      "len": 11,
+      "ok": true,
+      "ms": 0.002
+    },
+    "evil": [
+      {
+        "n": 16,
+        "len": 17,
+        "ok": false,
+        "ms": 2.515
+      },
+      {
+        "n": 18,
+        "len": 19,
+        "ok": false,
+        "ms": 9.81
+      },
+      {
+        "n": 20,
+        "len": 21,
+        "ok": false,
+        "ms": 37.406
+      },
+      {
+        "n": 22,
+        "len": 23,
+        "ok": false,
+        "ms": 150.472
+      },
+      {
+        "n": 24,
+        "len": 25,
+        "ok": false,
+        "ms": 611.695
+      },
+      {
+        "n": 26,
+        "len": 27,
+        "ok": false,
+        "ms": 2468.337
+      }
+    ],
+    "quizA": {
+      "len": 26,
+      "ok": true,
+      "ms": 0.002
+    }
+  },
+  "solution": {
+    "normal": {
+      "len": 11,
+      "ok": true,
+      "ms": 0.002
+    },
+    "evil": [
+      {
+        "n": 16,
+        "len": 17,
+        "ok": false,
+        "ms": 0.001
+      },
+      {
+        "n": 18,
+        "len": 19,
+        "ok": false,
+        "ms": 0.001
+      },
+      {
+        "n": 20,
+        "len": 21,
+        "ok": false,
+        "ms": 0.0
+      },
+      {
+        "n": 22,
+        "len": 23,
+        "ok": false,
+        "ms": 0.0
+      },
+      {
+        "n": 24,
+        "len": 25,
+        "ok": false,
+        "ms": 0.0
+      },
+      {
+        "n": 26,
+        "len": 27,
+        "ok": false,
+        "ms": 0.001
+      }
+    ],
+    "huge": {
+      "len": 10001,
+      "ok": false,
+      "ms": 0.0
+    },
+    "fixed30": {
+      "len": 30,
+      "ok": false,
+      "ms": 0.001
+    }
+  }
+}

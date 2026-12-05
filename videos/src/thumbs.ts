@@ -30,4 +30,5 @@ export const THUMBS: Record<string, Thumb> = {
   raceCondition: { cwe: 'CWE-367', title: '競合状態', hook: 'クーポンが10回使えた', glyph: '×10', tags: ['TOCTOU', 'ロック', 'クーポン'] },
   moveit: { cwe: 'CVE-2023-34362', title: 'MOVEit\nTransfer', hook: '番号欄で全社のファイル', glyph: 'UNION', tags: ['事件編', 'SQLi', 'CVSS 9.8'] },
   webAssessmentDay: { cwe: '診断編', title: 'Web診断\nの1日', hook: 'ヒアリングから報告まで', glyph: 'scope', tags: ['範囲', '報告書', '再診断'] },
+  redos: { cwe: 'CWE-1333', title: 'ReDoS', hook: '27文字で2.5秒止まる', glyph: '(a+ ?)*', tags: ['正規表現', 'バックトラック', 'DoS'] },
 };
