@@ -1,0 +1,17 @@
+2023 年に見つかった MOVEit Transfer の脆弱性（CVE-2023-34362）は、会社どうしのファイル転送の製品で、ログインしていない攻撃者がデータベースに入り込めた SQL インジェクションです。何が起きたかを NVD の情報で確かめ、荷物預かり所の引換券の例えと、同じ仕組みだけを持つ手元の小さな受け取りページを実際に動かした記録で解説します。
+
+0:00 MOVEit Transfer とは
+0:18 1. どんなソフトで、何が起きたか（NVD の CVSS 9.8）
+1:07 2. 荷物預かり所の引換券で考える
+1:56 3. 手元で再現する（番号の欄 1 行で全社のファイル・API キー）
+2:50 4. どう直すか（? で値を渡す・修正版に更新）
+3:39 まとめ
+4:09 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab27_file_transfer_sqli のソースそのままです。本物の MOVEit Transfer や攻撃コードは使っていません。データベースはメモリ上の SQLite で、会社名・ファイル名・API キーは作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab27_file_transfer_sqli
+
+関連: CVE-2023-34362 ／ CWE-89 ／ OWASP Top 10:2025 A05 Injection ／ ASVS V1.2.4・V15.2.1
+CVSS は NVD の値（CVE-2023-34362: 9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H）。CISA の Known Exploited Vulnerabilities に 2023-06-02 追加。
+
+VOICEVOX:青山龍星

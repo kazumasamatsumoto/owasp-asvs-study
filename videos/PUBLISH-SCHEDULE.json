@@ -24,5 +24,6 @@
   { "id": "sIxkJNWsKD4", "video": "predictableRandom", "cwe": "CWE-330", "at": "2026-12-05T19:00:00+09:00" },
   { "id": "TWPUyMNwcLo", "video": "log4shell", "cwe": "CWE-917", "at": "2026-12-06T19:00:00+09:00" },
   { "id": "a2PYBlfMluw", "video": "assessmentVsPentest", "cwe": "—", "at": "2026-12-07T19:00:00+09:00" },
-  { "id": "NZhkXvHcBhM", "video": "raceCondition", "cwe": "CWE-367", "at": "2026-12-08T19:00:00+09:00" }
+  { "id": "NZhkXvHcBhM", "video": "raceCondition", "cwe": "CWE-367", "at": "2026-12-08T19:00:00+09:00" },
+  { "id": "jeCAeAzMvFE", "video": "moveit", "cwe": "CWE-89", "at": "2026-12-09T19:00:00+09:00" }
 ]

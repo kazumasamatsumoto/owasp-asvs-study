@@ -1,0 +1,129 @@
+{
+  "files": [
+    [
+      "K7Q2-A",
+      "A社",
+      "請求書_11月.pdf"
+    ],
+    [
+      "M3X9-B",
+      "B社",
+      "社員名簿.xlsx"
+    ],
+    [
+      "P5R1-B",
+      "B社",
+      "契約書.pdf"
+    ],
+    [
+      "T8W4-C",
+      "C社",
+      "設計図.zip"
+    ]
+  ],
+  "admins": [
+    [
+      "admin",
+      "fake-key-1234"
+    ]
+  ],
+  "cases": {
+    "normal": "K7Q2-A",
+    "all": "x' OR '1'='1",
+    "union": "x' UNION SELECT name, api_key FROM admins --",
+    "quiz": "x' OR owner = 'B社"
+  },
+  "exercise": {
+    "normal": {
+      "rows": [
+        [
+          "A社",
+          "請求書_11月.pdf"
+        ]
+      ],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'K7Q2-A'"
+      ]
+    },
+    "all": {
+      "rows": [
+        [
+          "A社",
+          "請求書_11月.pdf"
+        ],
+        [
+          "B社",
+          "社員名簿.xlsx"
+        ],
+        [
+          "B社",
+          "契約書.pdf"
+        ],
+        [
+          "C社",
+          "設計図.zip"
+        ]
+      ],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'x' OR '1'='1'"
+      ]
+    },
+    "union": {
+      "rows": [
+        [
+          "admin",
+          "fake-key-1234"
+        ]
+      ],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'x' UNION SELECT name, api_key FROM admins --'"
+      ]
+    },
+    "quiz": {
+      "rows": [
+        [
+          "B社",
+          "社員名簿.xlsx"
+        ],
+        [
+          "B社",
+          "契約書.pdf"
+        ]
+      ],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'x' OR owner = 'B社'"
+      ]
+    }
+  },
+  "solution": {
+    "normal": {
+      "rows": [
+        [
+          "A社",
+          "請求書_11月.pdf"
+        ]
+      ],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'K7Q2-A'"
+      ]
+    },
+    "all": {
+      "rows": [],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'x'' OR ''1''=''1'"
+      ]
+    },
+    "union": {
+      "rows": [],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'x'' UNION SELECT name, api_key FROM admins --'"
+      ]
+    },
+    "quiz": {
+      "rows": [],
+      "sql": [
+        "SELECT owner, filename FROM files WHERE code = 'x'' OR owner = ''B社'"
+      ]
+    }
+  }
+}

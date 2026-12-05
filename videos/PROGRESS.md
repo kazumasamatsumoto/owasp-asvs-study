@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 26 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 27 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@
 | 24 | 【事件編】Log4Shell（ログに書いた文字で乗っ取られる） | CWE-917（CVE-2021-44228） | labs/lab24 | log4shell | 予約済 | [TWPUyMNwcLo](https://youtu.be/TWPUyMNwcLo) | 4:55 | 2026-12-06 19:00 |
 | 25 | 【診断編】脆弱性診断とペネトレーションテストは何が違う | —（CWE-204・307・639 を例に） | labs/lab25 | assessmentVsPentest | 予約済 | [a2PYBlfMluw](https://youtu.be/a2PYBlfMluw) | 4:59 | 2026-12-07 19:00 |
 | 26 | 競合状態（クーポンの二重使用） | CWE-367 | labs/lab26 | raceCondition | 予約済 | [NZhkXvHcBhM](https://youtu.be/NZhkXvHcBhM) | 4:22 | 2026-12-08 19:00 |
-| 27 | 【事件編】MOVEit Transfer（ファイル転送の SQL インジェクション） | CWE-89（CVE-2023-34362） | — |  | 未 |  |  |  |
+| 27 | 【事件編】MOVEit Transfer（ファイル転送の SQL インジェクション） | CWE-89（CVE-2023-34362） | labs/lab27 | moveit | 予約済 | [jeCAeAzMvFE](https://youtu.be/jeCAeAzMvFE) | 4:42 | 2026-12-09 19:00 |
 | 28 | 【診断編】Web アプリ診断の 1 日（ヒアリングから報告まで） | — | — |  | 未 |  |  |  |
 | 29 | ReDoS（正規表現で止まる） | CWE-1333 | — |  | 未 |  |  |  |
 | 30 | 【事件編】Heartbleed（言われた長さだけメモリを返す） | CWE-125（CVE-2014-0160） | — |  | 未 |  |  |  |

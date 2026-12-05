@@ -28,4 +28,5 @@ export const THUMBS: Record<string, Thumb> = {
   log4shell: { cwe: 'CVE-2021-44228', title: 'Log4\nShell', hook: 'ログの1行で乗っ取り', glyph: '${jndi:', tags: ['事件編', 'Log4j', 'CVSS 10.0'] },
   assessmentVsPentest: { cwe: '診断編', title: '診断と\nペンテスト', hook: '広く見るか深く入るか', glyph: 'goal: admin', tags: ['一覧', 'ゴール', '道すじ'] },
   raceCondition: { cwe: 'CWE-367', title: '競合状態', hook: 'クーポンが10回使えた', glyph: '×10', tags: ['TOCTOU', 'ロック', 'クーポン'] },
+  moveit: { cwe: 'CVE-2023-34362', title: 'MOVEit\nTransfer', hook: '番号欄で全社のファイル', glyph: 'UNION', tags: ['事件編', 'SQLi', 'CVSS 9.8'] },
 };
