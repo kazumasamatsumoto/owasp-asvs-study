@@ -31,5 +31,6 @@
   { "id": "UhGuWuOMMUE", "video": "heartbleed", "cwe": "CWE-125", "at": "2026-12-11T07:00:00+09:00" },
   { "id": "ETRxvjmUHf4", "video": "autoScanner", "cwe": "—", "at": "2026-12-11T19:00:00+09:00" },
   { "id": "liP05GLM3cc", "video": "prototypePollution", "cwe": "CWE-1321", "at": "2026-12-12T07:00:00+09:00" },
-  { "id": "N2nnB_7U5uQ", "video": "struts", "cwe": "CWE-755", "at": "2026-12-12T19:00:00+09:00" }
+  { "id": "N2nnB_7U5uQ", "video": "struts", "cwe": "CWE-755", "at": "2026-12-12T19:00:00+09:00" },
+  { "id": "99kO_piq5Mc", "video": "assessmentReport", "cwe": "—", "at": "2026-12-13T07:00:00+09:00" }
 ]

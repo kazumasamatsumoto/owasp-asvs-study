@@ -1,0 +1,220 @@
+{
+  "findings": [
+    {
+      "no": 1,
+      "title": "番号を変えると 他人の問い合わせが見える",
+      "cwe": "CWE-639",
+      "影響": "大",
+      "起こりやすさ": "高",
+      "再現": [
+        "alice",
+        "/ticket",
+        {
+          "id": "2"
+        }
+      ],
+      "証拠": [
+        "状態",
+        200
+      ],
+      "対策": "持ち主かどうかを、サーバーで毎回確かめる",
+      "severity": "高"
+    },
+    {
+      "no": 2,
+      "title": "エラーに ファイル名と行番号が出る",
+      "cwe": "CWE-209",
+      "影響": "中",
+      "起こりやすさ": "高",
+      "再現": [
+        "alice",
+        "/ticket",
+        {
+          "id": "abc"
+        }
+      ],
+      "証拠": [
+        "本文",
+        "tickets.py"
+      ],
+      "対策": "エラーは、決まった短い文だけ返す",
+      "severity": "中"
+    },
+    {
+      "no": 3,
+      "title": "Cookie に HttpOnly がない",
+      "cwe": "CWE-1004",
+      "影響": "中",
+      "起こりやすさ": "低",
+      "再現": [
+        "alice",
+        "/ticket",
+        {
+          "id": "1"
+        }
+      ],
+      "証拠": [
+        "Cookie に無い",
+        "HttpOnly"
+      ],
+      "対策": "セッションの Cookie に HttpOnly をつける",
+      "severity": "低"
+    },
+    {
+      "no": 4,
+      "title": "Server ヘッダに 製品名と版が出る",
+      "cwe": "CWE-200",
+      "影響": "小",
+      "起こりやすさ": "低",
+      "再現": [
+        "alice",
+        "/ticket",
+        {
+          "id": "1"
+        }
+      ],
+      "証拠": [
+        "ヘッダ",
+        "Server"
+      ],
+      "対策": "版を出さない（ソフトの更新は別に必要）",
+      "severity": "情報"
+    }
+  ],
+  "plan": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "exercise": [
+    {
+      "no": 1,
+      "reproduced": true,
+      "reply": [
+        200,
+        {
+          "Server": "Toiawase/1.2.0 Python/3.9.1",
+          "Set-Cookie": "sid=s3cr3t; Path=/"
+        },
+        "引っ越したので住所を変えたい"
+      ]
+    },
+    {
+      "no": 2,
+      "reproduced": true,
+      "reply": [
+        500,
+        {
+          "Server": "Toiawase/1.2.0 Python/3.9.1",
+          "Set-Cookie": "sid=s3cr3t; Path=/"
+        },
+        "エラー: ValueError(\"invalid literal for int() with base 10: 'abc'\") (tickets.py 42 行目)"
+      ]
+    },
+    {
+      "no": 3,
+      "reproduced": true,
+      "reply": [
+        200,
+        {
+          "Server": "Toiawase/1.2.0 Python/3.9.1",
+          "Set-Cookie": "sid=s3cr3t; Path=/"
+        },
+        "請求書を再発行してください"
+      ]
+    },
+    {
+      "no": 4,
+      "reproduced": true,
+      "reply": [
+        200,
+        {
+          "Server": "Toiawase/1.2.0 Python/3.9.1",
+          "Set-Cookie": "sid=s3cr3t; Path=/"
+        },
+        "請求書を再発行してください"
+      ]
+    }
+  ],
+  "solution": [
+    {
+      "no": 1,
+      "reproduced": false,
+      "reply": [
+        404,
+        {
+          "Set-Cookie": "sid=s3cr3t; Path=/; HttpOnly; Secure; SameSite=Lax"
+        },
+        "見つかりません"
+      ]
+    },
+    {
+      "no": 2,
+      "reproduced": false,
+      "reply": [
+        404,
+        {
+          "Set-Cookie": "sid=s3cr3t; Path=/; HttpOnly; Secure; SameSite=Lax"
+        },
+        "見つかりません"
+      ]
+    },
+    {
+      "no": 3,
+      "reproduced": false,
+      "reply": [
+        200,
+        {
+          "Set-Cookie": "sid=s3cr3t; Path=/; HttpOnly; Secure; SameSite=Lax"
+        },
+        "請求書を再発行してください"
+      ]
+    },
+    {
+      "no": 4,
+      "reproduced": false,
+      "reply": [
+        200,
+        {
+          "Set-Cookie": "sid=s3cr3t; Path=/; HttpOnly; Secure; SameSite=Lax"
+        },
+        "請求書を再発行してください"
+      ]
+    }
+  ],
+  "renumbered": {
+    "report_step": {
+      "send": [
+        "alice",
+        "/ticket",
+        {
+          "id": "2"
+        }
+      ],
+      "reply": [
+        404,
+        {},
+        "見つかりません"
+      ],
+      "reproduced": false
+    },
+    "known_id": {
+      "send": [
+        "alice",
+        "/ticket",
+        {
+          "id": "k3v8p5"
+        }
+      ],
+      "reply": [
+        200,
+        {
+          "Server": "Toiawase/1.2.0 Python/3.9.1",
+          "Set-Cookie": "sid=s3cr3t; Path=/"
+        },
+        "引っ越したので住所を変えたい"
+      ]
+    }
+  }
+}
