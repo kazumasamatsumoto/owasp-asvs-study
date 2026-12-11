@@ -110,6 +110,9 @@ import clickjackingDurations from './videos/clickjacking/durations.json';
 import { SCRIPT as XZ_UTILS } from './videos/xzUtils/script';
 import { SCENES as XZ_UTILS_SCENES } from './videos/xzUtils/Scenes';
 import xzUtilsDurations from './videos/xzUtils/durations.json';
+import { SCRIPT as SOURCE_CODE_SCAN } from './videos/sourceCodeScan/script';
+import { SCENES as SOURCE_CODE_SCAN_SCENES } from './videos/sourceCodeScan/Scenes';
+import sourceCodeScanDurations from './videos/sourceCodeScan/durations.json';
 import autoScannerDurations from './videos/autoScanner/durations.json';
 import assessmentReportDurations from './videos/assessmentReport/durations.json';
 
@@ -157,6 +160,7 @@ const prototypePollution = makeVideo('prototypePollution', PROTOTYPEPOLLUTION, P
 const struts = makeVideo('struts', STRUTS, STRUTS_SCENES, strutsDurations, { credit });
 const clickjacking = makeVideo('clickjacking', CLICKJACKING, CLICKJACKING_SCENES, clickjackingDurations, { credit });
 const xzUtils = makeVideo('xzUtils', XZ_UTILS, XZ_UTILS_SCENES, xzUtilsDurations, { credit });
+const sourceCodeScan = makeVideo('sourceCodeScan', SOURCE_CODE_SCAN, SOURCE_CODE_SCAN_SCENES, sourceCodeScanDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -197,6 +201,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Struts" component={struts.Video} durationInFrames={struts.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Clickjacking" component={clickjacking.Video} durationInFrames={clickjacking.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="XzUtils" component={xzUtils.Video} durationInFrames={xzUtils.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SourceCodeScan" component={sourceCodeScan.Video} durationInFrames={sourceCodeScan.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

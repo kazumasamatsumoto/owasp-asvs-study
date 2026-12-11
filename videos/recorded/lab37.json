@@ -1,0 +1,94 @@
+{
+  "exercise": {
+    "lines": 37,
+    "alerts": [
+      [
+        "高",
+        "CWE-89",
+        "sql-fstring",
+        19
+      ],
+      [
+        "高",
+        "CWE-89",
+        "sql-fstring",
+        23
+      ],
+      [
+        "高",
+        "CWE-78",
+        "shell-true",
+        28
+      ],
+      [
+        "中",
+        "CWE-798",
+        "hardcoded-secret",
+        6
+      ]
+    ],
+    "ignored": [],
+    "checks": {
+      "sql": [
+        [
+          "alice",
+          "alice@example.com"
+        ],
+        [
+          "bob",
+          "bob@example.com"
+        ]
+      ],
+      "count": 2,
+      "shell": "box\nHACKED\n",
+      "secret": true,
+      "owner": "指輪"
+    }
+  },
+  "solution": {
+    "lines": 39,
+    "alerts": [],
+    "ignored": [
+      [
+        "高",
+        "CWE-89",
+        "sql-fstring",
+        25
+      ]
+    ],
+    "checks": {
+      "sql": [],
+      "count": 2,
+      "shell": "box; echo HACKED\n",
+      "secret": false,
+      "owner": null
+    }
+  },
+  "quiz": {
+    "line": "return db.execute(f\"SELECT COUNT(*) FROM {table}\").fetchone()[0]  # nosast: TABLE は定数（人が確かめた）",
+    "kept": {
+      "lines": 39,
+      "alerts": [],
+      "ignored": [
+        [
+          "高",
+          "CWE-89",
+          "sql-fstring",
+          25
+        ]
+      ]
+    },
+    "removed": {
+      "lines": 39,
+      "alerts": [
+        [
+          "高",
+          "CWE-89",
+          "sql-fstring",
+          25
+        ]
+      ],
+      "ignored": []
+    }
+  }
+}
