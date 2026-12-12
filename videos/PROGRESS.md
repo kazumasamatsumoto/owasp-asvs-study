@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 38 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 39 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@
 | 36 | 【事件編】xz utils（圧縮ライブラリに仕込まれた裏口） | CWE-506（CVE-2024-3094） | labs/lab36 | xzUtils | 予約済 | [v9d0ixnIiy8](https://youtu.be/v9d0ixnIiy8) | 5:56 | 2026-12-14 7:00 |
 | 37 | 【診断編】ソースコード診断（Semgrep と同じ考え方のルール検査・誤検知・見逃し） | —（CWE-89・78・798・639 を例に） | labs/lab37 | sourceCodeScan | 予約済 | [R18djJYqb1k](https://youtu.be/R18djJYqb1k) | 4:40 | 2026-12-14 19:00 |
 | 38 | ログへの機密情報の書き込み | CWE-532 | labs/lab38 | logSecrets | 予約済 | [Mos5WBHrHr0](https://youtu.be/Mos5WBHrHr0) | 4:35 | 2026-12-15 7:00 |
-| 39 | 【事件編】Citrix Bleed（セッションがメモリから漏れる） | CWE-119（CVE-2023-4966） | — |  | 未 |  |  |  |
+| 39 | 【事件編】Citrix Bleed（セッションがメモリから漏れる） | CWE-119（CVE-2023-4966） | labs/lab39 | citrixBleed | 予約済 | [RQHP0yvAbDk](https://youtu.be/RQHP0yvAbDk) | 4:45 | 2026-12-15 19:00 |
 | 40 | 【診断編】使っているライブラリの診断（pip-audit・npm audit） | — | — |  | 未 |  |  |  |
 | 41 | ログインジェクション | CWE-117 | — |  | 未 |  |  |  |
 | 42 | 【事件編】Shellshock（環境変数でコマンドが動く） | CWE-78（CVE-2014-6271） | — |  | 未 |  |  |  |

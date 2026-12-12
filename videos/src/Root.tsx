@@ -116,6 +116,9 @@ import sourceCodeScanDurations from './videos/sourceCodeScan/durations.json';
 import { SCRIPT as LOG_SECRETS } from './videos/logSecrets/script';
 import { SCENES as LOG_SECRETS_SCENES } from './videos/logSecrets/Scenes';
 import logSecretsDurations from './videos/logSecrets/durations.json';
+import { SCRIPT as CITRIX_BLEED } from './videos/citrixBleed/script';
+import { SCENES as CITRIX_BLEED_SCENES } from './videos/citrixBleed/Scenes';
+import citrixBleedDurations from './videos/citrixBleed/durations.json';
 import autoScannerDurations from './videos/autoScanner/durations.json';
 import assessmentReportDurations from './videos/assessmentReport/durations.json';
 
@@ -165,6 +168,7 @@ const clickjacking = makeVideo('clickjacking', CLICKJACKING, CLICKJACKING_SCENES
 const xzUtils = makeVideo('xzUtils', XZ_UTILS, XZ_UTILS_SCENES, xzUtilsDurations, { credit });
 const sourceCodeScan = makeVideo('sourceCodeScan', SOURCE_CODE_SCAN, SOURCE_CODE_SCAN_SCENES, sourceCodeScanDurations, { credit });
 const logSecrets = makeVideo('logSecrets', LOG_SECRETS, LOG_SECRETS_SCENES, logSecretsDurations, { credit });
+const citrixBleed = makeVideo('citrixBleed', CITRIX_BLEED, CITRIX_BLEED_SCENES, citrixBleedDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -207,6 +211,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="XzUtils" component={xzUtils.Video} durationInFrames={xzUtils.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SourceCodeScan" component={sourceCodeScan.Video} durationInFrames={sourceCodeScan.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogSecrets" component={logSecrets.Video} durationInFrames={logSecrets.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="CitrixBleed" component={citrixBleed.Video} durationInFrames={citrixBleed.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

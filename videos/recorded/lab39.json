@@ -1,0 +1,61 @@
+{
+  "others": "token=9c1e7a3f52d0b846;user=sato;mfa=ok;",
+  "cases": {
+    "normal": {
+      "host": "vpn.example.com",
+      "hostLen": 15
+    },
+    "leak": {
+      "host": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "hostLen": 70
+    },
+    "quiz": {
+      "host": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "hostLen": 30
+    }
+  },
+  "buf": 48,
+  "memory": "................................................token=9c1e7a3f52d0b846;user=sato;mfa=ok;........................................",
+  "exercise": {
+    "normal": {
+      "bytes": 36,
+      "wanted": 36,
+      "text": "{\"issuer\":\"https://vpn.example.com\"}"
+    },
+    "leak": {
+      "bytes": 91,
+      "wanted": 91,
+      "text": "{\"issuer\":\"https://AAAAAAAAAAAAAAAAAAAAAAAAAAAAAtoken=9c1e7a3f52d0b846;user=sato;mfa=ok;..."
+    },
+    "quiz": {
+      "bytes": 51,
+      "wanted": 51,
+      "text": "{\"issuer\":\"https://AAAAAAAAAAAAAAAAAAAAAAAAAAAAAtok"
+    },
+    "stolen": "9c1e7a3f52d0b846",
+    "whoami": "sato",
+    "beforeKill": "sato",
+    "afterKill": "sato"
+  },
+  "solution": {
+    "normal": {
+      "bytes": 36,
+      "wanted": 36,
+      "text": "{\"issuer\":\"https://vpn.example.com\"}"
+    },
+    "leak": {
+      "bytes": 0,
+      "wanted": 91,
+      "text": ""
+    },
+    "quiz": {
+      "bytes": 0,
+      "wanted": 51,
+      "text": ""
+    },
+    "stolen": null,
+    "whoami": null,
+    "beforeKill": "sato",
+    "afterKill": null
+  }
+}

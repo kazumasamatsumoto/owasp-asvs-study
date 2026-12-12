@@ -1,0 +1,17 @@
+2023 年に公表された Citrix Bleed（CVE-2023-4966）は、社外から社内に入る VPN・ログインの入口になる機器 NetScaler ADC と NetScaler Gateway で、ログインなしで機器のメモリにある機密情報（セッションのトークンなど）が漏れた脆弱性です。何が起きたかを NVD と CISA で確かめ、受付の伝票の例えと、同じ仕組みだけを持つ手元の小さなアプリを実際に動かした記録で解説します。長い Host ヘッダで漏れたトークンだけで、パスワードも二段階認証もなしにその人として入れること、更新だけでは盗まれたトークンが使えたままになることも記録で見せます。
+
+0:00 Citrix Bleed とは
+0:25 1. どんなソフトで、何が起きたか（NVD の CVSS 7.5・Citrix の評価 9.4）
+1:11 2. 受付の伝票で考える
+2:06 3. 手元で再現する（長い Host でトークンが漏れ、そのトークンでログイン済みになる）
+3:07 4. どう直すか（書けた長さだけ送る・更新の後にセッションを全部切る）
+3:47 まとめ
+4:11 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab39_session_token_leak のソースそのままです。本物の NetScaler や攻撃コードは使っていません。メモリは Python の bytearray（128 バイト）で、トークン・名前は作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab39_session_token_leak
+
+関連: CVE-2023-4966 ／ CWE-119 ／ OWASP Top 10:2025 A03 Software Supply Chain Failures ／ ASVS V1.4.1・V7.4.1・V15.2.1
+CVSS は NVD の値（CVE-2023-4966: 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N）。Citrix（CNA）の評価は 9.4 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L で、CWE-119 も Citrix の分類です。Citrix の告知は CTX579459（2023-10-10）。CISA の Known Exploited Vulnerabilities に 2023-10-18 追加。
+
+VOICEVOX:青山龍星
