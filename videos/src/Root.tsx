@@ -113,6 +113,9 @@ import xzUtilsDurations from './videos/xzUtils/durations.json';
 import { SCRIPT as SOURCE_CODE_SCAN } from './videos/sourceCodeScan/script';
 import { SCENES as SOURCE_CODE_SCAN_SCENES } from './videos/sourceCodeScan/Scenes';
 import sourceCodeScanDurations from './videos/sourceCodeScan/durations.json';
+import { SCRIPT as LOG_SECRETS } from './videos/logSecrets/script';
+import { SCENES as LOG_SECRETS_SCENES } from './videos/logSecrets/Scenes';
+import logSecretsDurations from './videos/logSecrets/durations.json';
 import autoScannerDurations from './videos/autoScanner/durations.json';
 import assessmentReportDurations from './videos/assessmentReport/durations.json';
 
@@ -161,6 +164,7 @@ const struts = makeVideo('struts', STRUTS, STRUTS_SCENES, strutsDurations, { cre
 const clickjacking = makeVideo('clickjacking', CLICKJACKING, CLICKJACKING_SCENES, clickjackingDurations, { credit });
 const xzUtils = makeVideo('xzUtils', XZ_UTILS, XZ_UTILS_SCENES, xzUtilsDurations, { credit });
 const sourceCodeScan = makeVideo('sourceCodeScan', SOURCE_CODE_SCAN, SOURCE_CODE_SCAN_SCENES, sourceCodeScanDurations, { credit });
+const logSecrets = makeVideo('logSecrets', LOG_SECRETS, LOG_SECRETS_SCENES, logSecretsDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -202,6 +206,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Clickjacking" component={clickjacking.Video} durationInFrames={clickjacking.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="XzUtils" component={xzUtils.Video} durationInFrames={xzUtils.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SourceCodeScan" component={sourceCodeScan.Video} durationInFrames={sourceCodeScan.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="LogSecrets" component={logSecrets.Video} durationInFrames={logSecrets.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

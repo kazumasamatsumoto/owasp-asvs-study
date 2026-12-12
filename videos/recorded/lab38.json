@@ -1,0 +1,64 @@
+{
+  "password": "Tulip-2026!",
+  "card": "4111 1111 1111 1111",
+  "exercise": {
+    "token": "326dc59279ff956a",
+    "steps": [
+      {
+        "what": "ログイン",
+        "status": 200
+      },
+      {
+        "what": "自分の情報",
+        "status": 200
+      },
+      {
+        "what": "カード番号の登録",
+        "status": 200
+      }
+    ],
+    "log": [
+      "POST /login headers={} form={'user': 'alice', 'password': 'Tulip-2026!'} -> 200",
+      "GET /me headers={'Authorization': 'Bearer 326dc59279ff956a'} form={} -> 200",
+      "POST /card headers={'Authorization': 'Bearer 326dc59279ff956a'} form={'card_number': '4111 1111 1111 1111'} -> 200"
+    ],
+    "attack": {
+      "found": {
+        "password": "Tulip-2026!",
+        "token": "326dc59279ff956a",
+        "card_number": "4111 1111 1111 1111"
+      },
+      "useToken": {
+        "status": 200,
+        "user": "alice"
+      }
+    },
+    "typoLog": "POST /login headers={} form={'user': 'Tulip-2026!', 'password': ''} -> 401"
+  },
+  "solution": {
+    "token": "db873991387eebb3",
+    "steps": [
+      {
+        "what": "ログイン",
+        "status": 200
+      },
+      {
+        "what": "自分の情報",
+        "status": 200
+      },
+      {
+        "what": "カード番号の登録",
+        "status": 200
+      }
+    ],
+    "log": [
+      "POST /login user=alice -> 200",
+      "GET /me user=alice -> 200",
+      "POST /card user=alice -> 200"
+    ],
+    "attack": {
+      "found": {}
+    },
+    "typoLog": "POST /login user=- -> 401"
+  }
+}

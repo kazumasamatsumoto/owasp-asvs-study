@@ -39,4 +39,5 @@ export const THUMBS: Record<string, Thumb> = {
   clickjacking: { cwe: 'CWE-1021', title: 'クリック\nジャッキング', hook: '押したら消えた', glyph: 'opacity:0', tags: ['透明な枠', 'iframe', 'frame-ancestors'] },
   xzUtils: { cwe: 'CVE-2024-3094', title: 'xz utils\nの裏口', hook: 'Git はきれいなのに', glyph: 'unpack', tags: ['事件編', 'サプライチェーン', 'CVSS 10.0'] },
   sourceCodeScan: { cwe: '診断編', title: 'ソース\nコード診断', hook: '警告4件・1件は誤検知', glyph: 'f"{x}"', tags: ['Semgrep', 'SAST', '見逃し'] },
+  logSecrets: { cwe: 'CWE-532', title: 'ログに\n書いた秘密', hook: 'ログからなりすまし', glyph: "'password':", tags: ['ログ', 'トークン', 'Kubernetes'] },
 };

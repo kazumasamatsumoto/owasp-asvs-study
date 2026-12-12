@@ -35,5 +35,6 @@
   { "id": "99kO_piq5Mc", "video": "assessmentReport", "cwe": "—", "at": "2026-12-13T07:00:00+09:00" },
   { "id": "zJqslYFogjs", "video": "clickjacking", "cwe": "CWE-1021", "at": "2026-12-13T19:00:00+09:00" },
   { "id": "v9d0ixnIiy8", "video": "xzUtils", "cwe": "CWE-506", "at": "2026-12-14T07:00:00+09:00" },
-  { "id": "R18djJYqb1k", "video": "sourceCodeScan", "cwe": "—", "at": "2026-12-14T19:00:00+09:00" }
+  { "id": "R18djJYqb1k", "video": "sourceCodeScan", "cwe": "—", "at": "2026-12-14T19:00:00+09:00" },
+  { "id": "Mos5WBHrHr0", "video": "logSecrets", "cwe": "CWE-532", "at": "2026-12-15T07:00:00+09:00" }
 ]
