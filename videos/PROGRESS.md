@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 40 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 41 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@
 | 38 | ログへの機密情報の書き込み | CWE-532 | labs/lab38 | logSecrets | 予約済 | [Mos5WBHrHr0](https://youtu.be/Mos5WBHrHr0) | 4:35 | 2026-12-15 7:00 |
 | 39 | 【事件編】Citrix Bleed（セッションがメモリから漏れる） | CWE-119（CVE-2023-4966） | labs/lab39 | citrixBleed | 予約済 | [RQHP0yvAbDk](https://youtu.be/RQHP0yvAbDk) | 4:45 | 2026-12-15 19:00 |
 | 40 | 【診断編】使っているライブラリの診断（pip-audit・npm audit と同じ考え方の照らし合わせ・版を決めない・連れてきた部品） | —（CWE-1395 を例に） | labs/lab40 | dependencyAudit | 予約済 | [Al4i6RVoj7s](https://youtu.be/Al4i6RVoj7s) | 4:28 | 2026-12-16 7:00 |
-| 41 | ログインジェクション | CWE-117 | — |  | 未 |  |  |  |
+| 41 | ログインジェクション | CWE-117 | labs/lab41 | logInjection | 予約済 | [WCLoeUDe7Kw](https://youtu.be/WCLoeUDe7Kw) | 4:42 | 2026-12-16 19:00 |
 | 42 | 【事件編】Shellshock（環境変数でコマンドが動く） | CWE-78（CVE-2014-6271） | — |  | 未 |  |  |  |
 | 43 | 【診断編】診断でよく指摘されること（ヘッダ・Cookie・エラー表示） | — | — |  | 未 |  |  |  |
 | 44 | 不適切な入力検証（マイナスの個数） | CWE-20 | — |  | 未 |  |  |  |

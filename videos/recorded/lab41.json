@@ -1,0 +1,125 @@
+{
+  "fake": "2026-12-16 10:00:02 login ok user=admin",
+  "exercise": {
+    "lf": {
+      "typed": "mallory\n2026-12-16 10:00:02 login ok user=admin",
+      "results": [
+        true,
+        false
+      ],
+      "lines": [
+        "2026-12-16 10:00:01 login ok user=alice",
+        "2026-12-16 10:00:02 login failed user=mallory",
+        "2026-12-16 10:00:02 login ok user=admin"
+      ],
+      "events": [
+        [
+          "2026-12-16 10:00:01",
+          "ok",
+          "alice"
+        ],
+        [
+          "2026-12-16 10:00:02",
+          "failed",
+          "mallory"
+        ],
+        [
+          "2026-12-16 10:00:02",
+          "ok",
+          "admin"
+        ]
+      ],
+      "logins": [
+        "2026-12-16 10:00:01 alice",
+        "2026-12-16 10:00:02 admin"
+      ]
+    },
+    "cr": {
+      "typed": "mallory\r2026-12-16 10:00:02 login ok user=admin",
+      "results": [
+        true,
+        false
+      ],
+      "lines": [
+        "2026-12-16 10:00:01 login ok user=alice",
+        "2026-12-16 10:00:02 login failed user=mallory",
+        "2026-12-16 10:00:02 login ok user=admin"
+      ],
+      "events": [
+        [
+          "2026-12-16 10:00:01",
+          "ok",
+          "alice"
+        ],
+        [
+          "2026-12-16 10:00:02",
+          "failed",
+          "mallory"
+        ],
+        [
+          "2026-12-16 10:00:02",
+          "ok",
+          "admin"
+        ]
+      ],
+      "logins": [
+        "2026-12-16 10:00:01 alice",
+        "2026-12-16 10:00:02 admin"
+      ]
+    }
+  },
+  "solution": {
+    "lf": {
+      "typed": "mallory\n2026-12-16 10:00:02 login ok user=admin",
+      "results": [
+        true,
+        false
+      ],
+      "lines": [
+        "2026-12-16 10:00:01 login ok user='alice'",
+        "2026-12-16 10:00:02 login failed user='mallory\\n2026-12-16 10:00:02 login ok user=admin'"
+      ],
+      "events": [
+        [
+          "2026-12-16 10:00:01",
+          "ok",
+          "alice"
+        ],
+        [
+          "2026-12-16 10:00:02",
+          "failed",
+          "mallory\\n2026-12-16 10:00:02 login ok user=admin"
+        ]
+      ],
+      "logins": [
+        "2026-12-16 10:00:01 alice"
+      ]
+    },
+    "cr": {
+      "typed": "mallory\r2026-12-16 10:00:02 login ok user=admin",
+      "results": [
+        true,
+        false
+      ],
+      "lines": [
+        "2026-12-16 10:00:01 login ok user='alice'",
+        "2026-12-16 10:00:02 login failed user='mallory\\r2026-12-16 10:00:02 login ok user=admin'"
+      ],
+      "events": [
+        [
+          "2026-12-16 10:00:01",
+          "ok",
+          "alice"
+        ],
+        [
+          "2026-12-16 10:00:02",
+          "failed",
+          "mallory\\r2026-12-16 10:00:02 login ok user=admin"
+        ]
+      ],
+      "logins": [
+        "2026-12-16 10:00:01 alice"
+      ]
+    }
+  }
+}

@@ -42,4 +42,5 @@ export const THUMBS: Record<string, Thumb> = {
   logSecrets: { cwe: 'CWE-532', title: 'ログに\n書いた秘密', hook: 'ログからなりすまし', glyph: "'password':", tags: ['ログ', 'トークン', 'Kubernetes'] },
   citrixBleed: { cwe: 'CVE-2023-4966', title: 'Citrix\nBleed', hook: 'Host を長くしたら漏れた', glyph: 'snprintf', tags: ['事件編', 'セッション', 'VPN'] },
   dependencyAudit: { cwe: '診断編', title: 'ライブラリ\nの診断', hook: '調べ直したら3件→5件', glyph: '==2.28.0', tags: ['pip-audit', 'npm audit', '部品表'] },
+  logInjection: { cwe: 'CWE-117', title: 'ログ\nインジェクション', hook: '改行1つで偽の記録', glyph: '\\n', tags: ['ログ', '改行', 'Django'] },
 };
