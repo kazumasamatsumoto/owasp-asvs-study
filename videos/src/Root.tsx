@@ -119,6 +119,9 @@ import logSecretsDurations from './videos/logSecrets/durations.json';
 import { SCRIPT as CITRIX_BLEED } from './videos/citrixBleed/script';
 import { SCENES as CITRIX_BLEED_SCENES } from './videos/citrixBleed/Scenes';
 import citrixBleedDurations from './videos/citrixBleed/durations.json';
+import { SCRIPT as DEPENDENCY_AUDIT } from './videos/dependencyAudit/script';
+import { SCENES as DEPENDENCY_AUDIT_SCENES } from './videos/dependencyAudit/Scenes';
+import dependencyAuditDurations from './videos/dependencyAudit/durations.json';
 import autoScannerDurations from './videos/autoScanner/durations.json';
 import assessmentReportDurations from './videos/assessmentReport/durations.json';
 
@@ -169,6 +172,7 @@ const xzUtils = makeVideo('xzUtils', XZ_UTILS, XZ_UTILS_SCENES, xzUtilsDurations
 const sourceCodeScan = makeVideo('sourceCodeScan', SOURCE_CODE_SCAN, SOURCE_CODE_SCAN_SCENES, sourceCodeScanDurations, { credit });
 const logSecrets = makeVideo('logSecrets', LOG_SECRETS, LOG_SECRETS_SCENES, logSecretsDurations, { credit });
 const citrixBleed = makeVideo('citrixBleed', CITRIX_BLEED, CITRIX_BLEED_SCENES, citrixBleedDurations, { credit });
+const dependencyAudit = makeVideo('dependencyAudit', DEPENDENCY_AUDIT, DEPENDENCY_AUDIT_SCENES, dependencyAuditDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -212,6 +216,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SourceCodeScan" component={sourceCodeScan.Video} durationInFrames={sourceCodeScan.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogSecrets" component={logSecrets.Video} durationInFrames={logSecrets.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CitrixBleed" component={citrixBleed.Video} durationInFrames={citrixBleed.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="DependencyAudit" component={dependencyAudit.Video} durationInFrames={dependencyAudit.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
     ))}

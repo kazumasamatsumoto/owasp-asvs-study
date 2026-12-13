@@ -41,4 +41,5 @@ export const THUMBS: Record<string, Thumb> = {
   sourceCodeScan: { cwe: '診断編', title: 'ソース\nコード診断', hook: '警告4件・1件は誤検知', glyph: 'f"{x}"', tags: ['Semgrep', 'SAST', '見逃し'] },
   logSecrets: { cwe: 'CWE-532', title: 'ログに\n書いた秘密', hook: 'ログからなりすまし', glyph: "'password':", tags: ['ログ', 'トークン', 'Kubernetes'] },
   citrixBleed: { cwe: 'CVE-2023-4966', title: 'Citrix\nBleed', hook: 'Host を長くしたら漏れた', glyph: 'snprintf', tags: ['事件編', 'セッション', 'VPN'] },
+  dependencyAudit: { cwe: '診断編', title: 'ライブラリ\nの診断', hook: '調べ直したら3件→5件', glyph: '==2.28.0', tags: ['pip-audit', 'npm audit', '部品表'] },
 };

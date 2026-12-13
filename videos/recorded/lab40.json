@@ -1,0 +1,162 @@
+{
+  "advisories": [
+    {
+      "id": "CVE-2020-14343",
+      "package": "pyyaml",
+      "ranges": [
+        [
+          "0",
+          "5.4"
+        ]
+      ],
+      "cvss": 9.8,
+      "summary": "full_load で読むと任意のコードが動く"
+    },
+    {
+      "id": "CVE-2022-22817",
+      "package": "pillow",
+      "ranges": [
+        [
+          "0",
+          "9.0.0"
+        ]
+      ],
+      "cvss": 9.8,
+      "summary": "ImageMath.eval で任意の式が動く"
+    },
+    {
+      "id": "CVE-2023-43804",
+      "package": "urllib3",
+      "ranges": [
+        [
+          "0",
+          "1.26.17"
+        ],
+        [
+          "2.0.0",
+          "2.0.6"
+        ]
+      ],
+      "cvss": 8.1,
+      "summary": "別のサイトへの転送で Cookie ヘッダが漏れる"
+    },
+    {
+      "id": "CVE-2023-32681",
+      "package": "requests",
+      "ranges": [
+        [
+          "2.3.0",
+          "2.31.0"
+        ]
+      ],
+      "cvss": 6.1,
+      "summary": "転送先に Proxy-Authorization ヘッダが漏れる"
+    },
+    {
+      "id": "CVE-2020-28493",
+      "package": "jinja2",
+      "ranges": [
+        [
+          "0",
+          "2.11.3"
+        ]
+      ],
+      "cvss": 5.3,
+      "summary": "urlize の正規表現で止まる（ReDoS）"
+    }
+  ],
+  "exercise": {
+    "requirements": {
+      "checked": 3,
+      "found": [
+        [
+          9.8,
+          "Pillow",
+          "8.4.0",
+          "CVE-2022-22817",
+          "9.0.0"
+        ],
+        [
+          9.8,
+          "PyYAML",
+          "5.3.1",
+          "CVE-2020-14343",
+          "5.4"
+        ],
+        [
+          6.1,
+          "requests",
+          "2.28.0",
+          "CVE-2023-32681",
+          "2.31.0"
+        ]
+      ],
+      "unknown": [
+        "Jinja2"
+      ]
+    },
+    "installed": {
+      "checked": 9,
+      "found": [
+        [
+          9.8,
+          "Pillow",
+          "8.4.0",
+          "CVE-2022-22817",
+          "9.0.0"
+        ],
+        [
+          9.8,
+          "PyYAML",
+          "5.3.1",
+          "CVE-2020-14343",
+          "5.4"
+        ],
+        [
+          8.1,
+          "urllib3",
+          "1.26.9",
+          "CVE-2023-43804",
+          "1.26.17"
+        ],
+        [
+          6.1,
+          "requests",
+          "2.28.0",
+          "CVE-2023-32681",
+          "2.31.0"
+        ],
+        [
+          5.3,
+          "Jinja2",
+          "2.11.2",
+          "CVE-2020-28493",
+          "2.11.3"
+        ]
+      ],
+      "unknown": []
+    }
+  },
+  "solution": {
+    "requirements": {
+      "checked": 4,
+      "found": [],
+      "unknown": []
+    },
+    "installed": {
+      "checked": 9,
+      "found": [],
+      "unknown": []
+    }
+  },
+  "quiz": {
+    "line": "requests>=2.31.0",
+    "result": {
+      "checked": 3,
+      "found": [],
+      "unknown": [
+        "requests>=2.31.0"
+      ]
+    }
+  }
+}
