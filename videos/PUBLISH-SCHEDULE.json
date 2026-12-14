@@ -40,5 +40,6 @@
   { "id": "RQHP0yvAbDk", "video": "citrixBleed", "cwe": "CWE-119", "at": "2026-12-15T19:00:00+09:00" },
   { "id": "Al4i6RVoj7s", "video": "dependencyAudit", "cwe": "—", "at": "2026-12-16T07:00:00+09:00" },
   { "id": "WCLoeUDe7Kw", "video": "logInjection", "cwe": "CWE-117", "at": "2026-12-16T19:00:00+09:00" },
-  { "id": "fTuAyO4f2aw", "video": "shellshock", "cwe": "CWE-78", "at": "2026-12-17T07:00:00+09:00" }
+  { "id": "fTuAyO4f2aw", "video": "shellshock", "cwe": "CWE-78", "at": "2026-12-17T07:00:00+09:00" },
+  { "id": "tWt-JrZ4Pko", "video": "commonFindings", "cwe": "—", "at": "2026-12-17T19:00:00+09:00" }
 ]

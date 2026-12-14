@@ -1,0 +1,164 @@
+{
+  "pages": [
+    "/",
+    "/login",
+    "/mypage",
+    "/item?id=1",
+    "/item?id=abc"
+  ],
+  "exercise": {
+    "scan": {
+      "pages": 5,
+      "hits": 24,
+      "kinds": [
+        [
+          "中",
+          "CWE-209",
+          "エラーで中の情報が出る",
+          [
+            "/item?id=abc"
+          ]
+        ],
+        [
+          "低",
+          "CWE-1004",
+          "Cookie に HttpOnly がない",
+          [
+            "/login"
+          ]
+        ],
+        [
+          "低",
+          "CWE-1275",
+          "Cookie に SameSite がない",
+          [
+            "/login"
+          ]
+        ],
+        [
+          "低",
+          "CWE-614",
+          "Cookie に Secure がない",
+          [
+            "/login"
+          ]
+        ],
+        [
+          "低",
+          "CWE-693",
+          "Content-Security-Policy がない",
+          [
+            "/",
+            "/login",
+            "/mypage",
+            "/item?id=1",
+            "/item?id=abc"
+          ]
+        ],
+        [
+          "低",
+          "CWE-693",
+          "Strict-Transport-Security がない",
+          [
+            "/",
+            "/login",
+            "/mypage",
+            "/item?id=1",
+            "/item?id=abc"
+          ]
+        ],
+        [
+          "低",
+          "CWE-693",
+          "X-Content-Type-Options がない",
+          [
+            "/",
+            "/login",
+            "/mypage",
+            "/item?id=1",
+            "/item?id=abc"
+          ]
+        ],
+        [
+          "情報",
+          "CWE-200",
+          "Server ヘッダに版が出る",
+          [
+            "/",
+            "/login",
+            "/mypage",
+            "/item?id=1",
+            "/item?id=abc"
+          ]
+        ]
+      ]
+    },
+    "responses": {
+      "/login": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Server": "Kaiin/2.4.1 Python/3.8.10",
+          "Set-Cookie": "session=c7884b07732bb959; Path=/"
+        },
+        "body": "<h1>ようこそ</h1>"
+      },
+      "/item?id=abc": {
+        "status": 500,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Server": "Kaiin/2.4.1 Python/3.8.10"
+        },
+        "body": "Traceback: ValueError: invalid literal for int() with base 10: 'abc' (page, Python 3.8.10)"
+      }
+    }
+  },
+  "solution": {
+    "scan": {
+      "pages": 5,
+      "hits": 0,
+      "kinds": []
+    },
+    "responses": {
+      "/login": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; frame-ancestors 'none'",
+          "X-Content-Type-Options": "nosniff",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+          "Set-Cookie": "session=cb445e712228dab5; Path=/; Secure; HttpOnly; SameSite=Lax"
+        },
+        "body": "<h1>ようこそ</h1>"
+      },
+      "/item?id=abc": {
+        "status": 500,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Security-Policy": "default-src 'self'; frame-ancestors 'none'",
+          "X-Content-Type-Options": "nosniff",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+        },
+        "body": "エラーが起きました（問い合わせ番号 0001）"
+      }
+    }
+  },
+  "quiz": {
+    "page": "/help",
+    "scan": {
+      "pages": 6,
+      "hits": 0,
+      "kinds": []
+    },
+    "response": {
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Security-Policy": "default-src 'self'; frame-ancestors 'none'",
+        "X-Content-Type-Options": "nosniff",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+      },
+      "body": "<h1>ヘルプ</h1>"
+    }
+  }
+}

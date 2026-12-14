@@ -125,6 +125,9 @@ import shellshockDurations from './videos/shellshock/durations.json';
 import { SCRIPT as DEPENDENCY_AUDIT } from './videos/dependencyAudit/script';
 import { SCENES as DEPENDENCY_AUDIT_SCENES } from './videos/dependencyAudit/Scenes';
 import dependencyAuditDurations from './videos/dependencyAudit/durations.json';
+import { SCRIPT as COMMON_FINDINGS } from './videos/commonFindings/script';
+import { SCENES as COMMON_FINDINGS_SCENES } from './videos/commonFindings/Scenes';
+import commonFindingsDurations from './videos/commonFindings/durations.json';
 import { SCRIPT as LOG_INJECTION } from './videos/logInjection/script';
 import { SCENES as LOG_INJECTION_SCENES } from './videos/logInjection/Scenes';
 import logInjectionDurations from './videos/logInjection/durations.json';
@@ -180,6 +183,7 @@ const logSecrets = makeVideo('logSecrets', LOG_SECRETS, LOG_SECRETS_SCENES, logS
 const citrixBleed = makeVideo('citrixBleed', CITRIX_BLEED, CITRIX_BLEED_SCENES, citrixBleedDurations, { credit });
 const shellshock = makeVideo('shellshock', SHELLSHOCK, SHELLSHOCK_SCENES, shellshockDurations, { credit });
 const dependencyAudit = makeVideo('dependencyAudit', DEPENDENCY_AUDIT, DEPENDENCY_AUDIT_SCENES, dependencyAuditDurations, { credit });
+const commonFindings = makeVideo('commonFindings', COMMON_FINDINGS, COMMON_FINDINGS_SCENES, commonFindingsDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
@@ -226,6 +230,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CitrixBleed" component={citrixBleed.Video} durationInFrames={citrixBleed.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="Shellshock" component={shellshock.Video} durationInFrames={shellshock.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="DependencyAudit" component={dependencyAudit.Video} durationInFrames={dependencyAudit.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="CommonFindings" component={commonFindings.Video} durationInFrames={commonFindings.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />

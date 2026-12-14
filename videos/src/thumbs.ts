@@ -44,4 +44,5 @@ export const THUMBS: Record<string, Thumb> = {
   dependencyAudit: { cwe: '診断編', title: 'ライブラリ\nの診断', hook: '調べ直したら3件→5件', glyph: '==2.28.0', tags: ['pip-audit', 'npm audit', '部品表'] },
   logInjection: { cwe: 'CWE-117', title: 'ログ\nインジェクション', hook: '改行1つで偽の記録', glyph: '\\n', tags: ['ログ', '改行', 'Django'] },
   shellshock: { cwe: 'CVE-2014-6271', title: 'Shell\nshock', hook: 'ヘッダ1行で命令が動く', glyph: '() { :; };', tags: ['事件編', 'Bash', 'CVSS 9.8'] },
+  commonFindings: { cwe: '診断編', title: 'よく出る\n指摘', hook: '24か所→直すのは1か所', glyph: 'Set-Cookie', tags: ['ヘッダ', 'Cookie', 'エラー表示'] },
 };
