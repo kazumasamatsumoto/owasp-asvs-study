@@ -1,0 +1,17 @@
+2014 年に公開された Shellshock（CVE-2014-6271）は、Linux などで広く使われるシェル GNU Bash が、環境変数から関数を読み込むときに、定義の後ろに続く命令まで動かしてしまった脆弱性です。Web サーバーの CGI はリクエストのヘッダを環境変数にしてスクリプトを起動するので、User-Agent ヘッダ 1 行でサーバーの上で命令が動きました。何が起きたかを NVD と CISA で確かめ、出勤したときに読むメモの例えと、同じ仕組みだけを持つ手元の小さなアプリを実際に動かした記録で解説します。
+
+0:00 Shellshock とは
+0:24 1. どんなソフトで、何が起きたか（NVD の CVSS 9.8）
+1:12 2. 出勤したときに読むメモで考える
+2:03 3. 手元で再現する（User-Agent の 1 行で、作り物の設定ファイルが返事に出る）
+2:59 4. どう直すか（決まった名前の変数だけ・定義 1 つだけを読む・シェルを通さない）
+3:53 まとめ
+4:16 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab42_env_function_import のソースそのままです。本物の Bash や攻撃コードは使っていません。シェルは echo と cat だけを知っている Python の作り物で、ファイルの中身も作り物です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab42_env_function_import
+
+関連: CVE-2014-6271 ／ CVE-2014-7169 ／ CWE-78 ／ OWASP Top 10:2025 A05 Injection ／ ASVS V1.2.5・V15.2.1
+CVSS は NVD の値（CVE-2014-6271: 9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H。CVSS 2.0 では 10.0）。NVD の公開は 2014-09-24。最初の修正が不完全だったため、翌日に CVE-2014-7169 が公開されました。CISA の Known Exploited Vulnerabilities に、どちらも 2022-01-28 追加。
+
+VOICEVOX:青山龍星

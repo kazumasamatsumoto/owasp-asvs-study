@@ -1,0 +1,87 @@
+{
+  "requests": {
+    "normal": "Mozilla/5.0",
+    "attack": "() { :; }; cat /app/config.txt",
+    "quiz": "() { :; }; echo one; echo two"
+  },
+  "envs": {
+    "export": {
+      "BASH_FUNC_greet%%": "() { echo hi; }"
+    },
+    "exportTrail": {
+      "BASH_FUNC_greet%%": "() { echo hi; }; cat /app/config.txt"
+    }
+  },
+  "exercise": {
+    "normal": {
+      "funcs": [],
+      "output": [
+        "Hello"
+      ]
+    },
+    "attack": {
+      "funcs": [
+        "HTTP_USER_AGENT"
+      ],
+      "output": [
+        "DB_PASSWORD=demo-only-1234",
+        "Hello"
+      ]
+    },
+    "quiz": {
+      "funcs": [
+        "HTTP_USER_AGENT"
+      ],
+      "output": [
+        "one",
+        "two",
+        "Hello"
+      ]
+    },
+    "export": {
+      "funcs": {
+        "BASH_FUNC_greet%%": "{ echo hi; }"
+      },
+      "output": []
+    },
+    "exportTrail": {
+      "funcs": {
+        "BASH_FUNC_greet%%": "{ echo hi; }"
+      },
+      "output": [
+        "DB_PASSWORD=demo-only-1234"
+      ]
+    }
+  },
+  "solution": {
+    "normal": {
+      "funcs": [],
+      "output": [
+        "Hello"
+      ]
+    },
+    "attack": {
+      "funcs": [],
+      "output": [
+        "Hello"
+      ]
+    },
+    "quiz": {
+      "funcs": [],
+      "output": [
+        "Hello"
+      ]
+    },
+    "export": {
+      "funcs": {
+        "greet": "{ echo hi; }"
+      },
+      "output": []
+    },
+    "exportTrail": {
+      "funcs": {},
+      "output": []
+    }
+  },
+  "secret": "DB_PASSWORD=demo-only-1234"
+}
