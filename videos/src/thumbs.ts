@@ -46,4 +46,5 @@ export const THUMBS: Record<string, Thumb> = {
   shellshock: { cwe: 'CVE-2014-6271', title: 'Shell\nshock', hook: 'ヘッダ1行で命令が動く', glyph: '() { :; };', tags: ['事件編', 'Bash', 'CVSS 9.8'] },
   commonFindings: { cwe: '診断編', title: 'よく出る\n指摘', hook: '24か所→直すのは1か所', glyph: 'Set-Cookie', tags: ['ヘッダ', 'Cookie', 'エラー表示'] },
   negativeQuantity: { cwe: 'CWE-20', title: 'マイナス\nの個数', hook: '1万2千円が0円に', glyph: '×-8', tags: ['入力検証', 'min="1"', 'ネットショップ'] },
+  weakCrypto: { cwe: 'CWE-327', title: '弱い暗号\nの使い方', hook: '暗号化しても番号が見える', glyph: 'AES-ECB', tags: ['AES', 'ECB', 'GCM'] },
 };

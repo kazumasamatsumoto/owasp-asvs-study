@@ -131,6 +131,9 @@ import commonFindingsDurations from './videos/commonFindings/durations.json';
 import { SCRIPT as NEGATIVE_QUANTITY } from './videos/negativeQuantity/script';
 import { SCENES as NEGATIVE_QUANTITY_SCENES } from './videos/negativeQuantity/Scenes';
 import negativeQuantityDurations from './videos/negativeQuantity/durations.json';
+import { SCRIPT as WEAK_CRYPTO } from './videos/weakCrypto/script';
+import { SCENES as WEAK_CRYPTO_SCENES } from './videos/weakCrypto/Scenes';
+import weakCryptoDurations from './videos/weakCrypto/durations.json';
 import { SCRIPT as LOG_INJECTION } from './videos/logInjection/script';
 import { SCENES as LOG_INJECTION_SCENES } from './videos/logInjection/Scenes';
 import logInjectionDurations from './videos/logInjection/durations.json';
@@ -188,6 +191,7 @@ const shellshock = makeVideo('shellshock', SHELLSHOCK, SHELLSHOCK_SCENES, shells
 const dependencyAudit = makeVideo('dependencyAudit', DEPENDENCY_AUDIT, DEPENDENCY_AUDIT_SCENES, dependencyAuditDurations, { credit });
 const commonFindings = makeVideo('commonFindings', COMMON_FINDINGS, COMMON_FINDINGS_SCENES, commonFindingsDurations, { credit });
 const negativeQuantity = makeVideo('negativeQuantity', NEGATIVE_QUANTITY, NEGATIVE_QUANTITY_SCENES, negativeQuantityDurations, { credit });
+const weakCrypto = makeVideo('weakCrypto', WEAK_CRYPTO, WEAK_CRYPTO_SCENES, weakCryptoDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
@@ -236,6 +240,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DependencyAudit" component={dependencyAudit.Video} durationInFrames={dependencyAudit.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CommonFindings" component={commonFindings.Video} durationInFrames={commonFindings.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="NegativeQuantity" component={negativeQuantity.Video} durationInFrames={negativeQuantity.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="WeakCrypto" component={weakCrypto.Video} durationInFrames={weakCrypto.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />
