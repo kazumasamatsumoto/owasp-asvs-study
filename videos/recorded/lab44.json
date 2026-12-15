@@ -1,0 +1,189 @@
+{
+  "form": "<input name=\"qty\" type=\"number\" min=\"1\" max=\"10\">",
+  "price": {
+    "headphone": 12000,
+    "mug": 1500
+  },
+  "exercise": {
+    "normal": {
+      "user": "alice",
+      "cart": [
+        [
+          "headphone",
+          "1"
+        ],
+        [
+          "mug",
+          "2"
+        ]
+      ],
+      "reply": {
+        "ok": true,
+        "total": 15000
+      },
+      "before": {
+        "wallet": 20000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      },
+      "after": {
+        "wallet": 5000,
+        "stock": {
+          "headphone": 4,
+          "mug": 18
+        }
+      }
+    },
+    "minus": {
+      "user": "mallory",
+      "cart": [
+        [
+          "mug",
+          "-3"
+        ]
+      ],
+      "reply": {
+        "ok": true,
+        "total": -4500
+      },
+      "before": {
+        "wallet": 1000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      },
+      "after": {
+        "wallet": 5500,
+        "stock": {
+          "headphone": 5,
+          "mug": 23
+        }
+      }
+    },
+    "zero": {
+      "user": "mallory",
+      "cart": [
+        [
+          "headphone",
+          "1"
+        ],
+        [
+          "mug",
+          "-8"
+        ]
+      ],
+      "reply": {
+        "ok": true,
+        "total": 0
+      },
+      "before": {
+        "wallet": 1000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      },
+      "after": {
+        "wallet": 1000,
+        "stock": {
+          "headphone": 4,
+          "mug": 28
+        }
+      }
+    }
+  },
+  "solution": {
+    "normal": {
+      "user": "alice",
+      "cart": [
+        [
+          "headphone",
+          "1"
+        ],
+        [
+          "mug",
+          "2"
+        ]
+      ],
+      "reply": {
+        "ok": true,
+        "total": 15000
+      },
+      "before": {
+        "wallet": 20000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      },
+      "after": {
+        "wallet": 5000,
+        "stock": {
+          "headphone": 4,
+          "mug": 18
+        }
+      }
+    },
+    "minus": {
+      "user": "mallory",
+      "cart": [
+        [
+          "mug",
+          "-3"
+        ]
+      ],
+      "reply": {
+        "ok": false,
+        "reason": "個数は 1〜10"
+      },
+      "before": {
+        "wallet": 1000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      },
+      "after": {
+        "wallet": 1000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      }
+    },
+    "zero": {
+      "user": "mallory",
+      "cart": [
+        [
+          "headphone",
+          "1"
+        ],
+        [
+          "mug",
+          "-8"
+        ]
+      ],
+      "reply": {
+        "ok": false,
+        "reason": "個数は 1〜10"
+      },
+      "before": {
+        "wallet": 1000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      },
+      "after": {
+        "wallet": 1000,
+        "stock": {
+          "headphone": 5,
+          "mug": 20
+        }
+      }
+    }
+  }
+}

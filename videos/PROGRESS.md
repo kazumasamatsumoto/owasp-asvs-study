@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 43 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 44 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@
 | 41 | ログインジェクション | CWE-117 | labs/lab41 | logInjection | 予約済 | [WCLoeUDe7Kw](https://youtu.be/WCLoeUDe7Kw) | 4:42 | 2026-12-16 19:00 |
 | 42 | 【事件編】Shellshock（環境変数でコマンドが動く） | CWE-78（CVE-2014-6271） | labs/lab42 | shellshock | 予約済 | [fTuAyO4f2aw](https://youtu.be/fTuAyO4f2aw) | 4:56 | 2026-12-17 7:00 |
 | 43 | 【診断編】診断でよく指摘されること（ヘッダ・Cookie・エラー表示） | —（CWE-693・614・1004・1275・209・200 を例に） | labs/lab43 | commonFindings | 予約済 | [tWt-JrZ4Pko](https://youtu.be/tWt-JrZ4Pko) | 4:27 | 2026-12-17 19:00 |
-| 44 | 不適切な入力検証（マイナスの個数） | CWE-20 | — |  | 未 |  |  |  |
+| 44 | 不適切な入力検証（マイナスの個数） | CWE-20 | labs/lab44 | negativeQuantity | 予約済 | [191S8xnlu1Y](https://youtu.be/191S8xnlu1Y) | 4:36 | 2026-12-18 7:00 |
 | 45 | 弱い暗号の使用 | CWE-327 | — |  | 未 |  |  |  |
 | 46 | 誤った認可（条件の書き間違い） | CWE-863 | — |  | 未 |  |  |  |
 
