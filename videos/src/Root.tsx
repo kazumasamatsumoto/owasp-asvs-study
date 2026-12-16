@@ -137,6 +137,9 @@ import weakCryptoDurations from './videos/weakCrypto/durations.json';
 import { SCRIPT as WRONG_CONDITION } from './videos/wrongCondition/script';
 import { SCENES as WRONG_CONDITION_SCENES } from './videos/wrongCondition/Scenes';
 import wrongConditionDurations from './videos/wrongCondition/durations.json';
+import { SCRIPT as COMPRESSION_BOMB } from './videos/compressionBomb/script';
+import { SCENES as COMPRESSION_BOMB_SCENES } from './videos/compressionBomb/Scenes';
+import compressionBombDurations from './videos/compressionBomb/durations.json';
 import { SCRIPT as LOG_INJECTION } from './videos/logInjection/script';
 import { SCENES as LOG_INJECTION_SCENES } from './videos/logInjection/Scenes';
 import logInjectionDurations from './videos/logInjection/durations.json';
@@ -196,6 +199,7 @@ const commonFindings = makeVideo('commonFindings', COMMON_FINDINGS, COMMON_FINDI
 const negativeQuantity = makeVideo('negativeQuantity', NEGATIVE_QUANTITY, NEGATIVE_QUANTITY_SCENES, negativeQuantityDurations, { credit });
 const weakCrypto = makeVideo('weakCrypto', WEAK_CRYPTO, WEAK_CRYPTO_SCENES, weakCryptoDurations, { credit });
 const wrongCondition = makeVideo('wrongCondition', WRONG_CONDITION, WRONG_CONDITION_SCENES, wrongConditionDurations, { credit });
+const compressionBomb = makeVideo('compressionBomb', COMPRESSION_BOMB, COMPRESSION_BOMB_SCENES, compressionBombDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
@@ -246,6 +250,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="NegativeQuantity" component={negativeQuantity.Video} durationInFrames={negativeQuantity.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="WeakCrypto" component={weakCrypto.Video} durationInFrames={weakCrypto.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="WrongCondition" component={wrongCondition.Video} durationInFrames={wrongCondition.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="CompressionBomb" component={compressionBomb.Video} durationInFrames={compressionBomb.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />

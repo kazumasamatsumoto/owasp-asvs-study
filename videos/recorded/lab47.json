@@ -1,0 +1,89 @@
+{
+  "max_body": 1000000,
+  "max_text": 5000000,
+  "original": {
+    "normal": 79779,
+    "bomb": 100000000
+  },
+  "exercise": {
+    "normal": {
+      "sent": 11291,
+      "reply": {
+        "status": 200,
+        "bytes": 79779,
+        "lines": 2000
+      },
+      "peak": 230152
+    },
+    "bomb": {
+      "sent": 97222,
+      "reply": {
+        "status": 200,
+        "bytes": 100000000,
+        "lines": 0
+      },
+      "peak": 214793321
+    },
+    "raw": {
+      "sent": 100000000,
+      "reply": {
+        "status": 413,
+        "error": "大きすぎる"
+      },
+      "peak": 184
+    }
+  },
+  "solution": {
+    "normal": {
+      "sent": 11291,
+      "reply": {
+        "status": 200,
+        "bytes": 79779,
+        "lines": 2000
+      },
+      "peak": 218478
+    },
+    "bomb": {
+      "sent": 97222,
+      "reply": {
+        "status": 413,
+        "error": "広げると大きすぎる"
+      },
+      "peak": 10132868
+    },
+    "raw": {
+      "sent": 100000000,
+      "reply": {
+        "status": 413,
+        "error": "大きすぎる"
+      },
+      "peak": 184
+    }
+  },
+  "quiz": {
+    "honest": {
+      "sent": 97222,
+      "reply": {
+        "status": 413,
+        "error": "広げると大きすぎる"
+      },
+      "peak": 216
+    },
+    "liar": {
+      "sent": 97222,
+      "reply": {
+        "status": 400,
+        "error": "gzip として読めない"
+      },
+      "peak": 214793321
+    },
+    "fixed_liar": {
+      "sent": 97222,
+      "reply": {
+        "status": 413,
+        "error": "広げると大きすぎる"
+      },
+      "peak": 10132868
+    }
+  }
+}
