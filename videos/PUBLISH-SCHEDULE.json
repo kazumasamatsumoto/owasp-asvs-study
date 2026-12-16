@@ -43,5 +43,6 @@
   { "id": "fTuAyO4f2aw", "video": "shellshock", "cwe": "CWE-78", "at": "2026-12-17T07:00:00+09:00" },
   { "id": "tWt-JrZ4Pko", "video": "commonFindings", "cwe": "—", "at": "2026-12-17T19:00:00+09:00" },
   { "id": "191S8xnlu1Y", "video": "negativeQuantity", "cwe": "CWE-20", "at": "2026-12-18T07:00:00+09:00" },
-  { "id": "LLhCbuwo6Fw", "video": "weakCrypto", "cwe": "CWE-327", "at": "2026-12-18T19:00:00+09:00" }
+  { "id": "LLhCbuwo6Fw", "video": "weakCrypto", "cwe": "CWE-327", "at": "2026-12-18T19:00:00+09:00" },
+  { "id": "VcFJ-ZH-6w8", "video": "wrongCondition", "cwe": "CWE-863", "at": "2026-12-19T07:00:00+09:00" }
 ]

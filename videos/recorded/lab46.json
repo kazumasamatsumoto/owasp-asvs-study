@@ -1,0 +1,167 @@
+{
+  "exercise": [
+    {
+      "login": "mallory",
+      "role": "staff",
+      "owner": "bob",
+      "yen": 300000,
+      "reply": {
+        "ok": true,
+        "yen": 300000
+      },
+      "approved_by": "mallory"
+    },
+    {
+      "login": "mallory",
+      "role": "staff",
+      "owner": "mallory",
+      "yen": 50000,
+      "reply": {
+        "ok": false,
+        "reason": "承認する権限がない"
+      },
+      "approved_by": null
+    },
+    {
+      "login": "alice",
+      "role": "manager",
+      "owner": "bob",
+      "yen": 300000,
+      "reply": {
+        "ok": true,
+        "yen": 300000
+      },
+      "approved_by": "alice"
+    },
+    {
+      "login": "alice",
+      "role": "manager",
+      "owner": "alice",
+      "yen": 20000,
+      "reply": {
+        "ok": false,
+        "reason": "承認する権限がない"
+      },
+      "approved_by": null
+    },
+    {
+      "login": "carol",
+      "role": "accounting",
+      "owner": "bob",
+      "yen": 300000,
+      "reply": {
+        "ok": true,
+        "yen": 300000
+      },
+      "approved_by": "carol"
+    },
+    {
+      "login": "carol",
+      "role": "accounting",
+      "owner": "carol",
+      "yen": 80000,
+      "reply": {
+        "ok": true,
+        "yen": 80000
+      },
+      "approved_by": "carol"
+    }
+  ],
+  "solution": [
+    {
+      "login": "mallory",
+      "role": "staff",
+      "owner": "bob",
+      "yen": 300000,
+      "reply": {
+        "ok": false,
+        "reason": "承認する権限がない"
+      },
+      "approved_by": null
+    },
+    {
+      "login": "mallory",
+      "role": "staff",
+      "owner": "mallory",
+      "yen": 50000,
+      "reply": {
+        "ok": false,
+        "reason": "承認する権限がない"
+      },
+      "approved_by": null
+    },
+    {
+      "login": "alice",
+      "role": "manager",
+      "owner": "bob",
+      "yen": 300000,
+      "reply": {
+        "ok": true,
+        "yen": 300000
+      },
+      "approved_by": "alice"
+    },
+    {
+      "login": "alice",
+      "role": "manager",
+      "owner": "alice",
+      "yen": 20000,
+      "reply": {
+        "ok": false,
+        "reason": "承認する権限がない"
+      },
+      "approved_by": null
+    },
+    {
+      "login": "carol",
+      "role": "accounting",
+      "owner": "bob",
+      "yen": 300000,
+      "reply": {
+        "ok": true,
+        "yen": 300000
+      },
+      "approved_by": "carol"
+    },
+    {
+      "login": "carol",
+      "role": "accounting",
+      "owner": "carol",
+      "yen": 80000,
+      "reply": {
+        "ok": false,
+        "reason": "承認する権限がない"
+      },
+      "approved_by": null
+    }
+  ],
+  "tests": [
+    {
+      "name": "test_manager_approves_staff",
+      "ok": true
+    },
+    {
+      "name": "test_accounting_approves_staff",
+      "ok": true
+    },
+    {
+      "name": "test_staff_cannot_approve_own",
+      "ok": true
+    }
+  ],
+  "quiz": {
+    "expr": "(user[\"role\"] == \"accounting\" or \"manager\") and req[\"owner\"] != user[\"name\"]",
+    "rows": [
+      {
+        "login": "mallory",
+        "owner": "bob",
+        "result": true
+      },
+      {
+        "login": "carol",
+        "owner": "carol",
+        "result": false
+      }
+    ]
+  }
+}
