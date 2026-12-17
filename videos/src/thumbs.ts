@@ -50,4 +50,5 @@ export const THUMBS: Record<string, Thumb> = {
   wrongCondition: { cwe: 'CWE-863', title: '誤った\n認可', hook: '一般社員が30万を承認', glyph: 'or / and', tags: ['権限の確認', 'if の条件', 'Python'] },
   compressionBomb: { cwe: 'CWE-770', title: '圧縮\n爆弾', hook: '97KBでメモリ215MB', glyph: '×1000', tags: ['gzip', 'メモリ', '上限'] },
   excessData: { cwe: 'CWE-200', title: 'APIの\n返しすぎ', hook: '画面に無い電話番号が届く', glyph: 'SELECT *', tags: ['API', 'JSON', '開発者ツール'] },
+  passwordReset: { cwe: 'CWE-640', title: 'パスワード\n再設定', hook: '他人のリンクが自分に届く', glyph: 'To: ×2', tags: ['再設定', 'メール', 'GitLab'] },
 };

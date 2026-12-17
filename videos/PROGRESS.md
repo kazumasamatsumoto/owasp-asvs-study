@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 48 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 49 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@
 | 46 | 誤った認可（条件の書き間違い） | CWE-863 | labs/lab46 | wrongCondition | 予約済 | [VcFJ-ZH-6w8](https://youtu.be/VcFJ-ZH-6w8) | 4:56 | 2026-12-19 7:00 |
 | 47 | 制限のないリソース割り当て（圧縮爆弾） | CWE-770 | labs/lab47 | compressionBomb | 予約済 | [8cvmzUMnmSA](https://youtu.be/8cvmzUMnmSA) | 4:36 | 2026-12-19 19:00 |
 | 48 | 権限のない者への機密情報の露出（API の返しすぎ） | CWE-200 | labs/lab48 | excessData | 予約済 | [UrJq5ham-NI](https://youtu.be/UrJq5ham-NI) | 4:28 | 2026-12-20 6:00 |
+| 49 | パスワード再設定の不備（宛先を 2 つ書く） | CWE-640 | labs/lab49 | passwordReset | 予約済 | [SEQaNqpo45U](https://youtu.be/SEQaNqpo45U) | 4:33 | 2026-12-20 18:00 |
 
 ## ショート
 

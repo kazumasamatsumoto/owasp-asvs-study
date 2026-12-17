@@ -46,5 +46,6 @@
   { "id": "LLhCbuwo6Fw", "video": "weakCrypto", "cwe": "CWE-327", "at": "2026-12-18T19:00:00+09:00" },
   { "id": "VcFJ-ZH-6w8", "video": "wrongCondition", "cwe": "CWE-863", "at": "2026-12-19T07:00:00+09:00" },
   { "id": "8cvmzUMnmSA", "video": "compressionBomb", "cwe": "CWE-770", "at": "2026-12-19T19:00:00+09:00" },
-  { "id": "UrJq5ham-NI", "video": "excessData", "cwe": "CWE-200", "at": "2026-12-20T06:00:00+09:00" }
+  { "id": "UrJq5ham-NI", "video": "excessData", "cwe": "CWE-200", "at": "2026-12-20T06:00:00+09:00" },
+  { "id": "SEQaNqpo45U", "video": "passwordReset", "cwe": "CWE-640", "at": "2026-12-20T18:00:00+09:00" }
 ]

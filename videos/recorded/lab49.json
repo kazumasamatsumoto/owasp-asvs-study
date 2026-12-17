@@ -1,0 +1,100 @@
+{
+  "exercise": {
+    "normal": {
+      "request": {
+        "email": "hanako@example.com"
+      },
+      "error": null,
+      "inbox": {
+        "hanako@example.com": [
+          "https://shop.example/reset?token=VP5dDQNKp4aUiRJbYL5QlzfXE7nTfm58Akc_pxR6hHY"
+        ]
+      },
+      "evil_set_password": false,
+      "evil_login": "失敗",
+      "owner_login": "成功"
+    },
+    "attack": {
+      "request": {
+        "email": [
+          "hanako@example.com",
+          "evil@example.net"
+        ]
+      },
+      "error": null,
+      "inbox": {
+        "hanako@example.com": [
+          "https://shop.example/reset?token=fgpr2AomY1ouHdrGE0n5khYSgvUzxBPOIC6RcwlHeOg"
+        ],
+        "evil@example.net": [
+          "https://shop.example/reset?token=fgpr2AomY1ouHdrGE0n5khYSgvUzxBPOIC6RcwlHeOg"
+        ]
+      },
+      "evil_set_password": true,
+      "evil_login": "成功",
+      "owner_login": "失敗"
+    },
+    "mfa": {
+      "request": {
+        "email": [
+          "taro@example.com",
+          "evil@example.net"
+        ]
+      },
+      "error": null,
+      "inbox": {
+        "taro@example.com": [
+          "https://shop.example/reset?token=Np2wxzjOZXpPlUZgMdPa4_TMRJXMB0-B_Djq5Wy9Mow"
+        ],
+        "evil@example.net": [
+          "https://shop.example/reset?token=Np2wxzjOZXpPlUZgMdPa4_TMRJXMB0-B_Djq5Wy9Mow"
+        ]
+      },
+      "evil_set_password": true,
+      "evil_login": "確認コードが必要",
+      "owner_login": "失敗"
+    }
+  },
+  "solution": {
+    "normal": {
+      "request": {
+        "email": "hanako@example.com"
+      },
+      "error": null,
+      "inbox": {
+        "hanako@example.com": [
+          "https://shop.example/reset?token=XeAUoQ29ztxHNXDAUWa-oAaBmw4006BOTa5WrwooC-w"
+        ]
+      },
+      "evil_set_password": false,
+      "evil_login": "失敗",
+      "owner_login": "成功"
+    },
+    "attack": {
+      "request": {
+        "email": [
+          "hanako@example.com",
+          "evil@example.net"
+        ]
+      },
+      "error": "email は文字列で 1 つだけ",
+      "inbox": {},
+      "evil_set_password": false,
+      "evil_login": "失敗",
+      "owner_login": "成功"
+    },
+    "mfa": {
+      "request": {
+        "email": [
+          "taro@example.com",
+          "evil@example.net"
+        ]
+      },
+      "error": "email は文字列で 1 つだけ",
+      "inbox": {},
+      "evil_set_password": false,
+      "evil_login": "失敗",
+      "owner_login": "確認コードが必要"
+    }
+  }
+}
