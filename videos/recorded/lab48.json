@@ -1,0 +1,240 @@
+{
+  "exercise": {
+    "bytes": 749,
+    "fields": [
+      "review_id",
+      "item_id",
+      "user_id",
+      "stars",
+      "comment",
+      "nickname",
+      "full_name",
+      "email",
+      "phone",
+      "password_hash"
+    ],
+    "reviews": [
+      {
+        "review_id": 1,
+        "item_id": 42,
+        "user_id": 1,
+        "stars": 5,
+        "comment": "とても軽くて使いやすい",
+        "nickname": "ねこ好き",
+        "full_name": "見本 花子",
+        "email": "hanako@example.com",
+        "phone": "090-0000-0001",
+        "password_hash": "scrypt$demo$5f1c0a"
+      },
+      {
+        "review_id": 2,
+        "item_id": 42,
+        "user_id": 2,
+        "stars": 4,
+        "comment": "色がきれい",
+        "nickname": "山の人",
+        "full_name": "見本 太郎",
+        "email": "taro@example.com",
+        "phone": "090-0000-0002",
+        "password_hash": "scrypt$demo$b27e94"
+      },
+      {
+        "review_id": 3,
+        "item_id": 42,
+        "user_id": 3,
+        "stars": 2,
+        "comment": "少し小さかった",
+        "nickname": "コーヒー党",
+        "full_name": "見本 次郎",
+        "email": "jiro@example.com",
+        "phone": "090-0000-0003",
+        "password_hash": "scrypt$demo$0d83f6"
+      }
+    ]
+  },
+  "denylist": {
+    "bytes": 375,
+    "fields": [
+      "review_id",
+      "item_id",
+      "user_id",
+      "stars",
+      "comment",
+      "nickname"
+    ],
+    "reviews": [
+      {
+        "review_id": 1,
+        "item_id": 42,
+        "user_id": 1,
+        "stars": 5,
+        "comment": "とても軽くて使いやすい",
+        "nickname": "ねこ好き"
+      },
+      {
+        "review_id": 2,
+        "item_id": 42,
+        "user_id": 2,
+        "stars": 4,
+        "comment": "色がきれい",
+        "nickname": "山の人"
+      },
+      {
+        "review_id": 3,
+        "item_id": 42,
+        "user_id": 3,
+        "stars": 2,
+        "comment": "少し小さかった",
+        "nickname": "コーヒー党"
+      }
+    ]
+  },
+  "solution": {
+    "bytes": 240,
+    "fields": [
+      "nickname",
+      "stars",
+      "comment"
+    ],
+    "reviews": [
+      {
+        "nickname": "ねこ好き",
+        "stars": 5,
+        "comment": "とても軽くて使いやすい"
+      },
+      {
+        "nickname": "山の人",
+        "stars": 4,
+        "comment": "色がきれい"
+      },
+      {
+        "nickname": "コーヒー党",
+        "stars": 2,
+        "comment": "少し小さかった"
+      }
+    ]
+  },
+  "exercise_after": {
+    "bytes": 866,
+    "fields": [
+      "review_id",
+      "item_id",
+      "user_id",
+      "stars",
+      "comment",
+      "nickname",
+      "full_name",
+      "email",
+      "phone",
+      "password_hash",
+      "address"
+    ],
+    "reviews": [
+      {
+        "review_id": 1,
+        "item_id": 42,
+        "user_id": 1,
+        "stars": 5,
+        "comment": "とても軽くて使いやすい",
+        "nickname": "ねこ好き",
+        "full_name": "見本 花子",
+        "email": "hanako@example.com",
+        "phone": "090-0000-0001",
+        "password_hash": "scrypt$demo$5f1c0a",
+        "address": "見本県見本市 1-2-3"
+      },
+      {
+        "review_id": 2,
+        "item_id": 42,
+        "user_id": 2,
+        "stars": 4,
+        "comment": "色がきれい",
+        "nickname": "山の人",
+        "full_name": "見本 太郎",
+        "email": "taro@example.com",
+        "phone": "090-0000-0002",
+        "password_hash": "scrypt$demo$b27e94",
+        "address": "見本県見本市 1-2-3"
+      },
+      {
+        "review_id": 3,
+        "item_id": 42,
+        "user_id": 3,
+        "stars": 2,
+        "comment": "少し小さかった",
+        "nickname": "コーヒー党",
+        "full_name": "見本 次郎",
+        "email": "jiro@example.com",
+        "phone": "090-0000-0003",
+        "password_hash": "scrypt$demo$0d83f6",
+        "address": "見本県見本市 1-2-3"
+      }
+    ]
+  },
+  "denylist_after": {
+    "bytes": 492,
+    "fields": [
+      "review_id",
+      "item_id",
+      "user_id",
+      "stars",
+      "comment",
+      "nickname",
+      "address"
+    ],
+    "reviews": [
+      {
+        "review_id": 1,
+        "item_id": 42,
+        "user_id": 1,
+        "stars": 5,
+        "comment": "とても軽くて使いやすい",
+        "nickname": "ねこ好き",
+        "address": "見本県見本市 1-2-3"
+      },
+      {
+        "review_id": 2,
+        "item_id": 42,
+        "user_id": 2,
+        "stars": 4,
+        "comment": "色がきれい",
+        "nickname": "山の人",
+        "address": "見本県見本市 1-2-3"
+      },
+      {
+        "review_id": 3,
+        "item_id": 42,
+        "user_id": 3,
+        "stars": 2,
+        "comment": "少し小さかった",
+        "nickname": "コーヒー党",
+        "address": "見本県見本市 1-2-3"
+      }
+    ]
+  },
+  "solution_after": {
+    "bytes": 240,
+    "fields": [
+      "nickname",
+      "stars",
+      "comment"
+    ],
+    "reviews": [
+      {
+        "nickname": "ねこ好き",
+        "stars": 5,
+        "comment": "とても軽くて使いやすい"
+      },
+      {
+        "nickname": "山の人",
+        "stars": 4,
+        "comment": "色がきれい"
+      },
+      {
+        "nickname": "コーヒー党",
+        "stars": 2,
+        "comment": "少し小さかった"
+      }
+    ]
+  }
+}
