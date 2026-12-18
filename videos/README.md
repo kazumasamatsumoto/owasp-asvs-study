@@ -1,7 +1,7 @@
 # セキュリティ解説動画
 
 1 本につき 1 テーマ。「何が弱点か → どう悪用されるか → どう防ぐか」を、**身近な例え**と、**手元のテスト用アプリを実際に動かした記録**で 3〜5 分で解説します。
-YouTube チャンネル「のんかろりー2」に、毎日 7:00 と 19:00（日本時間）の 2 本ずつ予約投稿します（2026-12-01 から。それまでは 7:00 の 1 本）。
+YouTube チャンネル「のんかろりー2」に、毎日 6:00 と 18:00（日本時間）の 2 本ずつ予約投稿します（2026-12-17 に時刻を変更。それまでは 7:00 と 19:00）。
 
 - 進み具合：[PROGRESS.md](PROGRESS.md)
 - 公開予定：[PUBLISH-SCHEDULE.json](PUBLISH-SCHEDULE.json)
@@ -107,7 +107,7 @@ npx remotion ffmpeg -i out/X.mp4 -c:v libx264 -preset slow -b:v <kbps> -pass 2 -
   - 診断編：`診断報告書の読み方｜危険度・再現手順・対策を手元で確かめる【診断編】`
 - 説明：紹介 1〜2 文、0:00 から始まるチャプター、「画面のコードは … のソースそのままです」、演習の URL、関連する CWE / OWASP / ASVS、`VOICEVOX:青山龍星`。
 - 子ども向けは「いいえ」。公開設定は**予約投稿**。日時は「予約の空き」（下の節）のいちばん早い枠、タイムゾーン (GMT+0900)。
-  時刻はリストを座標でクリックせず、`role=option` の「7:00」「19:00」を文字で選ぶ。
+  時刻はリストを座標でクリックせず、`role=option` の「6:00」「18:00」を文字で選ぶ。
 - チェックが「問題は検出されませんでした」になってから「スケジュールを設定」で保存する。
 - 再生リストに「Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）」を選ぶ（https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ 。並びは公開日の古い順なので、予約中のものも公開日の順に入る）。
 - 保存したら `PROGRESS.md` と `PUBLISH-SCHEDULE.json` に追記し、手元の書き出し（`out/<名前>.mp4`・`out/<名前>-upload.mp4`）、圧縮の途中ファイル（`out/*.log`・`out/*.mbtree`）、声（`public/voice/<名前>/`）、書き出しのキャッシュと確認用の静止画（`out/bundle*`・`out/stills*`）はゴミ箱に移す。場面の長さは `src/videos/<名前>/durations.json` に残るので、作り直すときは声を作り直してから書き出す。
@@ -141,8 +141,7 @@ YouTube Studio の「クリップとショート動画」は横の動画の中�
 - **YouTube で確かめる**：Studio の「コンテンツ」→「動画」で、各動画の公開設定が「スケジュール設定済み」になっていること。
 - **説明欄の控え**：`drafts/desc-<動画名>.txt`。アップロードし直すときはこれを貼る。
 - **作り直すとき**：`scripts/record-labNN.py` で記録 → `scripts/code-<動画名>.mjs` → `node scripts/verify-code.mjs` → `SPEED=1.05 node scripts/voice.mjs <動画名>` → 書き出し（上の「作り方」）。
-- **予約の空き**：枠は毎日 7:00 と 19:00。今から 6 時間以上先の枠のうち、`PUBLISH-SCHEDULE.json` にまだ無いものが「空き」。
-  （12/2〜12/9 は 7:00 が埋まっているので、19:00 から埋まっていく。）
+- **予約の空き**：枠は毎日 6:00 と 18:00。今から 6 時間以上先の枠のうち、`PUBLISH-SCHEDULE.json` にまだ無いものが「空き」。
 - **毎日の自動作成**：1 回の実行で、いちばん早い空きから 2 本作る。いちばん早い空きが 3 日以上先なら、作らずに終わる。
   PROGRESS.md に「未」の行が無ければ、CWE Top 25 や Web で重要な CWE から次のテーマを足してから作る。
 - **自動作成の仕組み**：[automation/daily.sh](automation/daily.sh) を launchd（[automation/com.owaps.security-videos.plist](automation/com.owaps.security-videos.plist)）が毎日 0:15 に呼び、`claude -p` を 1 本ずつ 2 回動かす。

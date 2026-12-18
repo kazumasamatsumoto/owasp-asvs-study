@@ -1,0 +1,165 @@
+{
+  "exercise": {
+    "normal": {
+      "url": "/lang?lang=ja",
+      "lang": "ja",
+      "written": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ],
+      "raw": "HTTP/1.1 302\r\nLocation: /home\r\nSet-Cookie: lang=ja; Path=/\r\n\r\n",
+      "received": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ]
+    },
+    "attack": {
+      "url": "/lang?lang=ja%0D%0ASet-Cookie:%20session=evil-0001",
+      "lang": "ja\r\nSet-Cookie: session=evil-0001",
+      "written": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja\r\nSet-Cookie: session=evil-0001; Path=/"
+        ]
+      ],
+      "raw": "HTTP/1.1 302\r\nLocation: /home\r\nSet-Cookie: lang=ja\r\nSet-Cookie: session=evil-0001; Path=/\r\n\r\n",
+      "received": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja"
+        ],
+        [
+          "Set-Cookie",
+          "session=evil-0001; Path=/"
+        ]
+      ]
+    },
+    "other": {
+      "url": "/lang?lang=fr",
+      "lang": "fr",
+      "written": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=fr; Path=/"
+        ]
+      ],
+      "raw": "HTTP/1.1 302\r\nLocation: /home\r\nSet-Cookie: lang=fr; Path=/\r\n\r\n",
+      "received": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=fr; Path=/"
+        ]
+      ]
+    }
+  },
+  "solution": {
+    "normal": {
+      "url": "/lang?lang=ja",
+      "lang": "ja",
+      "written": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ],
+      "raw": "HTTP/1.1 302\r\nLocation: /home\r\nSet-Cookie: lang=ja; Path=/\r\n\r\n",
+      "received": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ]
+    },
+    "attack": {
+      "url": "/lang?lang=ja%0D%0ASet-Cookie:%20session=evil-0001",
+      "lang": "ja\r\nSet-Cookie: session=evil-0001",
+      "written": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ],
+      "raw": "HTTP/1.1 302\r\nLocation: /home\r\nSet-Cookie: lang=ja; Path=/\r\n\r\n",
+      "received": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ]
+    },
+    "other": {
+      "url": "/lang?lang=fr",
+      "lang": "fr",
+      "written": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ],
+      "raw": "HTTP/1.1 302\r\nLocation: /home\r\nSet-Cookie: lang=ja; Path=/\r\n\r\n",
+      "received": [
+        [
+          "Location",
+          "/home"
+        ],
+        [
+          "Set-Cookie",
+          "lang=ja; Path=/"
+        ]
+      ]
+    }
+  },
+  "node": {
+    "version": "v24.23.0",
+    "code": "ERR_INVALID_CHAR",
+    "message": "Invalid character in header content [\"Set-Cookie\"]"
+  }
+}

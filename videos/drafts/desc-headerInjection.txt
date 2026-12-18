@@ -1,0 +1,17 @@
+言語を切り替えるリンクに、改行（%0D%0A）を 1 つ入れて開く。それだけで、サーバーが書いていない Set-Cookie の行が返事に 1 つ増えました。HTTP ヘッダインジェクションを、1 行に 1 つの指示を書く連絡票の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 改行で Cookie が 1 つ増えた
+0:17 1. 1 行に 1 つの連絡票
+1:05 2. 実際に動かしてみる（書いたヘッダは 2 つ、読まれたのは 3 つ）
+2:06 3. 実際の事件（Node.js CVE-2016-5325）
+2:47 4. 防ぐには（値は決めた中から選ぶ）
+3:35 まとめ
+3:59 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab50_header_injection のソースそのままです。返事は手元のメモリの中で組み立てて読み直すだけで、通信はしていません（Node.js は 127.0.0.1 だけで動かしました）。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab50_header_injection
+
+関連: CWE-113（HTTP ヘッダの CR LF を無害にしない）／ OWASP Top 10:2025 A05 ／ ASVS V1.2.1・V2.2.1
+CVSS は NVD の値（CVE-2016-5325: CVSS 3.0 で 6.1 AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N）。Node.js 0.10.47・0.12.16・4.6.0・6.7.0 で修正されています。
+
+VOICEVOX:青山龍星
