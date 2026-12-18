@@ -1,0 +1,17 @@
+注文の確認画面に、電話番号のかわりに {"$ne": ""}（空でなければいい）という条件を送る。それだけで、電話番号を知らない他人の注文と住所が見えました。NoSQL インジェクションを、荷物の受け取り窓口の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 電話番号を知らずに他人の注文が見えた
+0:18 1. 荷物の受け取り窓口
+1:08 2. 実際に動かしてみる（$ne で他人の注文、$regex で 37 回で電話番号）
+2:16 3. 実際の事件（Rocket.Chat CVE-2021-22911）
+2:46 4. 防ぐには（文字列かを確かめてから検索）
+3:36 まとめ
+4:01 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab51_nosql_injection のソースそのままです。検索は手元のメモリの中の架空の注文にだけ行い、通信はしていません。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab51_nosql_injection
+
+関連: CWE-943（データの検索の命令を無害にしない）／ OWASP Top 10:2025 A05 ／ ASVS V1.2.4・V2.2.1
+CVSS は NVD の値（CVE-2021-22911: CVSS 3.1 で 9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H）。対象は Rocket.Chat server 3.11・3.12・3.13 です。
+
+VOICEVOX:青山龍星

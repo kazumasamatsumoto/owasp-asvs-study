@@ -149,6 +149,9 @@ import passwordResetDurations from './videos/passwordReset/durations.json';
 import { SCRIPT as HEADER_INJECTION } from './videos/headerInjection/script';
 import { SCENES as HEADER_INJECTION_SCENES } from './videos/headerInjection/Scenes';
 import headerInjectionDurations from './videos/headerInjection/durations.json';
+import { SCRIPT as NOSQL_INJECTION } from './videos/nosqlInjection/script';
+import { SCENES as NOSQL_INJECTION_SCENES } from './videos/nosqlInjection/Scenes';
+import nosqlInjectionDurations from './videos/nosqlInjection/durations.json';
 import { SCRIPT as LOG_INJECTION } from './videos/logInjection/script';
 import { SCENES as LOG_INJECTION_SCENES } from './videos/logInjection/Scenes';
 import logInjectionDurations from './videos/logInjection/durations.json';
@@ -212,6 +215,7 @@ const compressionBomb = makeVideo('compressionBomb', COMPRESSION_BOMB, COMPRESSI
 const excessData = makeVideo('excessData', EXCESS_DATA, EXCESS_DATA_SCENES, excessDataDurations, { credit });
 const passwordReset = makeVideo('passwordReset', PASSWORD_RESET, PASSWORD_RESET_SCENES, passwordResetDurations, { credit });
 const headerInjection = makeVideo('headerInjection', HEADER_INJECTION, HEADER_INJECTION_SCENES, headerInjectionDurations, { credit });
+const nosqlInjection = makeVideo('nosqlInjection', NOSQL_INJECTION, NOSQL_INJECTION_SCENES, nosqlInjectionDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
 export const RemotionRoot: React.FC = () => (
@@ -266,6 +270,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ExcessData" component={excessData.Video} durationInFrames={excessData.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PasswordReset" component={passwordReset.Video} durationInFrames={passwordReset.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="HeaderInjection" component={headerInjection.Video} durationInFrames={headerInjection.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="NosqlInjection" component={nosqlInjection.Video} durationInFrames={nosqlInjection.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
       <Still key={id} id={`thumb-${id}`} component={Thumbnail} defaultProps={{ thumb }} width={1280} height={720} />

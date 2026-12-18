@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 50 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 51 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -56,6 +56,7 @@
 | 48 | 権限のない者への機密情報の露出（API の返しすぎ） | CWE-200 | labs/lab48 | excessData | 予約済 | [UrJq5ham-NI](https://youtu.be/UrJq5ham-NI) | 4:28 | 2026-12-20 6:00 |
 | 49 | パスワード再設定の不備（宛先を 2 つ書く） | CWE-640 | labs/lab49 | passwordReset | 予約済 | [SEQaNqpo45U](https://youtu.be/SEQaNqpo45U) | 4:33 | 2026-12-20 18:00 |
 | 50 | HTTP ヘッダインジェクション（改行で Cookie が増える） | CWE-113 | labs/lab50 | headerInjection | 予約済 | [lcBeyzw7B7s](https://youtu.be/lcBeyzw7B7s) | 4:41 | 2026-12-21 6:00 |
+| 51 | NoSQL インジェクション（電話番号の欄に条件を送る） | CWE-943 | labs/lab51 | nosqlInjection | 予約済 | [YJx_nq59Hsc](https://youtu.be/YJx_nq59Hsc) | 4:40 | 2026-12-21 18:00 |
 
 ## ショート
 

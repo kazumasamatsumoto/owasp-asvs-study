@@ -48,5 +48,6 @@
   { "id": "8cvmzUMnmSA", "video": "compressionBomb", "cwe": "CWE-770", "at": "2026-12-19T18:00:00+09:00" },
   { "id": "UrJq5ham-NI", "video": "excessData", "cwe": "CWE-200", "at": "2026-12-20T06:00:00+09:00" },
   { "id": "SEQaNqpo45U", "video": "passwordReset", "cwe": "CWE-640", "at": "2026-12-20T18:00:00+09:00" },
-  { "id": "lcBeyzw7B7s", "video": "headerInjection", "cwe": "CWE-113", "at": "2026-12-21T06:00:00+09:00" }
+  { "id": "lcBeyzw7B7s", "video": "headerInjection", "cwe": "CWE-113", "at": "2026-12-21T06:00:00+09:00" },
+  { "id": "YJx_nq59Hsc", "video": "nosqlInjection", "cwe": "CWE-943", "at": "2026-12-21T18:00:00+09:00" }
 ]
