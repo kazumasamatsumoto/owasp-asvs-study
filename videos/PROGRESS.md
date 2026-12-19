@@ -57,6 +57,7 @@
 | 49 | パスワード再設定の不備（宛先を 2 つ書く） | CWE-640 | labs/lab49 | passwordReset | 予約済 | [SEQaNqpo45U](https://youtu.be/SEQaNqpo45U) | 4:33 | 2026-12-20 18:00 |
 | 50 | HTTP ヘッダインジェクション（改行で Cookie が増える） | CWE-113 | labs/lab50 | headerInjection | 予約済 | [lcBeyzw7B7s](https://youtu.be/lcBeyzw7B7s) | 4:41 | 2026-12-21 6:00 |
 | 51 | NoSQL インジェクション（電話番号の欄に条件を送る） | CWE-943 | labs/lab51 | nosqlInjection | 予約済 | [YJx_nq59Hsc](https://youtu.be/YJx_nq59Hsc) | 4:40 | 2026-12-21 18:00 |
+| 52 | サーバーサイドテンプレートインジェクション（カードの文でパスワードが印刷される） | CWE-1336 | labs/lab52 | templateInjection | 予約済 | [LgSyK8e0Od0](https://youtu.be/LgSyK8e0Od0) | 4:29 | 2026-12-22 6:00 |
 
 ## ショート
 

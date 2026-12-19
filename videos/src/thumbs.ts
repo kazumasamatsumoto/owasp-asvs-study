@@ -53,4 +53,5 @@ export const THUMBS: Record<string, Thumb> = {
   passwordReset: { cwe: 'CWE-640', title: 'パスワード\n再設定', hook: '他人のリンクが自分に届く', glyph: 'To: ×2', tags: ['再設定', 'メール', 'GitLab'] },
   headerInjection: { cwe: 'CWE-113', title: 'ヘッダ\nインジェクション', hook: '改行でCookieが1つ増える', glyph: '%0D%0A', tags: ['HTTP', 'Set-Cookie', 'Node.js'] },
   nosqlInjection: { cwe: 'CWE-943', title: 'NoSQL\nインジェクション', hook: '電話番号なしで他人の住所', glyph: '$ne', tags: ['MongoDB', 'JSON', 'Rocket.Chat'] },
+  templateInjection: { cwe: 'CWE-1336', title: 'テンプレート\nインジェクション', hook: 'カードにパスワードが印刷', glyph: '{{ }}', tags: ['Jinja', 'Python', 'VMware'] },
 };

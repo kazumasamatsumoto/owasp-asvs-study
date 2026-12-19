@@ -1,0 +1,46 @@
+{
+  "exercise": {
+    "normal": {
+      "message": "お誕生日おめでとう！",
+      "card": "山田 花子 さまへ\nお誕生日おめでとう！"
+    },
+    "probe": {
+      "message": "合計 {{ order.total }} 円",
+      "card": "山田 花子 さまへ\n合計 4800 円"
+    },
+    "secret": {
+      "message": "{{ order.__init__.__globals__.DB_PASSWORD }}",
+      "card": "山田 花子 さまへ\np@ss-demo-2026"
+    },
+    "key": {
+      "message": "{{ order.__init__.__globals__.SECRET_KEY }}",
+      "card": "山田 花子 さまへ\nsk-demo-7f3a9c"
+    },
+    "quiz": {
+      "message": "{{ order.to }} より",
+      "card": "山田 花子 さまへ\n山田 花子 より"
+    }
+  },
+  "solution": {
+    "normal": {
+      "message": "お誕生日おめでとう！",
+      "card": "山田 花子 さまへ\nお誕生日おめでとう！"
+    },
+    "probe": {
+      "message": "合計 {{ order.total }} 円",
+      "card": "山田 花子 さまへ\n合計 {{ order.total }} 円"
+    },
+    "secret": {
+      "message": "{{ order.__init__.__globals__.DB_PASSWORD }}",
+      "card": "山田 花子 さまへ\n{{ order.__init__.__globals__.DB_PASSWORD }}"
+    },
+    "key": {
+      "message": "{{ order.__init__.__globals__.SECRET_KEY }}",
+      "card": "山田 花子 さまへ\n{{ order.__init__.__globals__.SECRET_KEY }}"
+    },
+    "quiz": {
+      "message": "{{ order.to }} より",
+      "card": "山田 花子 さまへ\n{{ order.to }} より"
+    }
+  }
+}

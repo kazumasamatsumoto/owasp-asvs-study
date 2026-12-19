@@ -1,0 +1,17 @@
+ギフトのメッセージカードに、波かっこで {{ order.__init__.__globals__.DB_PASSWORD }} と 1 行書く。それだけで、見本のカードにサーバーのデータベースのパスワードが印刷されました。サーバーサイドテンプレートインジェクションを、名入れカードの印刷屋の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 カードにパスワードが印刷された
+0:18 1. 名入れカードの印刷屋
+1:08 2. 実際に動かしてみる（{{ order.total }} で合計、__globals__ でパスワード）
+2:08 3. 実際の事件（VMware Workspace ONE Access CVE-2022-22954）
+2:38 4. 防ぐには（お客さんの文はテンプレートの「値」として渡す）
+3:24 まとめ
+3:47 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab52_template_injection のソースそのままです。差し込みは手元のメモリの中の架空の注文と、架空の鍵・パスワードにだけ行い、通信はしていません。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab52_template_injection
+
+関連: CWE-1336（テンプレートエンジンで使う特別な記号を無害にしない）／ OWASP Top 10:2025 A05 ／ ASVS V1.3.7
+CVSS は NVD の値（CVE-2022-22954: CVSS 3.1 で 9.8 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H）。CISA の Known Exploited Vulnerabilities に 2022-04-14 に追加されています。
+
+VOICEVOX:青山龍星
