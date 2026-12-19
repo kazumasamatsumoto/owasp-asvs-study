@@ -1,0 +1,17 @@
+ログアウトしたのに、控えておいた Cookie の sid を送ると、まだ本人として入れる。3 日たっても入れる。セッションの期限切れが不十分という弱点を、ホテルのカードキーの例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 ログアウトしても入れた
+0:18 1. ホテルのカードキー
+1:03 2. 実際に動かしてみる（ログアウト後の sid、3 日後の sid）
+2:01 3. 実際の事件（Mattermost Boards CVE-2021-37866）
+2:31 4. 防ぐには（サーバーの控えを消す・30 分と 8 時間の期限）
+3:27 まとめ
+3:52 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab53_session_expiration のソースそのままです。ログインは手元のメモリの中の架空の利用者にだけ行い、通信はしていません。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab53_session_expiration
+
+関連: CWE-613（セッションの期限切れが不十分）／ OWASP Top 10:2025 A07 ／ ASVS V7.4.1・V7.3.1・V7.3.2
+CVSS は NVD の値（CVE-2021-37866: CVSS 3.1 で 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N。開発元 Mattermost の評価は 4.7）。
+
+VOICEVOX:青山龍星

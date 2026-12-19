@@ -1,0 +1,52 @@
+{
+  "exercise": {
+    "sid": "pydDJPre…",
+    "before": {
+      "at": "ログインの 1 分後",
+      "user": "山田 花子"
+    },
+    "logout": {
+      "Set-Cookie": "sid=; Max-Age=0"
+    },
+    "serverKept": true,
+    "after": {
+      "at": "ログアウトの 1 分後",
+      "user": "山田 花子"
+    },
+    "idle": {
+      "at": "3 日後",
+      "sid": "SkUM-pmr…",
+      "user": "山田 花子"
+    },
+    "quiz": {
+      "at": "20 分ごとに操作して 9 時間",
+      "firstNone": null,
+      "last": "山田 花子"
+    }
+  },
+  "solution": {
+    "sid": "CuzeAJyf…",
+    "before": {
+      "at": "ログインの 1 分後",
+      "user": "山田 花子"
+    },
+    "logout": {
+      "Set-Cookie": "sid=; Max-Age=0"
+    },
+    "serverKept": false,
+    "after": {
+      "at": "ログアウトの 1 分後",
+      "user": null
+    },
+    "idle": {
+      "at": "3 日後",
+      "sid": "cLuHJar5…",
+      "user": null
+    },
+    "quiz": {
+      "at": "20 分ごとに操作して 9 時間",
+      "firstNone": 500,
+      "last": null
+    }
+  }
+}

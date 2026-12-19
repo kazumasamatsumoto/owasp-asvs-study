@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 51 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 53 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,6 +58,7 @@
 | 50 | HTTP ヘッダインジェクション（改行で Cookie が増える） | CWE-113 | labs/lab50 | headerInjection | 予約済 | [lcBeyzw7B7s](https://youtu.be/lcBeyzw7B7s) | 4:41 | 2026-12-21 6:00 |
 | 51 | NoSQL インジェクション（電話番号の欄に条件を送る） | CWE-943 | labs/lab51 | nosqlInjection | 予約済 | [YJx_nq59Hsc](https://youtu.be/YJx_nq59Hsc) | 4:40 | 2026-12-21 18:00 |
 | 52 | サーバーサイドテンプレートインジェクション（カードの文でパスワードが印刷される） | CWE-1336 | labs/lab52 | templateInjection | 予約済 | [LgSyK8e0Od0](https://youtu.be/LgSyK8e0Od0) | 4:29 | 2026-12-22 6:00 |
+| 53 | セッションの期限切れが不十分（ログアウトしても同じ sid で入れる） | CWE-613 | labs/lab53 | sessionExpiration | 予約済 | [IfxbydsVirA](https://youtu.be/IfxbydsVirA) | 4:33 | 2026-12-22 18:00 |
 
 ## ショート
 
