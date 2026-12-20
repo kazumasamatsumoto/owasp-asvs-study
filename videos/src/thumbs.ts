@@ -55,4 +55,5 @@ export const THUMBS: Record<string, Thumb> = {
   nosqlInjection: { cwe: 'CWE-943', title: 'NoSQL\nインジェクション', hook: '電話番号なしで他人の住所', glyph: '$ne', tags: ['MongoDB', 'JSON', 'Rocket.Chat'] },
   templateInjection: { cwe: 'CWE-1336', title: 'テンプレート\nインジェクション', hook: 'カードにパスワードが印刷', glyph: '{{ }}', tags: ['Jinja', 'Python', 'VMware'] },
   sessionExpiration: { cwe: 'CWE-613', title: 'ログアウト\nしても入れる', hook: '3日後も同じsidで本人', glyph: 'sid=', tags: ['Cookie', 'セッション', 'Mattermost'] },
+  csvInjection: { cwe: 'CWE-1236', title: 'CSV\nインジェクション', hook: '名前の欄がリンクに', glyph: '=HYPERLINK', tags: ['CSV', '表計算', 'Joomla'] },
 };

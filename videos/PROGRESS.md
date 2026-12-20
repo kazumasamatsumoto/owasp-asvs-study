@@ -59,6 +59,7 @@
 | 51 | NoSQL インジェクション（電話番号の欄に条件を送る） | CWE-943 | labs/lab51 | nosqlInjection | 予約済 | [YJx_nq59Hsc](https://youtu.be/YJx_nq59Hsc) | 4:40 | 2026-12-21 18:00 |
 | 52 | サーバーサイドテンプレートインジェクション（カードの文でパスワードが印刷される） | CWE-1336 | labs/lab52 | templateInjection | 予約済 | [LgSyK8e0Od0](https://youtu.be/LgSyK8e0Od0) | 4:29 | 2026-12-22 6:00 |
 | 53 | セッションの期限切れが不十分（ログアウトしても同じ sid で入れる） | CWE-613 | labs/lab53 | sessionExpiration | 予約済 | [IfxbydsVirA](https://youtu.be/IfxbydsVirA) | 4:33 | 2026-12-22 18:00 |
+| 54 | CSV インジェクション（名前の欄に書いた式が、表計算ソフトでリンクになる） | CWE-1236 | labs/lab54 | csvInjection | 予約済 | [HyHnGRl5hcs](https://youtu.be/HyHnGRl5hcs) | 4:45 | 2026-12-23 6:00 |
 
 ## ショート
 
