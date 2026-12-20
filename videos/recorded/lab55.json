@@ -1,0 +1,312 @@
+{
+ "message": "order=1042&amount=5000&status=paid",
+ "real": "e20b32be0c35d15dd29f08cf1ac17e2462989aeac146d52da45d1e8251402f35",
+ "exercise": {
+  "guess": {
+   "mac": "e20b32be0c35d15dd29f08cf1ac17e2462989aeac146d52da45d1e8251402f35",
+   "accepted": true,
+   "tries": 1014,
+   "matchesReal": true,
+   "rows": [
+    [
+     {
+      "ch": "0",
+      "ticks": 1
+     },
+     {
+      "ch": "1",
+      "ticks": 1
+     },
+     {
+      "ch": "2",
+      "ticks": 1
+     },
+     {
+      "ch": "3",
+      "ticks": 1
+     },
+     {
+      "ch": "4",
+      "ticks": 1
+     },
+     {
+      "ch": "5",
+      "ticks": 1
+     },
+     {
+      "ch": "6",
+      "ticks": 1
+     },
+     {
+      "ch": "7",
+      "ticks": 1
+     },
+     {
+      "ch": "8",
+      "ticks": 1
+     },
+     {
+      "ch": "9",
+      "ticks": 1
+     },
+     {
+      "ch": "a",
+      "ticks": 1
+     },
+     {
+      "ch": "b",
+      "ticks": 1
+     },
+     {
+      "ch": "c",
+      "ticks": 1
+     },
+     {
+      "ch": "d",
+      "ticks": 1
+     },
+     {
+      "ch": "e",
+      "ticks": 2
+     },
+     {
+      "ch": "f",
+      "ticks": 1
+     }
+    ],
+    [
+     {
+      "ch": "0",
+      "ticks": 2
+     },
+     {
+      "ch": "1",
+      "ticks": 2
+     },
+     {
+      "ch": "2",
+      "ticks": 4
+     },
+     {
+      "ch": "3",
+      "ticks": 2
+     },
+     {
+      "ch": "4",
+      "ticks": 2
+     },
+     {
+      "ch": "5",
+      "ticks": 2
+     },
+     {
+      "ch": "6",
+      "ticks": 2
+     },
+     {
+      "ch": "7",
+      "ticks": 2
+     },
+     {
+      "ch": "8",
+      "ticks": 2
+     },
+     {
+      "ch": "9",
+      "ticks": 2
+     },
+     {
+      "ch": "a",
+      "ticks": 2
+     },
+     {
+      "ch": "b",
+      "ticks": 2
+     },
+     {
+      "ch": "c",
+      "ticks": 2
+     },
+     {
+      "ch": "d",
+      "ticks": 2
+     },
+     {
+      "ch": "e",
+      "ticks": 2
+     },
+     {
+      "ch": "f",
+      "ticks": 2
+     }
+    ]
+   ]
+  },
+  "quiz": {
+   "lastWrong": {
+    "mac": "e20b32be0c35d15dd29f08cf1ac17e2462989aeac146d52da45d1e8251402f30",
+    "accepted": false,
+    "ticks": 64
+   },
+   "firstWrong": {
+    "mac": "020b32be0c35d15dd29f08cf1ac17e2462989aeac146d52da45d1e8251402f35",
+    "accepted": false,
+    "ticks": 1
+   }
+  }
+ },
+ "solution": {
+  "guess": {
+   "mac": "0000000000000000000000000000000000000000000000000000000000000000",
+   "accepted": false,
+   "tries": 1024,
+   "matchesReal": false,
+   "rows": [
+    [
+     {
+      "ch": "0",
+      "ticks": 64
+     },
+     {
+      "ch": "1",
+      "ticks": 64
+     },
+     {
+      "ch": "2",
+      "ticks": 64
+     },
+     {
+      "ch": "3",
+      "ticks": 64
+     },
+     {
+      "ch": "4",
+      "ticks": 64
+     },
+     {
+      "ch": "5",
+      "ticks": 64
+     },
+     {
+      "ch": "6",
+      "ticks": 64
+     },
+     {
+      "ch": "7",
+      "ticks": 64
+     },
+     {
+      "ch": "8",
+      "ticks": 64
+     },
+     {
+      "ch": "9",
+      "ticks": 64
+     },
+     {
+      "ch": "a",
+      "ticks": 64
+     },
+     {
+      "ch": "b",
+      "ticks": 64
+     },
+     {
+      "ch": "c",
+      "ticks": 64
+     },
+     {
+      "ch": "d",
+      "ticks": 64
+     },
+     {
+      "ch": "e",
+      "ticks": 64
+     },
+     {
+      "ch": "f",
+      "ticks": 64
+     }
+    ],
+    [
+     {
+      "ch": "0",
+      "ticks": 64
+     },
+     {
+      "ch": "1",
+      "ticks": 64
+     },
+     {
+      "ch": "2",
+      "ticks": 64
+     },
+     {
+      "ch": "3",
+      "ticks": 64
+     },
+     {
+      "ch": "4",
+      "ticks": 64
+     },
+     {
+      "ch": "5",
+      "ticks": 64
+     },
+     {
+      "ch": "6",
+      "ticks": 64
+     },
+     {
+      "ch": "7",
+      "ticks": 64
+     },
+     {
+      "ch": "8",
+      "ticks": 64
+     },
+     {
+      "ch": "9",
+      "ticks": 64
+     },
+     {
+      "ch": "a",
+      "ticks": 64
+     },
+     {
+      "ch": "b",
+      "ticks": 64
+     },
+     {
+      "ch": "c",
+      "ticks": 64
+     },
+     {
+      "ch": "d",
+      "ticks": 64
+     },
+     {
+      "ch": "e",
+      "ticks": 64
+     },
+     {
+      "ch": "f",
+      "ticks": 64
+     }
+    ]
+   ]
+  },
+  "quiz": {
+   "lastWrong": {
+    "mac": "e20b32be0c35d15dd29f08cf1ac17e2462989aeac146d52da45d1e8251402f30",
+    "accepted": false,
+    "ticks": 64
+   },
+   "firstWrong": {
+    "mac": "020b32be0c35d15dd29f08cf1ac17e2462989aeac146d52da45d1e8251402f35",
+    "accepted": false,
+    "ticks": 64
+   }
+  }
+ }
+}

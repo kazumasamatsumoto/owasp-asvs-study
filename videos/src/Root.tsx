@@ -158,6 +158,9 @@ import templateInjectionDurations from './videos/templateInjection/durations.jso
 import { SCRIPT as CSV_INJECTION } from './videos/csvInjection/script';
 import { SCENES as CSV_INJECTION_SCENES } from './videos/csvInjection/Scenes';
 import csvInjectionDurations from './videos/csvInjection/durations.json';
+import { SCRIPT as TIMING_ATTACK } from './videos/timingAttack/script';
+import { SCENES as TIMING_ATTACK_SCENES } from './videos/timingAttack/Scenes';
+import timingAttackDurations from './videos/timingAttack/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -227,6 +230,7 @@ const headerInjection = makeVideo('headerInjection', HEADER_INJECTION, HEADER_IN
 const nosqlInjection = makeVideo('nosqlInjection', NOSQL_INJECTION, NOSQL_INJECTION_SCENES, nosqlInjectionDurations, { credit });
 const templateInjection = makeVideo('templateInjection', TEMPLATE_INJECTION, TEMPLATE_INJECTION_SCENES, templateInjectionDurations, { credit });
 const csvInjection = makeVideo('csvInjection', CSV_INJECTION, CSV_INJECTION_SCENES, csvInjectionDurations, { credit });
+const timingAttack = makeVideo('timingAttack', TIMING_ATTACK, TIMING_ATTACK_SCENES, timingAttackDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -285,6 +289,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="NosqlInjection" component={nosqlInjection.Video} durationInFrames={nosqlInjection.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="TemplateInjection" component={templateInjection.Video} durationInFrames={templateInjection.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CsvInjection" component={csvInjection.Video} durationInFrames={csvInjection.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="TimingAttack" component={timingAttack.Video} durationInFrames={timingAttack.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
