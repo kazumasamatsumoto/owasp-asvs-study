@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 56 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 57 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -62,6 +62,7 @@
 | 54 | CSV インジェクション（名前の欄に書いた式が、表計算ソフトでリンクになる） | CWE-1236 | labs/lab54 | csvInjection | 予約済 | [HyHnGRl5hcs](https://youtu.be/HyHnGRl5hcs) | 4:45 | 2026-12-23 6:00 |
 | 55 | 比べる時間の差（返事の遅さから、決済の署名を 1 文字ずつ当てられる） | CWE-208 | labs/lab55 | timingAttack | 予約済 | [pNJ_JuTBhcg](https://youtu.be/pNJ_JuTBhcg) | 4:52 | 2026-12-23 18:00 |
 | 56 | 外から読み込むスクリプト（CDN の中身が差し替わると、支払いのページでカード番号が外へ送られる） | CWE-829 | labs/lab56 | scriptIntegrity | 予約済 | [CYhtkuP2ru8](https://youtu.be/CYhtkuP2ru8) | 4:36 | 2026-12-24 6:00 |
+| 57 | 名乗った IP を信じる（X-Forwarded-For を 1 行書くだけで、社外から社内専用の管理画面が開く） | CWE-348 | labs/lab57 | forwardedIp | 予約済 | [QNyY1iA7kwY](https://youtu.be/QNyY1iA7kwY) | 4:54 | 2026-12-24 18:00 |
 
 ## ショート
 

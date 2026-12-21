@@ -1,0 +1,17 @@
+社内の回線からしか開けない管理画面。社外から X-Forwarded-For のヘッダを 1 行付けて送っただけで、会員の一覧が開いた。名乗った IP を信じるという弱点を、受付の伝票の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 ヘッダ 1 行で、社内専用の管理画面が開く
+0:19 1. 受付の伝票
+1:11 2. 実際に動かしてみる（ふつうに開いた・ヘッダを書いた・直接つないだ記録）
+2:15 3. 実際の事件（AFFiNE の回数制限 CVE-2026-147446）
+2:54 4. 防ぐには（自分のプロキシが書き足した右端だけを信じる）
+3:47 まとめ
+4:11 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab57_forwarded_ip のソースそのままです。前段のプロキシは、X-Forwarded-For の右端に相手の IP を書き足す小さな関数（_proxy.py）のまねで、すべて手元のメモリの中だけで行い、通信はしていません。IP は説明用の番号（RFC 5737）です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab57_forwarded_ip
+
+関連: CWE-348（信頼の低い所から来た値を使う）／ OWASP Top 10:2025 A01 ／ ASVS V4.1.3
+CVSS は NVD に載っている値（CVE-2026-147446: CVSS 3.1 で 5.3 AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N。CNA の VulnCheck による評価）。
+
+VOICEVOX:青山龍星
