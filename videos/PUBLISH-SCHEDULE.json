@@ -53,5 +53,6 @@
   { "id": "LgSyK8e0Od0", "video": "templateInjection", "cwe": "CWE-1336", "at": "2026-12-22T06:00:00+09:00" },
   { "id": "IfxbydsVirA", "video": "sessionExpiration", "cwe": "CWE-613", "at": "2026-12-22T18:00:00+09:00" },
   { "id": "HyHnGRl5hcs", "video": "csvInjection", "cwe": "CWE-1236", "at": "2026-12-23T06:00:00+09:00" },
-  { "id": "pNJ_JuTBhcg", "video": "timingAttack", "cwe": "CWE-208", "at": "2026-12-23T18:00:00+09:00" }
+  { "id": "pNJ_JuTBhcg", "video": "timingAttack", "cwe": "CWE-208", "at": "2026-12-23T18:00:00+09:00" },
+  { "id": "CYhtkuP2ru8", "video": "scriptIntegrity", "cwe": "CWE-829", "at": "2026-12-24T06:00:00+09:00" }
 ]

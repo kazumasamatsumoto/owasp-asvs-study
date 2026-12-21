@@ -1,0 +1,17 @@
+支払いのページは 1 行も変えていないのに、外の CDN から読み込む部品の中身が差し替わった日、カード番号の欄に打った番号が別のサイトへ送られた。外から読み込むスクリプトという弱点を、印刷屋のポスターの例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 CDN の中身が変わり、カード番号が外へ
+0:21 1. 印刷屋のポスター
+1:05 2. 実際に動かしてみる（いつもの中身・差し替わった中身で開いた記録）
+2:00 3. 実際の事件（pdoc と polyfill.io CVE-2024-38526）
+2:42 4. 防ぐには（integrity の指紋で中身を確かめる SRI）
+3:31 まとめ
+3:53 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab56_script_integrity のソースそのままです。CDN はただの辞書（_cdn.py）、ブラウザは integrity の SHA-384 を照らし合わせる小さな関数（_browser.py）のまねで、すべて手元のメモリの中だけで行い、通信はしていません。カード番号はテスト用の番号です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab56_script_integrity
+
+関連: CWE-829（信頼できない所の機能を取り込む）／ CWE-353 ／ OWASP Top 10:2025 A08 ／ ASVS V3.6.1
+CVSS は NVD に載っている値（CVE-2024-38526: CVSS 3.1 で 7.2 AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:L。CNA の GitHub による評価）。
+
+VOICEVOX:青山龍星

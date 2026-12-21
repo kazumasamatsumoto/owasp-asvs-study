@@ -57,4 +57,5 @@ export const THUMBS: Record<string, Thumb> = {
   sessionExpiration: { cwe: 'CWE-613', title: 'ログアウト\nしても入れる', hook: '3日後も同じsidで本人', glyph: 'sid=', tags: ['Cookie', 'セッション', 'Mattermost'] },
   csvInjection: { cwe: 'CWE-1236', title: 'CSV\nインジェクション', hook: '名前の欄がリンクに', glyph: '=HYPERLINK', tags: ['CSV', '表計算', 'Joomla'] },
   timingAttack: { cwe: 'CWE-208', title: '比べる時間\nの差', hook: '遅さで署名が1文字ずつ', glyph: '!==', tags: ['HMAC', '決済', 'Mews/pos'] },
+  scriptIntegrity: { cwe: 'CWE-829', title: '外から読む\nスクリプト', hook: 'CDNの中身でカード番号が外へ', glyph: '<script>', tags: ['CDN', 'SRI', 'polyfill.io'] },
 };
