@@ -60,4 +60,5 @@ export const THUMBS: Record<string, Thumb> = {
   scriptIntegrity: { cwe: 'CWE-829', title: '外から読む\nスクリプト', hook: 'CDNの中身でカード番号が外へ', glyph: '<script>', tags: ['CDN', 'SRI', 'polyfill.io'] },
   forwardedIp: { cwe: 'CWE-348', title: '名乗った IP\nを信じる', hook: 'ヘッダ1行で社内専用画面が開く', glyph: 'X-F-F', tags: ['X-Forwarded-For', 'プロキシ', 'AFFiNE'] },
   sharedCache: { cwe: 'CWE-524', title: '共有\nキャッシュ', hook: '次の人に花子の住所が出る', glyph: 'HIT', tags: ['CDN', 'no-store', 'Ghost'] },
+  websocketHijack: { cwe: 'CWE-1385', title: 'WebSocket\nの乗っ取り', hook: '占いページにチャットが届く', glyph: 'wss://', tags: ['Origin', 'Cookie', 'Vitest'] },
 };

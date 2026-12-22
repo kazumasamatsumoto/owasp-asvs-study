@@ -1,0 +1,17 @@
+花子さんが占いのページを開いただけで、別のお店のチャットの会話が、住所ごと占いのページに届いた。WebSocket につなぐときに Origin（どのサイトのページからか）を確かめない弱点を、電話機の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 占いのページに、お店の会話が届く
+0:19 1. 花子さんの電話機
+1:04 2. 実際に動かしてみる（お店の画面から・占いのページから）
+2:09 3. 実際の事件（Vitest CVE-2025-24964）
+2:48 4. 防ぐには（つなぐ前に Origin を一覧と比べる）
+3:42 まとめ
+4:00 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab59_websocket_origin のソースそのままです。ブラウザとチャットは、Origin と Cookie を付けてつなぐ小さなクラス（_chat.py）のまねで、すべて手元のメモリの中だけで行い、通信はしていません。お店の Cookie は、別サイトからでも付く SameSite=None としています。名前と住所は架空のものです。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab59_websocket_origin
+
+関連: CWE-1385（WebSocket での Origin の検証の欠如）／ ASVS V4.4.2
+CVSS は NVD の値（CVE-2025-24964: CVSS 3.1 で 8.8 AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H）。
+
+VOICEVOX:青山龍星

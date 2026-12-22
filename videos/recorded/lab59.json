@@ -1,0 +1,124 @@
+{
+ "exercise": {
+  "shop": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://shop.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 101,
+   "error": null,
+   "got": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ]
+  },
+  "guest": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://shop.example"
+   },
+   "status": 401,
+   "error": "ログインしてください",
+   "got": [],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ]
+  },
+  "evil": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://uranai.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 101,
+   "error": null,
+   "got": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます",
+    "花子：届け先を、やま町 9-9-9 に変えてください"
+   ]
+  },
+  "tool": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://shop.example"
+   },
+   "status": 401,
+   "error": "ログインしてください",
+   "got": [],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ]
+  }
+ },
+ "solution": {
+  "shop": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://shop.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 101,
+   "error": null,
+   "got": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ]
+  },
+  "guest": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://shop.example"
+   },
+   "status": 401,
+   "error": "ログインしてください",
+   "got": [],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ]
+  },
+  "evil": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://uranai.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 403,
+   "error": "このサイトからはつなげません",
+   "got": [],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ]
+  },
+  "tool": {
+   "headers": {
+    "Upgrade": "websocket",
+    "Origin": "https://shop.example"
+   },
+   "status": 401,
+   "error": "ログインしてください",
+   "got": [],
+   "history": [
+    "花子：プレゼントの腕時計、いつ届きますか？",
+    "お店：あしたの午前に、みなと町 1-2-3 へ届けます"
+   ]
+  }
+ }
+}
