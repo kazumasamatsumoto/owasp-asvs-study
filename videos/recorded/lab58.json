@@ -1,0 +1,126 @@
+{
+ "exercise": {
+  "first": [
+   {
+    "path": "/mypage",
+    "sid": null,
+    "cache": "MISS",
+    "status": 401,
+    "body": "ログインしてください",
+    "app_called": true,
+    "cache_control": null
+   }
+  ],
+  "mypage": [
+   {
+    "path": "/mypage",
+    "sid": "sid-hanako",
+    "cache": "MISS",
+    "status": 200,
+    "body": "花子さんのお届け先：みなと町 1-2-3",
+    "app_called": true,
+    "cache_control": null
+   },
+   {
+    "path": "/mypage",
+    "sid": null,
+    "cache": "HIT",
+    "status": 200,
+    "body": "花子さんのお届け先：みなと町 1-2-3",
+    "app_called": false,
+    "cache_control": null
+   },
+   {
+    "path": "/mypage",
+    "sid": "sid-taro",
+    "cache": "HIT",
+    "status": 200,
+    "body": "花子さんのお届け先：みなと町 1-2-3",
+    "app_called": false,
+    "cache_control": null
+   }
+  ],
+  "top": [
+   {
+    "path": "/",
+    "sid": "sid-hanako",
+    "cache": "MISS",
+    "status": 200,
+    "body": "お店のトップページ",
+    "app_called": true,
+    "cache_control": "public, max-age=60"
+   },
+   {
+    "path": "/",
+    "sid": "sid-taro",
+    "cache": "HIT",
+    "status": 200,
+    "body": "お店のトップページ",
+    "app_called": false,
+    "cache_control": "public, max-age=60"
+   }
+  ]
+ },
+ "solution": {
+  "first": [
+   {
+    "path": "/mypage",
+    "sid": null,
+    "cache": "MISS",
+    "status": 401,
+    "body": "ログインしてください",
+    "app_called": true,
+    "cache_control": "no-store"
+   }
+  ],
+  "mypage": [
+   {
+    "path": "/mypage",
+    "sid": "sid-hanako",
+    "cache": "MISS",
+    "status": 200,
+    "body": "花子さんのお届け先：みなと町 1-2-3",
+    "app_called": true,
+    "cache_control": "private, no-store"
+   },
+   {
+    "path": "/mypage",
+    "sid": null,
+    "cache": "MISS",
+    "status": 401,
+    "body": "ログインしてください",
+    "app_called": true,
+    "cache_control": "no-store"
+   },
+   {
+    "path": "/mypage",
+    "sid": "sid-taro",
+    "cache": "MISS",
+    "status": 200,
+    "body": "太郎さんのお届け先：やま町 4-5-6",
+    "app_called": true,
+    "cache_control": "private, no-store"
+   }
+  ],
+  "top": [
+   {
+    "path": "/",
+    "sid": "sid-hanako",
+    "cache": "MISS",
+    "status": 200,
+    "body": "お店のトップページ",
+    "app_called": true,
+    "cache_control": "public, max-age=60"
+   },
+   {
+    "path": "/",
+    "sid": "sid-taro",
+    "cache": "HIT",
+    "status": 200,
+    "body": "お店のトップページ",
+    "app_called": false,
+    "cache_control": "public, max-age=60"
+   }
+  ]
+ }
+}

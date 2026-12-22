@@ -167,6 +167,9 @@ import scriptIntegrityDurations from './videos/scriptIntegrity/durations.json';
 import { SCRIPT as FORWARDED_IP } from './videos/forwardedIp/script';
 import { SCENES as FORWARDED_IP_SCENES } from './videos/forwardedIp/Scenes';
 import forwardedIpDurations from './videos/forwardedIp/durations.json';
+import { SCRIPT as SHARED_CACHE } from './videos/sharedCache/script';
+import { SCENES as SHARED_CACHE_SCENES } from './videos/sharedCache/Scenes';
+import sharedCacheDurations from './videos/sharedCache/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -239,6 +242,7 @@ const csvInjection = makeVideo('csvInjection', CSV_INJECTION, CSV_INJECTION_SCEN
 const timingAttack = makeVideo('timingAttack', TIMING_ATTACK, TIMING_ATTACK_SCENES, timingAttackDurations, { credit });
 const scriptIntegrity = makeVideo('scriptIntegrity', SCRIPT_INTEGRITY, SCRIPT_INTEGRITY_SCENES, scriptIntegrityDurations, { credit });
 const forwardedIp = makeVideo('forwardedIp', FORWARDED_IP, FORWARDED_IP_SCENES, forwardedIpDurations, { credit });
+const sharedCache = makeVideo('sharedCache', SHARED_CACHE, SHARED_CACHE_SCENES, sharedCacheDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -300,6 +304,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TimingAttack" component={timingAttack.Video} durationInFrames={timingAttack.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ScriptIntegrity" component={scriptIntegrity.Video} durationInFrames={scriptIntegrity.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ForwardedIp" component={forwardedIp.Video} durationInFrames={forwardedIp.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SharedCache" component={sharedCache.Video} durationInFrames={sharedCache.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

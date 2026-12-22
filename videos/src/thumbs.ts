@@ -59,4 +59,5 @@ export const THUMBS: Record<string, Thumb> = {
   timingAttack: { cwe: 'CWE-208', title: '比べる時間\nの差', hook: '遅さで署名が1文字ずつ', glyph: '!==', tags: ['HMAC', '決済', 'Mews/pos'] },
   scriptIntegrity: { cwe: 'CWE-829', title: '外から読む\nスクリプト', hook: 'CDNの中身でカード番号が外へ', glyph: '<script>', tags: ['CDN', 'SRI', 'polyfill.io'] },
   forwardedIp: { cwe: 'CWE-348', title: '名乗った IP\nを信じる', hook: 'ヘッダ1行で社内専用画面が開く', glyph: 'X-F-F', tags: ['X-Forwarded-For', 'プロキシ', 'AFFiNE'] },
+  sharedCache: { cwe: 'CWE-524', title: '共有\nキャッシュ', hook: '次の人に花子の住所が出る', glyph: 'HIT', tags: ['CDN', 'no-store', 'Ghost'] },
 };
