@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 59 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 60 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,6 +65,7 @@
 | 57 | 名乗った IP を信じる（X-Forwarded-For を 1 行書くだけで、社外から社内専用の管理画面が開く） | CWE-348 | labs/lab57 | forwardedIp | 予約済 | [QNyY1iA7kwY](https://youtu.be/QNyY1iA7kwY) | 4:54 | 2026-12-24 18:00 |
 | 58 | 共有キャッシュ（マイページが置かれて、次に開いた人に花子さんの住所が出る） | CWE-524 | labs/lab58 | sharedCache | 予約済 | [WC_5YYSDHqo](https://youtu.be/WC_5YYSDHqo) | 4:38 | 2026-12-25 6:00 |
 | 59 | どこからでもつながるチャット（WebSocket の Origin を見ないと、占いのページを開いただけで、お店での会話が読まれる） | CWE-1385 | labs/lab59 | websocketHijack | 予約済 | [FttehKrIO6Y](https://youtu.be/FttehKrIO6Y) | 4:41 | 2026-12-25 18:00 |
+| 60 | HTTP リクエストスマグリング（前と後ろのサーバーで切れ目がずれて、マイページを開いた花子さんの Cookie が口コミのページに載る） | CWE-444 | labs/lab60 | requestSmuggling | 予約済 | [SBKaWoqSh3s](https://youtu.be/SBKaWoqSh3s) | 4:28 | 2026-12-26 6:00 |
 
 ## ショート
 

@@ -1,0 +1,17 @@
+花子さんはマイページを開いただけなのに、花子さんの Cookie が口コミのページに載った。前と後ろのサーバーで、リクエストの切れ目がずれる弱点（HTTP リクエストスマグリング）を、長い巻紙の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 花子さんの Cookie が、口コミのページに載る
+0:17 1. 長い巻紙
+1:00 2. 実際に動かしてみる（ふつうに使う・長さを 2 通りに書く）
+1:58 3. 実際の事件（ASP.NET Core CVE-2025-55315）
+2:37 4. 防ぐには（長さが 2 通りなら、読まずに断って線を切る）
+3:30 まとめ
+3:49 クイズ
+
+画面のコードは owasp-asvs-study の labs/lab60_request_smuggling のソースそのままです。前と後ろのサーバーは、1 本の線に届いた文字を切り分ける小さなクラス（_site.py）のまねで、すべて手元のメモリの中だけで行い、通信はしていません。この前のサーバーは、長さの書き方が 2 つあると Content-Length を使う作りです（HTTP/1.1 の決まりでは Transfer-Encoding が優先）。CVE-2025-55315 も同じ種類の弱点ですが、この演習と同じ形とは限りません。Cookie は架空の値です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab60_request_smuggling
+
+関連: CWE-444（HTTP リクエストの解釈の食い違い）／ ASVS V4.2.1
+CVSS は NVD に載っている値（評価は Microsoft。CVE-2025-55315: CVSS 3.1 で 9.9 AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L）。
+
+VOICEVOX:青山龍星

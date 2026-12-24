@@ -1,0 +1,88 @@
+{
+ "exercise": {
+  "normal": [
+   {
+    "raw": "POST /review HTTP/1.1\r\nContent-Length: 14\r\n\r\ntext=good cake",
+    "reply": "201 口コミを載せました",
+    "left": "",
+    "reviews": [
+     "good cake"
+    ]
+   },
+   {
+    "raw": "GET /mypage HTTP/1.1\r\nHost: shop.example\r\nCookie: sid=hanako-7f3a\r\n\r\n",
+    "reply": "200 花子さんのマイページ",
+    "left": "",
+    "reviews": [
+     "good cake"
+    ]
+   }
+  ],
+  "attack": [
+   {
+    "raw": "POST /search HTTP/1.1\r\nContent-Length: 55\r\nTransfer-Encoding: chunked\r\n\r\n0\r\n\r\nPOST /review HTTP/1.1\r\nContent-Length: 74\r\n\r\ntext=",
+    "reply": "200 検索の結果",
+    "left": "POST /review HTTP/1.1\r\nContent-Length: 74\r\n\r\ntext=",
+    "reviews": []
+   },
+   {
+    "raw": "GET /mypage HTTP/1.1\r\nHost: shop.example\r\nCookie: sid=hanako-7f3a\r\n\r\n",
+    "reply": "201 口コミを載せました",
+    "left": "",
+    "reviews": [
+     "GET /mypage HTTP/1.1\r\nHost: shop.example\r\nCookie: sid=hanako-7f3a\r\n\r\n"
+    ]
+   }
+  ],
+  "chunked": {
+   "raw": "POST /review HTTP/1.1\r\nTransfer-Encoding: chunked\r\n\r\n9\r\ntext=good\r\n0\r\n\r\n",
+   "reply": "201 口コミを載せました",
+   "left": "",
+   "reviews": [
+    "good"
+   ]
+  }
+ },
+ "solution": {
+  "normal": [
+   {
+    "raw": "POST /review HTTP/1.1\r\nContent-Length: 14\r\n\r\ntext=good cake",
+    "reply": "201 口コミを載せました",
+    "left": "",
+    "reviews": [
+     "good cake"
+    ]
+   },
+   {
+    "raw": "GET /mypage HTTP/1.1\r\nHost: shop.example\r\nCookie: sid=hanako-7f3a\r\n\r\n",
+    "reply": "200 花子さんのマイページ",
+    "left": "",
+    "reviews": [
+     "good cake"
+    ]
+   }
+  ],
+  "attack": [
+   {
+    "raw": "POST /search HTTP/1.1\r\nContent-Length: 55\r\nTransfer-Encoding: chunked\r\n\r\n0\r\n\r\nPOST /review HTTP/1.1\r\nContent-Length: 74\r\n\r\ntext=",
+    "reply": "400 長さの書き方が 2 つあります",
+    "left": "",
+    "reviews": []
+   },
+   {
+    "raw": "GET /mypage HTTP/1.1\r\nHost: shop.example\r\nCookie: sid=hanako-7f3a\r\n\r\n",
+    "reply": "200 花子さんのマイページ",
+    "left": "",
+    "reviews": []
+   }
+  ],
+  "chunked": {
+   "raw": "POST /review HTTP/1.1\r\nTransfer-Encoding: chunked\r\n\r\n9\r\ntext=good\r\n0\r\n\r\n",
+   "reply": "201 口コミを載せました",
+   "left": "",
+   "reviews": [
+    "good"
+   ]
+  }
+ }
+}

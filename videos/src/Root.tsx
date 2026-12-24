@@ -173,6 +173,9 @@ import sharedCacheDurations from './videos/sharedCache/durations.json';
 import { SCRIPT as WEBSOCKET_HIJACK } from './videos/websocketHijack/script';
 import { SCENES as WEBSOCKET_HIJACK_SCENES } from './videos/websocketHijack/Scenes';
 import websocketHijackDurations from './videos/websocketHijack/durations.json';
+import { SCRIPT as REQUEST_SMUGGLING } from './videos/requestSmuggling/script';
+import { SCENES as REQUEST_SMUGGLING_SCENES } from './videos/requestSmuggling/Scenes';
+import requestSmugglingDurations from './videos/requestSmuggling/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -247,6 +250,7 @@ const scriptIntegrity = makeVideo('scriptIntegrity', SCRIPT_INTEGRITY, SCRIPT_IN
 const forwardedIp = makeVideo('forwardedIp', FORWARDED_IP, FORWARDED_IP_SCENES, forwardedIpDurations, { credit });
 const sharedCache = makeVideo('sharedCache', SHARED_CACHE, SHARED_CACHE_SCENES, sharedCacheDurations, { credit });
 const websocketHijack = makeVideo('websocketHijack', WEBSOCKET_HIJACK, WEBSOCKET_HIJACK_SCENES, websocketHijackDurations, { credit });
+const requestSmuggling = makeVideo('requestSmuggling', REQUEST_SMUGGLING, REQUEST_SMUGGLING_SCENES, requestSmugglingDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -310,6 +314,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ForwardedIp" component={forwardedIp.Video} durationInFrames={forwardedIp.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SharedCache" component={sharedCache.Video} durationInFrames={sharedCache.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="WebsocketHijack" component={websocketHijack.Video} durationInFrames={websocketHijack.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="RequestSmuggling" component={requestSmuggling.Video} durationInFrames={requestSmuggling.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
