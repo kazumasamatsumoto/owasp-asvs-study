@@ -1,0 +1,172 @@
+{
+ "exercise": {
+  "shop": {
+   "request": {
+    "Origin": "https://shop.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "https://shop.example",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": "花子さん　みなと町 1-2-3"
+  },
+  "kensho": {
+   "request": {
+    "Origin": "https://kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "https://kensho.example",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": "花子さん　みなと町 1-2-3"
+  },
+  "mimic": {
+   "request": {
+    "Origin": "https://shop.example.kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "https://shop.example.kensho.example",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": "花子さん　みなと町 1-2-3"
+  }
+ },
+ "solution": {
+  "shop": {
+   "request": {
+    "Origin": "https://shop.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "https://shop.example",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": "花子さん　みなと町 1-2-3"
+  },
+  "kensho": {
+   "request": {
+    "Origin": "https://kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": null
+  },
+  "mimic": {
+   "request": {
+    "Origin": "https://shop.example.kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": null
+  }
+ },
+ "star": {
+  "shop": {
+   "request": {
+    "Origin": "https://shop.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": null
+  },
+  "kensho": {
+   "request": {
+    "Origin": "https://kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": null
+  },
+  "mimic": {
+   "request": {
+    "Origin": "https://shop.example.kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": null
+  }
+ },
+ "prefix": {
+  "shop": {
+   "request": {
+    "Origin": "https://shop.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "https://shop.example",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": "花子さん　みなと町 1-2-3"
+  },
+  "kensho": {
+   "request": {
+    "Origin": "https://kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": null
+  },
+  "mimic": {
+   "request": {
+    "Origin": "https://shop.example.kensho.example",
+    "Cookie": "sid-hanako"
+   },
+   "status": 200,
+   "headers": {
+    "Vary": "Origin",
+    "Access-Control-Allow-Origin": "https://shop.example.kensho.example",
+    "Access-Control-Allow-Credentials": "true"
+   },
+   "body": "花子さん　みなと町 1-2-3",
+   "page_got": "花子さん　みなと町 1-2-3"
+  }
+ }
+}
