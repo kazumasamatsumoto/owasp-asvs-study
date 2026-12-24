@@ -59,5 +59,6 @@
   { "id": "WC_5YYSDHqo", "video": "sharedCache", "cwe": "CWE-524", "at": "2026-12-25T06:00:00+09:00" },
   { "id": "FttehKrIO6Y", "video": "websocketHijack", "cwe": "CWE-1385", "at": "2026-12-25T18:00:00+09:00" },
   { "id": "SBKaWoqSh3s", "video": "requestSmuggling", "cwe": "CWE-444", "at": "2026-12-26T06:00:00+09:00" },
-  { "id": "hI3k0oKqTS8", "video": "certificateCheck", "cwe": "CWE-295", "at": "2026-12-26T18:00:00+09:00" }
+  { "id": "hI3k0oKqTS8", "video": "certificateCheck", "cwe": "CWE-295", "at": "2026-12-26T18:00:00+09:00" },
+  { "id": "UoAQzbLvwos", "video": "skipSecondStep", "cwe": "CWE-288", "at": "2026-12-27T06:00:00+09:00" }
 ]

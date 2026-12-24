@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 61 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 62 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -67,6 +67,7 @@
 | 59 | どこからでもつながるチャット（WebSocket の Origin を見ないと、占いのページを開いただけで、お店での会話が読まれる） | CWE-1385 | labs/lab59 | websocketHijack | 予約済 | [FttehKrIO6Y](https://youtu.be/FttehKrIO6Y) | 4:41 | 2026-12-25 18:00 |
 | 60 | HTTP リクエストスマグリング（前と後ろのサーバーで切れ目がずれて、マイページを開いた花子さんの Cookie が口コミのページに載る） | CWE-444 | labs/lab60 | requestSmuggling | 予約済 | [SBKaWoqSh3s](https://youtu.be/SBKaWoqSh3s) | 4:28 | 2026-12-26 6:00 |
 | 61 | 証明書を確かめない（暗号化して送ったカード番号が、手作りの証明書を出した偽物の決済会社に届く） | CWE-295 | labs/lab61 | certificateCheck | 予約済 | [hI3k0oKqTS8](https://youtu.be/hI3k0oKqTS8) | 4:41 | 2026-12-26 18:00 |
+| 62 | 二段階認証を飛ばす（パスワードだけでログイン済みになり、6 桁の番号を入れずに、花子さんのマイページが開く） | CWE-288 | labs/lab62 | skipSecondStep | 予約済 | [UoAQzbLvwos](https://youtu.be/UoAQzbLvwos) | 4:54 | 2026-12-27 6:00 |
 
 ## ショート
 

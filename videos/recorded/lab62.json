@@ -1,0 +1,172 @@
+{
+ "exercise": {
+  "normal": [
+   {
+    "request": "POST /login",
+    "status": 302,
+    "body": "/code へ",
+    "session": {
+     "user": "hanako"
+    }
+   },
+   {
+    "request": "POST /code",
+    "status": 302,
+    "body": "/mypage へ",
+    "session": {
+     "user": "hanako"
+    }
+   },
+   {
+    "request": "GET /mypage",
+    "status": 200,
+    "body": "花子さんの住所：みなと町 1-2-3",
+    "session": {
+     "user": "hanako"
+    }
+   }
+  ],
+  "skip": [
+   {
+    "request": "POST /login",
+    "status": 302,
+    "body": "/code へ",
+    "session": {
+     "user": "hanako"
+    }
+   },
+   {
+    "request": "GET /mypage",
+    "status": 200,
+    "body": "花子さんの住所：みなと町 1-2-3",
+    "session": {
+     "user": "hanako"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "request": "POST /login",
+    "status": 302,
+    "body": "/code へ",
+    "session": {
+     "user": "hanako"
+    }
+   },
+   {
+    "request": "POST /code",
+    "status": 401,
+    "body": "番号が違います",
+    "session": {
+     "user": "hanako"
+    }
+   },
+   {
+    "request": "GET /mypage",
+    "status": 200,
+    "body": "花子さんの住所：みなと町 1-2-3",
+    "session": {
+     "user": "hanako"
+    }
+   }
+  ]
+ },
+ "solution": {
+  "normal": [
+   {
+    "request": "POST /login",
+    "status": 302,
+    "body": "/code へ",
+    "session": {
+     "waiting": "hanako"
+    }
+   },
+   {
+    "request": "POST /code",
+    "status": 302,
+    "body": "/mypage へ",
+    "session": {
+     "user": "hanako"
+    }
+   },
+   {
+    "request": "GET /mypage",
+    "status": 200,
+    "body": "花子さんの住所：みなと町 1-2-3",
+    "session": {
+     "user": "hanako"
+    }
+   }
+  ],
+  "skip": [
+   {
+    "request": "POST /login",
+    "status": 302,
+    "body": "/code へ",
+    "session": {
+     "waiting": "hanako"
+    }
+   },
+   {
+    "request": "GET /mypage",
+    "status": 302,
+    "body": "/login へ",
+    "session": {
+     "waiting": "hanako"
+    }
+   }
+  ],
+  "wrong": [
+   {
+    "request": "POST /login",
+    "status": 302,
+    "body": "/code へ",
+    "session": {
+     "waiting": "hanako"
+    }
+   },
+   {
+    "request": "POST /code",
+    "status": 401,
+    "body": "番号が違います",
+    "session": {
+     "waiting": "hanako"
+    }
+   },
+   {
+    "request": "GET /mypage",
+    "status": 302,
+    "body": "/login へ",
+    "session": {
+     "waiting": "hanako"
+    }
+   }
+  ]
+ },
+ "partial": [
+  {
+   "request": "POST /login",
+   "status": 302,
+   "body": "/code へ",
+   "session": {
+    "user": "hanako"
+   }
+  },
+  {
+   "request": "GET /mypage",
+   "status": 302,
+   "body": "/code へ",
+   "session": {
+    "user": "hanako"
+   }
+  },
+  {
+   "request": "GET /orders",
+   "status": 200,
+   "body": "花子さんの注文：腕時計 9,800 円",
+   "session": {
+    "user": "hanako"
+   }
+  }
+ ]
+}
