@@ -1,0 +1,166 @@
+{
+ "exercise": {
+  "site": [
+   ".git",
+   "index.html",
+   "settings.json",
+   "style.css"
+  ],
+  "top": {
+   "path": "/index.html",
+   "status": 200,
+   "body": "<h1>みなと商店</h1>"
+  },
+  "now": {
+   "path": "/settings.json",
+   "status": 200,
+   "body": "{\"pay_key\": \"\"}"
+  },
+  "folder": {
+   "path": "/.git/",
+   "status": 404,
+   "body": ""
+  },
+  "head": {
+   "path": "/.git/HEAD",
+   "status": 200,
+   "body": "ref: refs/heads/main"
+  },
+  "recover": {
+   "requests": [
+    {
+     "path": "/.git/HEAD",
+     "status": 200
+    },
+    {
+     "path": "/.git/refs/heads/main",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/45/81f7636ba6afceb9621a61556d5f7b4090b63c",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/2f/4cf7425b3c1b1d18546a4290ce4bf254754d37",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/2e/2dfa83425ad9200965a9cfc3afb7fc1452e15b",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/1d/c1742dd04a9352eed3228f22cd9fa284a296ed",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/bb/5b0d679e91163c8d90dba87eadbb9e14ae7dab",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/84/4c7d5ca40d01746a5d22265231cba19ca81349",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/99/83d6a2a8ef2b37700e456751f0db94c09b13f5",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/2e/2dfa83425ad9200965a9cfc3afb7fc1452e15b",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/1d/c1742dd04a9352eed3228f22cd9fa284a296ed",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/f7/f974777a77b773e512d76caaea1e2bb7f9b4fc",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/ce/6e72deb1b7b9fea6865e638c5704f02aee91fa",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/2e/2dfa83425ad9200965a9cfc3afb7fc1452e15b",
+     "status": 200
+    },
+    {
+     "path": "/.git/objects/57/4bace36dc866a4960e2cc81b5a273c323ac565",
+     "status": 200
+    }
+   ],
+   "commits": [
+    {
+     "sha": "4581f76",
+     "message": "公開の準備",
+     "files": {
+      "index.html": "<h1>みなと商店</h1>\n",
+      "settings.json": "{\"pay_key\": \"\"}\n",
+      "style.css": "h1 { color: navy; }\n"
+     }
+    },
+    {
+     "sha": "844c7d5",
+     "message": "鍵を消した",
+     "files": {
+      "index.html": "<h1>みなと商店</h1>\n",
+      "settings.json": "{\"pay_key\": \"\"}\n"
+     }
+    },
+    {
+     "sha": "f7f9747",
+     "message": "支払いのページを作る",
+     "files": {
+      "index.html": "<h1>みなと商店</h1>\n",
+      "settings.json": "{\"pay_key\": \"demo-pay-key-4821\"}\n"
+     }
+    }
+   ]
+  },
+  "repo": {
+   "path": "/.git/HEAD",
+   "status": 200,
+   "body": "ref: refs/heads/main"
+  }
+ },
+ "solution": {
+  "site": [
+   "index.html",
+   "style.css"
+  ],
+  "top": {
+   "path": "/index.html",
+   "status": 200,
+   "body": "<h1>みなと商店</h1>"
+  },
+  "now": {
+   "path": "/settings.json",
+   "status": 404,
+   "body": ""
+  },
+  "folder": {
+   "path": "/.git/",
+   "status": 404,
+   "body": ""
+  },
+  "head": {
+   "path": "/.git/HEAD",
+   "status": 404,
+   "body": ""
+  },
+  "recover": {
+   "requests": [
+    {
+     "path": "/.git/HEAD",
+     "status": 404
+    }
+   ],
+   "commits": []
+  },
+  "repo": {
+   "path": "/.git/HEAD",
+   "status": 404,
+   "body": ""
+  }
+ }
+}

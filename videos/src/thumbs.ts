@@ -65,4 +65,5 @@ export const THUMBS: Record<string, Thumb> = {
   certificateCheck: { cwe: 'CWE-295', title: '証明書を\n確かめない', hook: '暗号化しても偽物に届く', glyph: 'CERT_NONE', tags: ['TLS', '証明書', 'goto fail'] },
   skipSecondStep: { cwe: 'CWE-288', title: '二段階認証\nを飛ばす', hook: '6桁の番号なしで開く', glyph: '/mypage', tags: ['ログイン', 'セッション', 'WordPress'] },
   corsReflect: { cwe: 'CWE-942', title: 'CORS の\n許可しすぎ', hook: '懸賞ページに住所が渡る', glyph: 'Origin', tags: ['CORS', 'Cookie', 'Langflow'] },
+  exposedGit: { cwe: 'CWE-527', title: '.git の\n公開', hook: '消した決済の鍵が出てくる', glyph: '/.git/', tags: ['git', 'デプロイ', 'コミット履歴'] },
 };
