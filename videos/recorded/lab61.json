@@ -1,0 +1,97 @@
+{
+ "certs": {
+  "real": {
+   "name": "pay.example",
+   "issuer": "Lab CA"
+  },
+  "self": {
+   "name": "pay.example",
+   "issuer": "pay.example"
+  },
+  "other": {
+   "name": "other.example",
+   "issuer": "Lab CA"
+  }
+ },
+ "exercise": {
+  "real": {
+   "ok": true,
+   "message": "支払いを受け付けました",
+   "received": [
+    "card=4111-1111-1111-1111&amount=9800"
+   ],
+   "wire_bytes": 1654,
+   "wire_has_card": false
+  },
+  "self": {
+   "ok": true,
+   "message": "支払いを受け付けました",
+   "received": [
+    "card=4111-1111-1111-1111&amount=9800"
+   ],
+   "wire_bytes": 1654,
+   "wire_has_card": false
+  },
+  "other": {
+   "ok": true,
+   "message": "支払いを受け付けました",
+   "received": [
+    "card=4111-1111-1111-1111&amount=9800"
+   ],
+   "wire_bytes": 1654,
+   "wire_has_card": false
+  }
+ },
+ "solution": {
+  "real": {
+   "ok": true,
+   "message": "支払いを受け付けました",
+   "received": [
+    "card=4111-1111-1111-1111&amount=9800"
+   ],
+   "wire_bytes": 1654,
+   "wire_has_card": false
+  },
+  "self": {
+   "ok": false,
+   "message": "self-signed certificate",
+   "received": [],
+   "wire_bytes": 1516,
+   "wire_has_card": false
+  },
+  "other": {
+   "ok": false,
+   "message": "Hostname mismatch, certificate is not valid for 'pay.example'.",
+   "received": [],
+   "wire_bytes": 1516,
+   "wire_has_card": false
+  }
+ },
+ "name_only": {
+  "real": {
+   "ok": true,
+   "message": "支払いを受け付けました",
+   "received": [
+    "card=4111-1111-1111-1111&amount=9800"
+   ],
+   "wire_bytes": 1654,
+   "wire_has_card": false
+  },
+  "self": {
+   "ok": false,
+   "message": "self-signed certificate",
+   "received": [],
+   "wire_bytes": 1516,
+   "wire_has_card": false
+  },
+  "other": {
+   "ok": true,
+   "message": "支払いを受け付けました",
+   "received": [
+    "card=4111-1111-1111-1111&amount=9800"
+   ],
+   "wire_bytes": 1654,
+   "wire_has_card": false
+  }
+ }
+}

@@ -62,4 +62,5 @@ export const THUMBS: Record<string, Thumb> = {
   sharedCache: { cwe: 'CWE-524', title: '共有\nキャッシュ', hook: '次の人に花子の住所が出る', glyph: 'HIT', tags: ['CDN', 'no-store', 'Ghost'] },
   websocketHijack: { cwe: 'CWE-1385', title: 'WebSocket\nの乗っ取り', hook: '占いページにチャットが届く', glyph: 'wss://', tags: ['Origin', 'Cookie', 'Vitest'] },
   requestSmuggling: { cwe: 'CWE-444', title: 'リクエスト\nの切れ目', hook: 'Cookieが口コミ欄に載る', glyph: 'CL≠TE', tags: ['スマグリング', 'HTTP/1.1', 'ASP.NET Core'] },
+  certificateCheck: { cwe: 'CWE-295', title: '証明書を\n確かめない', hook: '暗号化しても偽物に届く', glyph: 'CERT_NONE', tags: ['TLS', '証明書', 'goto fail'] },
 };
