@@ -84,4 +84,5 @@ export const THUMBS: Record<string, Thumb> = {
   ldapInjection: { cwe: 'CWE-90', title: 'LDAP\nインジェクション', hook: '「います」で番号がばれる', glyph: ')(pin=7*', tags: ['社員名簿', '暗証番号', '26回', 'OpenAM'] },
   unlinkedPage: { cwe: 'CWE-425', title: 'リンクのない\nページ', hook: '発売前の福袋が丸見え', glyph: '/2027', tags: ['URL', '公開前', '福袋', 'GoAnywhere'] },
   oneDraw: { cwe: 'CWE-837', title: '1人1回の\nくじ', hook: '1人で100回引いて総取り', glyph: 'drawn=yes', tags: ['福引', 'Cookie', '1人1回', 'Payload'] },
+  fakeNotice: { cwe: 'CWE-345', title: '偽の\n支払い通知', hook: '3万円のおせちが0円', glyph: '"paid"', tags: ['Webhook', '署名', 'おせち', 'mews/pos'] },
 };

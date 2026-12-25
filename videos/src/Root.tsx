@@ -234,14 +234,17 @@ import { SCRIPT as INTEGER_OVERFLOW } from './videos/integerOverflow/script';
 import { SCRIPT as LDAP_INJECTION } from './videos/ldapInjection/script';
 import { SCRIPT as UNLINKED_PAGE } from './videos/unlinkedPage/script';
 import { SCRIPT as ONE_DRAW } from './videos/oneDraw/script';
+import { SCRIPT as FAKE_NOTICE } from './videos/fakeNotice/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
 import { SCENES as ONE_DRAW_SCENES } from './videos/oneDraw/Scenes';
+import { SCENES as FAKE_NOTICE_SCENES } from './videos/fakeNotice/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
 import oneDrawDurations from './videos/oneDraw/durations.json';
+import fakeNoticeDurations from './videos/fakeNotice/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -339,6 +342,7 @@ const integerOverflow = makeVideo('integerOverflow', INTEGER_OVERFLOW, INTEGER_O
 const ldapInjection = makeVideo('ldapInjection', LDAP_INJECTION, LDAP_INJECTION_SCENES, ldapInjectionDurations, { credit });
 const unlinkedPage = makeVideo('unlinkedPage', UNLINKED_PAGE, UNLINKED_PAGE_SCENES, unlinkedPageDurations, { credit });
 const oneDraw = makeVideo('oneDraw', ONE_DRAW, ONE_DRAW_SCENES, oneDrawDurations, { credit });
+const fakeNotice = makeVideo('fakeNotice', FAKE_NOTICE, FAKE_NOTICE_SCENES, fakeNoticeDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -425,6 +429,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LdapInjection" component={ldapInjection.Video} durationInFrames={ldapInjection.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="UnlinkedPage" component={unlinkedPage.Video} durationInFrames={unlinkedPage.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="OneDraw" component={oneDraw.Video} durationInFrames={oneDraw.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="FakeNotice" component={fakeNotice.Video} durationInFrames={fakeNotice.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
