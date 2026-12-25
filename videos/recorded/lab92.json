@@ -1,0 +1,172 @@
+{
+ "exercise": {
+  "family": {
+   "page": "album.home.arpa",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "album.home.arpa",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": true,
+   "got": [
+    "001_運動会.jpg",
+    "002_初もうで.jpg",
+    "003_海.jpg",
+    "004_たんじょうび.jpg",
+    "005_玄関の前.jpg",
+    "006_おばあちゃんの家.jpg"
+   ],
+   "count": 240
+  },
+  "direct": {
+   "page": "uranai.example",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "album.home.arpa",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": false,
+   "got": [],
+   "count": 0
+  },
+  "rebinding": {
+   "before": "203.0.113.7",
+   "page": "uranai.example",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "uranai.example",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": true,
+   "got": [
+    "001_運動会.jpg",
+    "002_初もうで.jpg",
+    "003_海.jpg",
+    "004_たんじょうび.jpg",
+    "005_玄関の前.jpg",
+    "006_おばあちゃんの家.jpg"
+   ],
+   "count": 240
+  }
+ },
+ "halfway": {
+  "family": {
+   "page": "album.home.arpa",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "album.home.arpa",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": true,
+   "got": [
+    "001_運動会.jpg",
+    "002_初もうで.jpg",
+    "003_海.jpg",
+    "004_たんじょうび.jpg",
+    "005_玄関の前.jpg",
+    "006_おばあちゃんの家.jpg"
+   ],
+   "count": 240
+  },
+  "direct": {
+   "page": "uranai.example",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "album.home.arpa",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": false,
+   "got": [],
+   "count": 0
+  },
+  "rebinding": {
+   "before": "203.0.113.7",
+   "page": "uranai.example",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "uranai.example",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": true,
+   "got": [
+    "001_運動会.jpg",
+    "002_初もうで.jpg",
+    "003_海.jpg",
+    "004_たんじょうび.jpg",
+    "005_玄関の前.jpg",
+    "006_おばあちゃんの家.jpg"
+   ],
+   "count": 240
+  }
+ },
+ "solution": {
+  "family": {
+   "page": "album.home.arpa",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "album.home.arpa",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": true,
+   "got": [
+    "001_運動会.jpg",
+    "002_初もうで.jpg",
+    "003_海.jpg",
+    "004_たんじょうび.jpg",
+    "005_玄関の前.jpg",
+    "006_おばあちゃんの家.jpg"
+   ],
+   "count": 240
+  },
+  "direct": {
+   "page": "uranai.example",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "album.home.arpa",
+    "path": "/photos"
+   },
+   "status": 200,
+   "sent": 240,
+   "readable": false,
+   "got": [],
+   "count": 0
+  },
+  "rebinding": {
+   "before": "203.0.113.7",
+   "page": "uranai.example",
+   "ip": "192.168.1.20",
+   "request": {
+    "from": "192.168.1.5",
+    "host": "uranai.example",
+    "path": "/photos"
+   },
+   "status": 421,
+   "sent": 0,
+   "readable": true,
+   "got": [],
+   "count": 0
+  }
+ }
+}

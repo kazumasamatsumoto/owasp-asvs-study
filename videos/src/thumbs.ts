@@ -93,4 +93,5 @@ export const THUMBS: Record<string, Thumb> = {
   sameName: { cwe: 'CWE-427', title: '社内の部品と\n同じ名前', hook: '偽物が入り鍵5本が外へ', glyph: '99.0.0', tags: ['依存関係かく乱', 'pip', 'npm', 'PyTorch'] },
   mailHeader: { cwe: 'CWE-93', title: 'お問い合わせ\nフォーム', hook: '迷惑メールが120人に', glyph: '%0D%0ABcc', tags: ['改行', 'メール', 'WordPress', 'Pagelayer'] },
   windowMessage: { cwe: 'CWE-346', title: '別の窓から\nの知らせ', hook: 'かにが知らない人の家に', glyph: 'postMessage', tags: ['origin', 'おみくじ', '届け先', 'Jetpack'] },
+  dnsRebinding: { cwe: 'CWE-350', title: '占いを見た\nだけなのに', hook: '家の写真240枚が漏れる', glyph: '192.168.1.20', tags: ['DNS リバインディング', 'Host', 'MCP', 'AI'] },
 };
