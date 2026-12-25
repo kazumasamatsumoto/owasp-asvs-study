@@ -73,4 +73,5 @@ export const THUMBS: Record<string, Thumb> = {
   trustedCookie: { cwe: 'CWE-565', title: 'Cookieを\n信じる', hook: '名前を書くと他人になる', glyph: '=hanako', tags: ['ログイン', 'なりすまし', 'PAN-OS'] },
   symlinkArchive: { cwe: 'CWE-59', title: '写真に\n混ざるリンク', hook: '開くとお店の鍵が出る', glyph: '.jpg →', tags: ['tar', 'アップロード', 'Drupal'] },
   photoLocation: { cwe: 'CWE-212', title: '写真の中の\n位置情報', hook: 'ケーキの写真で居場所が分かる', glyph: '35.6812, 139.7671', tags: ['Exif', 'GPS', '口コミ', 'JPEG'] },
+  hiddenPrice: { cwe: 'CWE-472', title: '届いた値段\nを信じる', hook: '3,200円のケーキが1円', glyph: 'price=1', tags: ['hidden', '注文', '値段表', 'WPForms'] },
 };

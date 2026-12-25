@@ -1,0 +1,45 @@
+{
+ "exercise": {
+  "page": [
+   "<input type=\"hidden\" name=\"item\" value=\"cake\">",
+   "<input type=\"hidden\" name=\"price\" value=\"3200\">"
+  ],
+  "own": {
+   "sent": "item=cake&price=3200",
+   "code": 200,
+   "body": "いちごのホールケーキ　3,200 円で支払い済み"
+  },
+  "one": {
+   "sent": "item=cake&price=1",
+   "code": 200,
+   "body": "いちごのホールケーキ　1 円で支払い済み"
+  }
+ },
+ "solution": {
+  "page": [
+   "<input type=\"hidden\" name=\"item\" value=\"cake\">"
+  ],
+  "own": {
+   "sent": "item=cake",
+   "code": 200,
+   "body": "いちごのホールケーキ　3,200 円で支払い済み"
+  },
+  "one": {
+   "sent": "item=cake&price=1",
+   "code": 200,
+   "body": "いちごのホールケーキ　3,200 円で支払い済み"
+  }
+ },
+ "floor": [
+  {
+   "sent": "item=cake&price=1",
+   "code": 400,
+   "body": "値段が安すぎます"
+  },
+  {
+   "sent": "item=cake&price=100",
+   "code": 200,
+   "body": "いちごのホールケーキ　100 円で支払い済み"
+  }
+ ]
+}

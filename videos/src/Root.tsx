@@ -209,6 +209,9 @@ import symlinkArchiveDurations from './videos/symlinkArchive/durations.json';
 import { SCRIPT as PHOTO_LOCATION } from './videos/photoLocation/script';
 import { SCENES as PHOTO_LOCATION_SCENES } from './videos/photoLocation/Scenes';
 import photoLocationDurations from './videos/photoLocation/durations.json';
+import { SCRIPT as HIDDEN_PRICE } from './videos/hiddenPrice/script';
+import { SCENES as HIDDEN_PRICE_SCENES } from './videos/hiddenPrice/Scenes';
+import hiddenPriceDurations from './videos/hiddenPrice/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -295,6 +298,7 @@ const replayAttack = makeVideo('replayAttack', REPLAY_ATTACK, REPLAY_ATTACK_SCEN
 const trustedCookie = makeVideo('trustedCookie', TRUSTED_COOKIE, TRUSTED_COOKIE_SCENES, trustedCookieDurations, { credit });
 const symlinkArchive = makeVideo('symlinkArchive', SYMLINK_ARCHIVE, SYMLINK_ARCHIVE_SCENES, symlinkArchiveDurations, { credit });
 const photoLocation = makeVideo('photoLocation', PHOTO_LOCATION, PHOTO_LOCATION_SCENES, photoLocationDurations, { credit });
+const hiddenPrice = makeVideo('hiddenPrice', HIDDEN_PRICE, HIDDEN_PRICE_SCENES, hiddenPriceDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -370,6 +374,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TrustedCookie" component={trustedCookie.Video} durationInFrames={trustedCookie.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SymlinkArchive" component={symlinkArchive.Video} durationInFrames={symlinkArchive.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PhotoLocation" component={photoLocation.Video} durationInFrames={photoLocation.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="HiddenPrice" component={hiddenPrice.Video} durationInFrames={hiddenPrice.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
