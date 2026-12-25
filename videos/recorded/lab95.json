@@ -1,0 +1,133 @@
+{
+ "exercise": {
+  "attack": {
+   "who": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": false
+   },
+   "member": "花子",
+   "address": "ほし市ひかり町 3-8",
+   "before": 12500,
+   "tickets": 25,
+   "hanako_points": 0
+  },
+  "hanako": {
+   "who": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": true
+   },
+   "member": "花子",
+   "points": 12500,
+   "again": true
+  },
+  "number": {
+   "hanako": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": true
+   },
+   "who": {
+    "service": "えほんネット",
+    "id": 1001,
+    "email": "stranger@example.com",
+    "email_verified": true
+   },
+   "member": "新しい会員",
+   "address": "",
+   "before": 0,
+   "tickets": 0,
+   "hanako_points": 12500
+  }
+ },
+ "halfway": {
+  "attack": {
+   "who": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": false
+   },
+   "member": null,
+   "tickets": 0,
+   "hanako_points": 12500
+  },
+  "hanako": {
+   "who": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": true
+   },
+   "member": "花子",
+   "points": 12500,
+   "again": true
+  },
+  "number": {
+   "hanako": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": true
+   },
+   "who": {
+    "service": "えほんネット",
+    "id": 1001,
+    "email": "stranger@example.com",
+    "email_verified": true
+   },
+   "member": "花子",
+   "address": "ほし市ひかり町 3-8",
+   "before": 12500,
+   "tickets": 25,
+   "hanako_points": 0
+  }
+ },
+ "solution": {
+  "attack": {
+   "who": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": false
+   },
+   "member": null,
+   "tickets": 0,
+   "hanako_points": 12500
+  },
+  "hanako": {
+   "who": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": true
+   },
+   "member": "花子",
+   "points": 12500,
+   "again": true
+  },
+  "number": {
+   "hanako": {
+    "service": "ともだちネット",
+    "id": 1001,
+    "email": "hanako@example.com",
+    "email_verified": true
+   },
+   "who": {
+    "service": "えほんネット",
+    "id": 1001,
+    "email": "stranger@example.com",
+    "email_verified": true
+   },
+   "member": "新しい会員",
+   "address": "",
+   "before": 0,
+   "tickets": 0,
+   "hanako_points": 12500
+  }
+ }
+}
