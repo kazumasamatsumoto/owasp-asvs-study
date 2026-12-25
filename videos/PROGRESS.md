@@ -96,6 +96,7 @@
 | 88 | 【事件編】Next.js のミドルウェア回避（「確認済み」の印をヘッダに 1 行足すだけで係が飛ばされ、ログインなしで、旅館の予約 24 組の名前と電話番号が開く） | CWE-863（CVE-2025-29927） | labs/lab88 | internalHeader | 上げ待ち（題: Next.js ミドルウェア回避｜1行足すとログインなしで予約一覧が開く【CVE-2025-29927】、説明: drafts/desc-internalHeader.txt、サムネイル: out/thumbs/internalHeader.png、動画: out/internalHeader.mp4） | — | 4:40 | 未予約 |
 | 89 | 社内の部品と同じ名前（だれでも置ける外の棚に、同じ名前の 99.0.0 が置かれ、おせちのお店のサイトをいつもどおり組み立てただけで、決済の鍵など 5 本が外へ送られる） | CWE-427 | labs/lab89 | sameName | 上げ待ち（題: 社内の部品と同じ名前｜偽物が選ばれてお店の鍵5本が外へ送られる【CWE-427】、説明: drafts/desc-sameName.txt、サムネイル: out/thumbs/sameName.png、動画: out/sameName.mp4） | — | 4:36 | 未予約 |
 | 90 | メールヘッダインジェクション（お問い合わせフォームのメールアドレスの欄に、改行と Bcc の行を足すだけで、おもちのお店の名前の迷惑メールが、知らない 120 人に届く） | CWE-93 | labs/lab90 | mailHeader | 上げ待ち（題: お問い合わせフォーム｜改行1つでお店から120人に迷惑メール【CWE-93】、説明: drafts/desc-mailHeader.txt、サムネイル: out/thumbs/mailHeader.png、動画: out/mailHeader.mp4） | — | 4:27 | 未予約 |
+| 91 | 別の窓からの知らせ（おみくじのページのリンクから本物のお店を開くと、後ろのページが届け先をこっそり書き換えて、花子さんが買った 12,800 円のかにが、知らない人の家に送られる） | CWE-346 | labs/lab91 | windowMessage | 上げ待ち（題: 別の窓からの知らせ｜本物の店で買ったかにが知らない人の家に【CWE-346】、説明: drafts/desc-windowMessage.txt、サムネイル: out/thumbs/windowMessage.png、動画: out/windowMessage.mp4） | — | 4:17 | 未予約 |
 
 ## ショート
 

@@ -92,4 +92,5 @@ export const THUMBS: Record<string, Thumb> = {
   internalHeader: { cwe: 'CWE-863', title: 'Next.js の\n確認飛ばし', hook: '1行足すと予約が丸見え', glyph: 'passed: yes', tags: ['事件編', 'CVE-2025-29927', 'CVSS 9.1'] },
   sameName: { cwe: 'CWE-427', title: '社内の部品と\n同じ名前', hook: '偽物が入り鍵5本が外へ', glyph: '99.0.0', tags: ['依存関係かく乱', 'pip', 'npm', 'PyTorch'] },
   mailHeader: { cwe: 'CWE-93', title: 'お問い合わせ\nフォーム', hook: '迷惑メールが120人に', glyph: '%0D%0ABcc', tags: ['改行', 'メール', 'WordPress', 'Pagelayer'] },
+  windowMessage: { cwe: 'CWE-346', title: '別の窓から\nの知らせ', hook: 'かにが知らない人の家に', glyph: 'postMessage', tags: ['origin', 'おみくじ', '届け先', 'Jetpack'] },
 };
