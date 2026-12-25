@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 76 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 77 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -82,6 +82,7 @@
 | 74 | 今のパスワードを聞かない、パスワード変更（ログインしたまま席を離れた 1 分で、パスワードを変えられて、花子さんが自分のパスワードで入れなくなる） | CWE-620 | labs/lab74 | passwordChange | 予約済 | [zaiuXsQFvUI](https://youtu.be/zaiuXsQFvUI) | 4:03 | 2027-01-02 6:00 |
 | 75 | 会員かどうかが、返事で分かる（会社の上司が、転職サイトの「パスワードを忘れた」に花子さんのアドレスを入れると、「再設定のメールを送りました」と返り、花子さんが会員だとばれる） | CWE-204 | labs/lab75 | memberLookup | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [1LZbf30d4xI](https://youtu.be/1LZbf30d4xI) | 4:14 | 2027-01-02 18:00 |
 | 76 | http のままログインさせる（カフェの Wi-Fi で、花子さんが http のお店にログインすると、近くの席で、パスワードがそのまま読める） | CWE-319 | labs/lab76 | plainHttp | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [TxA2y0Z8PEw](https://youtu.be/TxA2y0Z8PEw) | 4:46 | 2026-12-28 18:00 |
+| 77 | 買ったままのパスワード（説明書に載っている admin1234 を入れるだけで、5 軒のうち 3 軒のお店の防犯カメラの映像が開く） | CWE-1393 | labs/lab77 | defaultPassword | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [_Bxrxv67v9w](https://youtu.be/_Bxrxv67v9w) | 4:24 | 2026-12-28 18:00 |
 
 ## ショート
 

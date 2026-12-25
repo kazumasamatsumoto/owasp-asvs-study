@@ -1,0 +1,128 @@
+{
+ "exercise": {
+  "manual": {
+   "password": "admin1234",
+   "rows": [
+    {
+     "shop": "ケーキ屋",
+     "status": 200,
+     "text": "ケーキ屋の店内の映像"
+    },
+    {
+     "shop": "花屋",
+     "status": 401,
+     "text": "パスワードが違います"
+    },
+    {
+     "shop": "美容室",
+     "status": 200,
+     "text": "美容室の店内の映像"
+    },
+    {
+     "shop": "パン屋",
+     "status": 401,
+     "text": "パスワードが違います"
+    },
+    {
+     "shop": "本屋",
+     "status": 200,
+     "text": "本屋の店内の映像"
+    }
+   ],
+   "opened": 3
+  }
+ },
+ "solution": {
+  "manual": {
+   "password": "admin1234",
+   "rows": [
+    {
+     "shop": "ケーキ屋",
+     "status": 401,
+     "text": "パスワードが違います"
+    },
+    {
+     "shop": "花屋",
+     "status": 401,
+     "text": "パスワードが違います"
+    },
+    {
+     "shop": "美容室",
+     "status": 401,
+     "text": "パスワードが違います"
+    },
+    {
+     "shop": "パン屋",
+     "status": 401,
+     "text": "パスワードが違います"
+    },
+    {
+     "shop": "本屋",
+     "status": 401,
+     "text": "パスワードが違います"
+    }
+   ],
+   "opened": 0
+  },
+  "owner": {
+   "label": "Jedi-rO4bvqT8ewS",
+   "steps": [
+    {
+     "what": "見る",
+     "input": "Jedi-rO4bvqT8ewS",
+     "status": 403,
+     "text": "先にパスワードを決めてください"
+    },
+    {
+     "what": "決める",
+     "input": "Jedi-rO4bvqT8ewS",
+     "status": 400,
+     "text": "別のパスワードを 8 文字以上で決めてください"
+    },
+    {
+     "what": "決める",
+     "input": "hanako-cake-2026",
+     "status": 200,
+     "text": "パスワードを変えました"
+    },
+    {
+     "what": "見る",
+     "input": "hanako-cake-2026",
+     "status": 200,
+     "text": "ケーキ屋の店内の映像"
+    }
+   ]
+  }
+ },
+ "strong": {
+  "password": "vT7#qLz9!mKx2@Rw",
+  "rows": [
+   {
+    "shop": "ケーキ屋",
+    "status": 200,
+    "text": "ケーキ屋の店内の映像"
+   },
+   {
+    "shop": "花屋",
+    "status": 401,
+    "text": "パスワードが違います"
+   },
+   {
+    "shop": "美容室",
+    "status": 200,
+    "text": "美容室の店内の映像"
+   },
+   {
+    "shop": "パン屋",
+    "status": 401,
+    "text": "パスワードが違います"
+   },
+   {
+    "shop": "本屋",
+    "status": 200,
+    "text": "本屋の店内の映像"
+   }
+  ],
+  "opened": 3
+ }
+}
