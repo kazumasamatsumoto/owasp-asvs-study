@@ -93,6 +93,7 @@
 | 85 | プロンプトインジェクション（AI にメールの要約を頼んだだけで、宣伝メールの見えない字の指示に従って、新幹線の予約番号と暗証番号が、知らない人に送られる） | CWE-1427 | labs/lab85 | promptInjection | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [4FRI9Rfah-4](https://youtu.be/4FRI9Rfah-4) | 4:35 | 2026-12-30 6:00 |
 | 86 | 見た目が同じ、別の URL（1 文字目だけ別の国の字に変えたリンクで、花子さんが、おせちの偽のお店にカード番号を渡してしまう） | CWE-1007 | labs/lab86 | lookalikeLink | 書き出し済・未アップロード（2026-12-25 15:00 ごろ、YouTube の「1 日のアップロード数の上限」で上がらなかった。動画の ID は付いていない。24 時間たってから、作り直さずに `out/lookalikeLink.mp4` を上げる。題は「見た目が同じURL｜おせちの偽のお店にカード番号を渡してしまう【CWE-1007】」、説明は `drafts/desc-lookalikeLink.txt`、サムネイルは `out/thumbs/lookalikeLink.png`） | — | 4:30 | 未予約 |
 | 87 | 確かめずに入れる、自動更新（乗っ取られた更新サーバーから偽物の年賀状ソフトが入り、画面は「2.1 に更新しました」のまま、保存したパスワード 32 件が外へ送られる） | CWE-494 | labs/lab87 | fakeUpdate | 上げ待ち（題: 自動更新の乗っ取り｜年賀状ソフトが偽物になりパスワード32件が漏れる【CWE-494】、説明: drafts/desc-fakeUpdate.txt、サムネイル: out/thumbs/fakeUpdate.png、動画: out/fakeUpdate.mp4） | — | 4:42 | 未予約 |
+| 88 | 【事件編】Next.js のミドルウェア回避（「確認済み」の印をヘッダに 1 行足すだけで係が飛ばされ、ログインなしで、旅館の予約 24 組の名前と電話番号が開く） | CWE-863（CVE-2025-29927） | labs/lab88 | internalHeader | 上げ待ち（題: Next.js ミドルウェア回避｜1行足すとログインなしで予約一覧が開く【CVE-2025-29927】、説明: drafts/desc-internalHeader.txt、サムネイル: out/thumbs/internalHeader.png、動画: out/internalHeader.mp4） | — | 4:40 | 未予約 |
 
 ## ショート
 

@@ -89,4 +89,5 @@ export const THUMBS: Record<string, Thumb> = {
   promptInjection: { cwe: 'CWE-1427', title: 'AI への\n指示の混入', hook: '要約を頼んだだけで漏れる', glyph: 'AI へ：', tags: ['生成 AI', 'メール', '要約', 'Copilot'] },
   lookalikeLink: { cwe: 'CWE-1007', title: '見た目が同じ\n別のURL', hook: '偽の店にカード番号', glyph: 'o ≠ \u043e', tags: ['フィッシング', 'おせち', 'xn--', 'Chrome'] },
   fakeUpdate: { cwe: 'CWE-494', title: '自動更新の\n乗っ取り', hook: 'パスワード32件が外へ', glyph: '2.0→2.1', tags: ['更新', '署名', '年賀状', 'Notepad++'] },
+  internalHeader: { cwe: 'CWE-863', title: 'Next.js の\n確認飛ばし', hook: '1行足すと予約が丸見え', glyph: 'passed: yes', tags: ['事件編', 'CVE-2025-29927', 'CVSS 9.1'] },
 };
