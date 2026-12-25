@@ -1,0 +1,259 @@
+{
+ "exercise": {
+  "login": {
+   "body": "こんにちは、花子さん",
+   "steps": [
+    {
+     "method": "GET",
+     "url": "http://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": true,
+      "lines": [
+       "GET /login HTTP/1.1",
+       "Host: cake.example",
+       "",
+       "",
+       "HTTP/1.1 200",
+       "",
+       "ログインの画面"
+      ]
+     }
+    },
+    {
+     "method": "POST",
+     "url": "http://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": true,
+      "lines": [
+       "POST /login HTTP/1.1",
+       "Host: cake.example",
+       "",
+       "email=hanako@example.com&password=hana-cake-2026",
+       "HTTP/1.1 200",
+       "Set-Cookie: sid=s-7f3a91c2; HttpOnly",
+       "",
+       "こんにちは、花子さん"
+      ]
+     }
+    }
+   ],
+   "password_readable": true,
+   "sid_readable": true
+  },
+  "link": {
+   "body": "こんにちは、花子さん",
+   "steps": [
+    {
+     "method": "GET",
+     "url": "https://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": false,
+      "bytes": 4099,
+      "tail": "e8 e4 bb d7 53 45 44 89 80 96 aa 88 7a f2 61 f4 d8 1b 72 c1 29 60 6f 18 55 9d 8c b6 45 c3 67 31 cf 7b a9 2f c7 17 03 03 00 36 d2 ca 0a 6e 83 b3 0a b4 13 93 cb 0c 39 90 e7 39 6e dc 32 9a 04 a1 ee 12 24 4a 5c 9f e1 dc 13 8e be e5 6a 2a 36 f0 88 c2 bf b3 a6 b7 4a d6 ba 9b bc 61 0a bf 7a a9",
+      "has_host": true
+     }
+    },
+    {
+     "method": "POST",
+     "url": "https://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": false,
+      "bytes": 4196,
+      "tail": "1e 22 1c 5b 25 82 71 b1 6c 24 d7 f2 dd 04 02 86 f7 05 17 92 ce 01 39 a2 f8 1c 3c e1 49 a9 bd ce c1 9a 38 be 3c 97 9a a2 cc d7 19 d3 e4 78 31 a0 b5 4b 38 3d 58 fa f3 db 12 2d 8b d9 19 a8 c7 f2 79 1c fe 79 15 87 9b f7 c3 82 9c bf 7c e6 66 33 6b 78 f4 08 be 7e 73 4a e7 0b dc a1 32 2c f2 4f",
+      "has_host": true
+     }
+    },
+    {
+     "method": "GET",
+     "url": "http://cake.example/cakes",
+     "status": 200,
+     "seen": {
+      "readable": true,
+      "lines": [
+       "GET /cakes HTTP/1.1",
+       "Host: cake.example",
+       "Cookie: sid=s-7f3a91c2",
+       "",
+       "",
+       "HTTP/1.1 200",
+       "",
+       "ケーキの一覧"
+      ]
+     }
+    }
+   ],
+   "password_readable": false,
+   "sid_readable": true
+  }
+ },
+ "solution": {
+  "login": {
+   "body": "こんにちは、花子さん",
+   "steps": [
+    {
+     "method": "GET",
+     "url": "http://cake.example/login",
+     "status": 301,
+     "seen": {
+      "readable": true,
+      "lines": [
+       "GET /login HTTP/1.1",
+       "Host: cake.example",
+       "",
+       "",
+       "HTTP/1.1 301",
+       "Location: https://cake.example/login",
+       "",
+       ""
+      ]
+     }
+    },
+    {
+     "method": "GET",
+     "url": "https://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": false,
+      "bytes": 4143,
+      "tail": "47 9c 4e c5 04 97 3a 0f 19 8d 77 f9 d8 5a 2c a5 a5 01 15 87 38 60 51 e0 dc c9 00 bd bc 85 54 cf d4 80 5f 87 dd 67 a7 23 01 6d ed c6 02 9d a8 44 7d c6 f5 47 02 79 d4 bf 4b b6 48 f1 0c fd 77 b0 8d d4 53 61 7d f0 9d 90 aa 13 4c f0 a6 33 f1 ed d5 56 a8 a3 25 0b 02 06 04 6e a9 b1 8d 0d 82 82",
+      "has_host": true
+     }
+    },
+    {
+     "method": "POST",
+     "url": "https://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": false,
+      "bytes": 4263,
+      "tail": "9c b4 1b ef df 35 9d 15 ce cc 68 8b ee 9c 6a 93 d9 b4 d2 00 c1 fb 27 43 c1 a2 c3 07 37 cc 97 3f 89 6d 34 4c c3 f9 7b 87 93 4b c6 e0 80 3d 6a d2 5e 2e d8 d7 3d 2c 4b 5b 8e f9 8e 97 4c 01 a2 2e 12 14 e7 8f 24 c6 7d 1d dd 9e be 89 fd 7e d8 8d 0f 17 9e ba aa fe a0 eb 39 41 3d 80 e6 85 8d 4d",
+      "has_host": true
+     }
+    }
+   ],
+   "password_readable": false,
+   "sid_readable": false
+  },
+  "link": {
+   "body": "こんにちは、花子さん",
+   "steps": [
+    {
+     "method": "GET",
+     "url": "https://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": false,
+      "bytes": 4145,
+      "tail": "b0 8e 3c d7 c9 dc 50 ac ed 33 35 55 36 3c 17 f5 a0 20 88 42 14 d7 2e 1d f7 ed 20 77 00 03 e1 c2 d4 e6 33 92 10 05 45 0a a8 86 1e c4 23 6b 10 6e 78 b0 73 6f ee f4 a7 d1 a2 f1 86 32 24 47 8f 67 1a 91 44 25 8f 20 0c 24 1d cb 9a 4c 1a b1 02 ff 9a ce b5 15 51 8b 1c 59 3e 66 0c df e4 61 a5 0c",
+      "has_host": true
+     }
+    },
+    {
+     "method": "POST",
+     "url": "https://cake.example/login",
+     "status": 200,
+     "seen": {
+      "readable": false,
+      "bytes": 4263,
+      "tail": "e9 9e f3 88 85 61 8b bb 4a 89 d6 10 c5 b2 c8 d3 cb 67 f2 f3 9a 55 42 d5 c7 22 5d 64 85 16 bf 2f 5b a2 18 69 96 cb ff 21 a2 c0 6d 97 94 f1 2c 94 b9 23 1e d1 1e 18 41 f2 76 0d 8c a5 8a a3 1a e1 d2 84 68 ce 82 6c 62 88 6e cd 3d ab a0 75 8a 1a 7a 28 f9 f4 0c ab c2 2f a7 39 30 8a 6a 8d 96 21",
+      "has_host": true
+     }
+    },
+    {
+     "method": "GET",
+     "url": "https://cake.example/cakes",
+     "status": 200,
+     "seen": {
+      "readable": false,
+      "bytes": 4171,
+      "tail": "92 d4 b1 f7 2b 92 77 34 81 86 61 b8 ee 80 9e db 87 a3 b2 09 57 bd 95 7b c3 6c 6f 10 a9 53 aa cf 47 38 d6 58 e6 79 fc d9 92 9d 2a 7c 45 af 9e 91 dc b1 77 75 b8 bf 00 49 cd b5 ab dc 15 d6 5c 21 9d 2e 6b 8d 69 81 98 c6 9d 54 68 bb e7 1f 39 16 cd b3 e1 42 2d fb 95 c2 eb da 9c 78 9a 1c b0 60",
+      "has_host": true
+     }
+    }
+   ],
+   "password_readable": false,
+   "sid_readable": false
+  }
+ },
+ "redirect_only": {
+  "body": "こんにちは、花子さん",
+  "steps": [
+   {
+    "method": "GET",
+    "url": "http://cake.example/login",
+    "status": 301,
+    "seen": {
+     "readable": true,
+     "lines": [
+      "GET /login HTTP/1.1",
+      "Host: cake.example",
+      "",
+      "",
+      "HTTP/1.1 301",
+      "Location: https://cake.example/login",
+      "",
+      ""
+     ]
+    }
+   },
+   {
+    "method": "GET",
+    "url": "https://cake.example/login",
+    "status": 200,
+    "seen": {
+     "readable": false,
+     "bytes": 4100,
+     "tail": "e1 8e 0c 15 31 a5 ef 96 cc fa e4 ab b6 2a 0a 82 4e 3f 75 82 6d 3a 2a 8c f0 9f 75 37 fa ac 6f ed eb a4 82 b0 08 17 03 03 00 36 5c 38 fb 4a 0e d3 65 65 1c 5b 19 32 83 0b e9 70 74 ea 74 c2 73 a1 d0 91 e6 4d 67 df 9b 11 98 cd da 5b 59 0d d4 a3 76 5e 76 67 8b 50 62 f1 c4 f5 10 fb ce 3d a1 97",
+     "has_host": true
+    }
+   },
+   {
+    "method": "POST",
+    "url": "https://cake.example/login",
+    "status": 200,
+    "seen": {
+     "readable": false,
+     "bytes": 4196,
+     "tail": "32 c5 36 0d 5c a5 20 a7 f0 e8 07 c2 e3 86 13 5c 6d c9 bb 5f 81 92 00 e9 d7 27 5d 4b 6b fe 1f cd 1f 6d c5 c1 dd 2e a4 67 41 40 ef 88 f2 0e 8c de 10 f3 bb b6 1b 6a 06 85 15 71 8c 49 bc b9 07 76 79 6c 4b c2 3a 77 d2 1f 90 5f b4 c1 c4 3f 97 1a c9 bb c1 84 ca e9 00 93 28 1d 2c 98 b2 c3 6d 6e",
+     "has_host": true
+    }
+   },
+   {
+    "method": "GET",
+    "url": "http://cake.example/cakes",
+    "status": 301,
+    "seen": {
+     "readable": true,
+     "lines": [
+      "GET /cakes HTTP/1.1",
+      "Host: cake.example",
+      "Cookie: sid=s-7f3a91c2",
+      "",
+      "",
+      "HTTP/1.1 301",
+      "Location: https://cake.example/cakes",
+      "",
+      ""
+     ]
+    }
+   },
+   {
+    "method": "GET",
+    "url": "https://cake.example/cakes",
+    "status": 200,
+    "seen": {
+     "readable": false,
+     "bytes": 4121,
+     "tail": "cf 84 4d 6b fb 26 3b fd 18 31 9e e9 84 bf 0b 0c 6e b9 f5 bf 71 2e 70 4b 40 37 df 46 df 83 55 e1 64 18 58 bb b6 93 12 9c 17 03 03 00 33 39 5a 12 ec dc e9 9b 28 54 8c d2 54 3c bc d1 c9 63 5b f6 2b 3c d9 8b 02 6c eb 4e 11 7c 80 95 4f 38 a2 2d 37 5e 4b d0 b3 b1 2d d8 35 07 85 01 21 c7 25 ab",
+     "has_host": true
+    }
+   }
+  ],
+  "password_readable": false,
+  "sid_readable": true
+ }
+}

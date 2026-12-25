@@ -221,6 +221,9 @@ import passwordChangeDurations from './videos/passwordChange/durations.json';
 import { SCRIPT as MEMBER_LOOKUP } from './videos/memberLookup/script';
 import { SCENES as MEMBER_LOOKUP_SCENES } from './videos/memberLookup/Scenes';
 import memberLookupDurations from './videos/memberLookup/durations.json';
+import { SCRIPT as PLAIN_HTTP } from './videos/plainHttp/script';
+import { SCENES as PLAIN_HTTP_SCENES } from './videos/plainHttp/Scenes';
+import plainHttpDurations from './videos/plainHttp/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -311,6 +314,7 @@ const hiddenPrice = makeVideo('hiddenPrice', HIDDEN_PRICE, HIDDEN_PRICE_SCENES, 
 const sessionInUrl = makeVideo('sessionInUrl', SESSION_IN_URL, SESSION_IN_URL_SCENES, sessionInUrlDurations, { credit });
 const passwordChange = makeVideo('passwordChange', PASSWORD_CHANGE, PASSWORD_CHANGE_SCENES, passwordChangeDurations, { credit });
 const memberLookup = makeVideo('memberLookup', MEMBER_LOOKUP, MEMBER_LOOKUP_SCENES, memberLookupDurations, { credit });
+const plainHttp = makeVideo('plainHttp', PLAIN_HTTP, PLAIN_HTTP_SCENES, plainHttpDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -390,6 +394,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SessionInUrl" component={sessionInUrl.Video} durationInFrames={sessionInUrl.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PasswordChange" component={passwordChange.Video} durationInFrames={passwordChange.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="MemberLookup" component={memberLookup.Video} durationInFrames={memberLookup.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="PlainHttp" component={plainHttp.Video} durationInFrames={plainHttp.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

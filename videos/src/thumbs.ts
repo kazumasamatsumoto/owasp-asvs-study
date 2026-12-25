@@ -77,4 +77,5 @@ export const THUMBS: Record<string, Thumb> = {
   sessionInUrl: { cwe: 'CWE-598', title: 'URLに\n入れた印', hook: '友だちが自分になる', glyph: '?sid=', tags: ['リンク共有', 'セッション', 'File Browser'] },
   passwordChange: { cwe: 'CWE-620', title: 'パスワード\n変更の穴', hook: '1分の離席で締め出される', glyph: '••••••', tags: ['ログイン中', '乗っ取り', 'Cisco'] },
   memberLookup: { cwe: 'CWE-204', title: '返事で\n会員と分かる', hook: '転職サイトの登録がばれる', glyph: '200 / 404', tags: ['再設定', '名簿', '同じ返事', 'Piwigo'] },
+  plainHttp: { cwe: 'CWE-319', title: 'http のまま\nログイン', hook: '隣の席でパスワードが読める', glyph: 'http://', tags: ['Wi-Fi', 'https', 'HSTS', 'Docker'] },
 };
