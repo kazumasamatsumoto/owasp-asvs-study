@@ -502,5 +502,11 @@
     "video": "fakePhoto",
     "cwe": "CWE-451",
     "at": "2026-12-30T06:00:00+09:00"
+  },
+  {
+    "id": "4FRI9Rfah-4",
+    "video": "promptInjection",
+    "cwe": "CWE-1427",
+    "at": "2026-12-30T06:00:00+09:00"
   }
 ]

@@ -86,4 +86,5 @@ export const THUMBS: Record<string, Thumb> = {
   oneDraw: { cwe: 'CWE-837', title: '1人1回の\nくじ', hook: '1人で100回引いて総取り', glyph: 'drawn=yes', tags: ['福引', 'Cookie', '1人1回', 'Payload'] },
   fakeNotice: { cwe: 'CWE-345', title: '偽の\n支払い通知', hook: '3万円のおせちが0円', glyph: '"paid"', tags: ['Webhook', '署名', 'おせち', 'mews/pos'] },
   fakePhoto: { cwe: 'CWE-451', title: '写真に見える\nプログラム', hook: '住所録120人分が読まれる', glyph: '.jpg≠.exe', tags: ['年賀状', '拡張子', 'MIME', 'WhatsApp'] },
+  promptInjection: { cwe: 'CWE-1427', title: 'AI への\n指示の混入', hook: '要約を頼んだだけで漏れる', glyph: 'AI へ：', tags: ['生成 AI', 'メール', '要約', 'Copilot'] },
 };
