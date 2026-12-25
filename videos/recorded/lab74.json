@@ -1,0 +1,37 @@
+{
+ "exercise": {
+  "form": {
+   "new": "neko-no-himitsu-55"
+  },
+  "reply": "パスワードを変えました",
+  "hanako": "パスワードが違います",
+  "passer": "花子さんでログイン中"
+ },
+ "solution": {
+  "form": {
+   "current": "12345678",
+   "new": "neko-no-himitsu-55"
+  },
+  "reply": "今のパスワードが違います",
+  "hanako": "花子さんでログイン中",
+  "passer": "パスワードが違います"
+ },
+ "confirm": {
+  "form": {
+   "new": "neko-no-himitsu-55",
+   "again": "neko-no-himitsu-55"
+  },
+  "reply": "パスワードを変えました",
+  "hanako": "パスワードが違います",
+  "passer": "花子さんでログイン中"
+ },
+ "own": {
+  "reply": "パスワードを変えました",
+  "screens": [
+   2,
+   1
+  ],
+  "mail": "パスワードが変わりました",
+  "login": "花子さんでログイン中"
+ }
+}

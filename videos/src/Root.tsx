@@ -215,6 +215,9 @@ import hiddenPriceDurations from './videos/hiddenPrice/durations.json';
 import { SCRIPT as SESSION_IN_URL } from './videos/sessionInUrl/script';
 import { SCENES as SESSION_IN_URL_SCENES } from './videos/sessionInUrl/Scenes';
 import sessionInUrlDurations from './videos/sessionInUrl/durations.json';
+import { SCRIPT as PASSWORD_CHANGE } from './videos/passwordChange/script';
+import { SCENES as PASSWORD_CHANGE_SCENES } from './videos/passwordChange/Scenes';
+import passwordChangeDurations from './videos/passwordChange/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -303,6 +306,7 @@ const symlinkArchive = makeVideo('symlinkArchive', SYMLINK_ARCHIVE, SYMLINK_ARCH
 const photoLocation = makeVideo('photoLocation', PHOTO_LOCATION, PHOTO_LOCATION_SCENES, photoLocationDurations, { credit });
 const hiddenPrice = makeVideo('hiddenPrice', HIDDEN_PRICE, HIDDEN_PRICE_SCENES, hiddenPriceDurations, { credit });
 const sessionInUrl = makeVideo('sessionInUrl', SESSION_IN_URL, SESSION_IN_URL_SCENES, sessionInUrlDurations, { credit });
+const passwordChange = makeVideo('passwordChange', PASSWORD_CHANGE, PASSWORD_CHANGE_SCENES, passwordChangeDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -380,6 +384,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PhotoLocation" component={photoLocation.Video} durationInFrames={photoLocation.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="HiddenPrice" component={hiddenPrice.Video} durationInFrames={hiddenPrice.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionInUrl" component={sessionInUrl.Video} durationInFrames={sessionInUrl.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="PasswordChange" component={passwordChange.Video} durationInFrames={passwordChange.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

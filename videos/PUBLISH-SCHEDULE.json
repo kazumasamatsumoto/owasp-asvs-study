@@ -71,5 +71,6 @@
   { "id": "WcqmbJxW9cU", "video": "symlinkArchive", "cwe": "CWE-59", "at": "2026-12-31T06:00:00+09:00" },
   { "id": "-m3D2A4c5OI", "video": "photoLocation", "cwe": "CWE-212", "at": "2026-12-31T18:00:00+09:00" },
   { "id": "aVHGKLbh2Ms", "video": "hiddenPrice", "cwe": "CWE-472", "at": "2027-01-01T06:00:00+09:00" },
-  { "id": "Qrf9yvlrEJg", "video": "sessionInUrl", "cwe": "CWE-598", "at": "2027-01-01T18:00:00+09:00" }
+  { "id": "Qrf9yvlrEJg", "video": "sessionInUrl", "cwe": "CWE-598", "at": "2027-01-01T18:00:00+09:00" },
+  { "id": "zaiuXsQFvUI", "video": "passwordChange", "cwe": "CWE-620", "at": "2027-01-02T06:00:00+09:00" }
 ]
