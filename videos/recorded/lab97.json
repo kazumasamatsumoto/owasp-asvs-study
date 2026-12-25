@@ -1,0 +1,77 @@
+{
+ "exercise": {
+  "honest": {
+   "typed": "yukidaruma-ga-3-tsu-narabu",
+   "login": true,
+   "before": 86000,
+   "after": 0
+  },
+  "wrong": {
+   "typed": "yukidaruma-ga-3-tsu-narab",
+   "login": false,
+   "before": 86000,
+   "after": 86000
+  },
+  "attack": {
+   "typed": "478788540255055d8f1b86ea976302761dbe8d610e2ca904503ffde2aa37b698",
+   "login": true,
+   "before": 86000,
+   "after": 0
+  },
+  "everyone": {
+   "members": 412,
+   "logins": 412,
+   "taken": 26813000
+  }
+ },
+ "halfway": {
+  "honest": {
+   "typed": "yukidaruma-ga-3-tsu-narabu",
+   "login": true,
+   "before": 86000,
+   "after": 0
+  },
+  "wrong": {
+   "typed": "yukidaruma-ga-3-tsu-narab",
+   "login": false,
+   "before": 86000,
+   "after": 86000
+  },
+  "attack": {
+   "typed": "fc05b1216a035f895f5196630d76ad4e:70c2719321775feec5a77f1ed506f63b503954d028a2762ba93c885f2f9b8b6a1879507399fc9e398e30dec90d7706bd41bc7ebe6ff77db5f70c790e68d12b09",
+   "login": true,
+   "before": 86000,
+   "after": 0
+  },
+  "everyone": {
+   "members": 412,
+   "logins": 412,
+   "taken": 26813000
+  }
+ },
+ "solution": {
+  "honest": {
+   "typed": "yukidaruma-ga-3-tsu-narabu",
+   "login": true,
+   "before": 86000,
+   "after": 0
+  },
+  "wrong": {
+   "typed": "yukidaruma-ga-3-tsu-narab",
+   "login": false,
+   "before": 86000,
+   "after": 86000
+  },
+  "attack": {
+   "typed": "e66cc42e64b759b454f9b9fb14a4cfea:bb8587206361fe61c8f1bbc5f0fd8f9bfbdeb0df8decf7131bac0f55c3fbae7695b235cfc8166309de37f3bc79630793f10e9b83915eb0396f86694b9d5ac6fc",
+   "login": false,
+   "before": 86000,
+   "after": 86000
+  },
+  "everyone": {
+   "members": 412,
+   "logins": 0,
+   "taken": 0
+  }
+ }
+}

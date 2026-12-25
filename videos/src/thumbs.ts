@@ -98,4 +98,5 @@ export const THUMBS: Record<string, Thumb> = {
   react2shell: { cwe: 'CWE-502', title: 'React2\nShell', hook: '1通でサーバー乗っ取り', glyph: '⚛ → $_', tags: ['事件編', 'CVE-2025-55182', 'CVSS 10.0'] },
   socialLogin: { cwe: 'CWE-287', title: 'ソーシャル\nログイン', hook: '12,500ポイントが0に', glyph: 'verified: False', tags: ['メールアドレス', 'Discord', 'OAuth', 'Nhost'] },
   smallTotal: { cwe: 'CWE-841', title: '払ったのは\n1人前だけ', hook: '7.5万円の寿司が2,500円', glyph: '30 → 1', tags: ['注文サイト', 'かご', '支払い', 'TastyIgniter'] },
+  hashLogin: { cwe: 'CWE-836', title: 'ハッシュが\nそのまま鍵に', hook: 'お年玉86,000円が0円に', glyph: '478788…', tags: ['パスワード', '名簿の控え', 'SHA-256', 'LiteLLM'] },
 };
