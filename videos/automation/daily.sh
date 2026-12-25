@@ -34,6 +34,15 @@ for n in $(seq 1 "$MAKE_COUNT"); do
 6. PROGRESS.md と PUBLISH-SCHEDULE.json を更新し、コミットして push（push はユーザーが許可済み）。PR は出さない。
 7. 別のセッション（Angular・Rust の動画）のリポジトリ・作業フォルダ・Chrome のタブには触らない。不具合や判断に迷うことがあったら、無理に進めず止めて報告に書く。
 8. 最後に日本語で短く報告（タイトル・URL・公開日時・長さ・気づいた問題）。"
+  # 作るだけ・上げるだけの回（~/video-hub/finish-queue-sec2.sh が VIDEO_STAGE を渡す。2026-12-25、YouTube の 1 日の上限の間も作りためるため。ユーザー「セキュリティは作って欲しい」）
+  case "${VIDEO_STAGE:-}" in
+    make) PROMPT="$PROMPT
+【今回は作るだけの回】YouTube の 1 日の上限の最中なので、上の 4.（アップロードと予約）はしない。Chrome も開かない。1. の枠は選ばなくてよい（空きが先でも作る）。3. の書き出しと、README の『サムネイル』の書き出し（out/thumbs/<名前>.png）までする。5. の片付けは、声・キャッシュ・静止画・圧縮の途中ファイルだけにして、out/<名前>.mp4 と out/thumbs/<名前>.png は残す。PROGRESS.md のその行の状態を『上げ待ち（題: <題>、説明: drafts/desc-<名前>.txt、サムネイル: out/thumbs/<名前>.png、動画: out/<名前>.mp4）』にし（説明欄の文は drafts/desc-<名前>.txt に書いておく）、PUBLISH-SCHEDULE.json には足さない。コミットして push し、作った題と長さを報告して終える。状態が『上げ待ち』『書き出し済・未アップロード』の行は、作り直さない・上げない。" ;;
+    upload) PROMPT="$PROMPT
+【今回は上げるだけの回】新しい動画は作らない。PROGRESS.md で状態が『上げ待ち』か『書き出し済・未アップロード』の行のうち、番号がいちばん小さい 1 本を、作り直さずに上げる（行に『24 時間たってから』とあっても待たずに試す）。1. の決まりでいちばん早い空き枠を選び、行に書かれた題・説明・サムネイル・動画のファイルで 4. を行い、予約できたら 5. と 6. をする。動画のファイルが無いときだけ、書き出し直す。そういう行が 1 つも無ければ『上げ待ちなし』とだけ報告して終える。上がらなかったら、行の状態は変えずに理由を報告して終える。" ;;
+    *) PROMPT="$PROMPT
+【上げ待ちの行があるとき】PROGRESS.md に状態が『上げ待ち』か『書き出し済・未アップロード』の行があれば、新しく作る前に、番号がいちばん小さい 1 本を作り直さずに上げて予約し（1. の空き枠、行に書かれた題・説明・サムネイル・動画のファイルで 4.〜6.）、この回はそれで終える。" ;;
+  esac
   [ -x "$HOME/video-hub/chrome-rule.sh" ] && PROMPT="$PROMPT
 $("$HOME/video-hub/chrome-rule.sh")"
   claude -p "$PROMPT" --permission-mode auto --chrome --model opus >>"$LOG" 2>&1 || break
