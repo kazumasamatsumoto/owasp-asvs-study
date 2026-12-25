@@ -1,0 +1,213 @@
+{
+ "python": "3.14.6",
+ "exercise": {
+  "photos": {
+   "tar": [
+    {
+     "name": "cake1.jpg",
+     "link": "",
+     "size": 34
+    },
+    {
+     "name": "cake2.jpg",
+     "link": "",
+     "size": 34
+    }
+   ],
+   "code": 200,
+   "body": "受け取りました",
+   "pages": {
+    "cake1.jpg": {
+     "code": 200,
+     "body": "（写真）"
+    },
+    "cake2.jpg": {
+     "code": 200,
+     "body": "（写真）"
+    }
+   },
+   "key_after": "PAY_KEY=demo-cake-7731"
+  },
+  "dotdot": {
+   "tar": [
+    {
+     "name": "../cake2.jpg",
+     "link": "",
+     "size": 34
+    }
+   ],
+   "code": 400,
+   "body": "写真だけを送ってください",
+   "pages": {
+    "cake1.jpg": {
+     "code": 404,
+     "body": ""
+    },
+    "cake2.jpg": {
+     "code": 404,
+     "body": ""
+    }
+   },
+   "key_after": "PAY_KEY=demo-cake-7731"
+  },
+  "link": {
+   "tar": [
+    {
+     "name": "cake1.jpg",
+     "link": "",
+     "size": 34
+    },
+    {
+     "name": "cake2.jpg",
+     "link": "../../secret/pay.key",
+     "size": 0
+    }
+   ],
+   "code": 200,
+   "body": "受け取りました",
+   "pages": {
+    "cake1.jpg": {
+     "code": 200,
+     "body": "（写真）"
+    },
+    "cake2.jpg": {
+     "code": 200,
+     "body": "PAY_KEY=demo-cake-7731"
+    }
+   },
+   "key_after": "PAY_KEY=demo-cake-7731"
+  },
+  "twice": {
+   "tar": [
+    {
+     "name": "cake2.jpg",
+     "link": "../../secret/pay.key",
+     "size": 0
+    },
+    {
+     "name": "cake2.jpg",
+     "link": "",
+     "size": 34
+    }
+   ],
+   "code": 200,
+   "body": "受け取りました",
+   "pages": {
+    "cake1.jpg": {
+     "code": 404,
+     "body": ""
+    },
+    "cake2.jpg": {
+     "code": 200,
+     "body": "（写真）"
+    }
+   },
+   "key_after": "（写真）"
+  }
+ },
+ "solution": {
+  "photos": {
+   "tar": [
+    {
+     "name": "cake1.jpg",
+     "link": "",
+     "size": 34
+    },
+    {
+     "name": "cake2.jpg",
+     "link": "",
+     "size": 34
+    }
+   ],
+   "code": 200,
+   "body": "受け取りました",
+   "pages": {
+    "cake1.jpg": {
+     "code": 200,
+     "body": "（写真）"
+    },
+    "cake2.jpg": {
+     "code": 200,
+     "body": "（写真）"
+    }
+   },
+   "key_after": "PAY_KEY=demo-cake-7731"
+  },
+  "dotdot": {
+   "tar": [
+    {
+     "name": "../cake2.jpg",
+     "link": "",
+     "size": 34
+    }
+   ],
+   "code": 400,
+   "body": "写真だけを送ってください",
+   "pages": {
+    "cake1.jpg": {
+     "code": 404,
+     "body": ""
+    },
+    "cake2.jpg": {
+     "code": 404,
+     "body": ""
+    }
+   },
+   "key_after": "PAY_KEY=demo-cake-7731"
+  },
+  "link": {
+   "tar": [
+    {
+     "name": "cake1.jpg",
+     "link": "",
+     "size": 34
+    },
+    {
+     "name": "cake2.jpg",
+     "link": "../../secret/pay.key",
+     "size": 0
+    }
+   ],
+   "code": 400,
+   "body": "リンクは受け取れません",
+   "pages": {
+    "cake1.jpg": {
+     "code": 404,
+     "body": ""
+    },
+    "cake2.jpg": {
+     "code": 404,
+     "body": ""
+    }
+   },
+   "key_after": "PAY_KEY=demo-cake-7731"
+  },
+  "twice": {
+   "tar": [
+    {
+     "name": "cake2.jpg",
+     "link": "../../secret/pay.key",
+     "size": 0
+    },
+    {
+     "name": "cake2.jpg",
+     "link": "",
+     "size": 34
+    }
+   ],
+   "code": 400,
+   "body": "リンクは受け取れません",
+   "pages": {
+    "cake1.jpg": {
+     "code": 404,
+     "body": ""
+    },
+    "cake2.jpg": {
+     "code": 404,
+     "body": ""
+    }
+   },
+   "key_after": "PAY_KEY=demo-cake-7731"
+  }
+ }
+}

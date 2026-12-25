@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 69 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 70 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@
 | 67 | 失敗したら通す（ギフト券の番号に「あ」と書くと、残高の確認がエラーになり、1 円も払わずに、3,200 円のケーキが支払い済みになる） | CWE-636 | labs/lab67 | failOpen | 予約済 | [eQZKmISaWkc](https://youtu.be/eQZKmISaWkc) | 4:25 | 2026-12-29 18:00 |
 | 68 | リプレイ攻撃（署名が本物の、支払いのあとに戻る URL を 5 回開くと、1,000 円のチャージが 5,000 円になる） | CWE-294 | labs/lab68 | replayAttack | 予約済 | [oUsvXnmEgsw](https://youtu.be/oUsvXnmEgsw) | 4:26 | 2026-12-30 6:00 |
 | 69 | Cookie の中身を信じる（Cookie の名前を taro から hanako に書き換えるだけで、パスワードなしで、花子さんのマイページが開く） | CWE-565 | labs/lab69 | trustedCookie | 予約済 | [DXTgX-TB9jM](https://youtu.be/DXTgX-TB9jM) | 4:20 | 2026-12-30 18:00 |
+| 70 | シンボリックリンク（写真の tar に混ぜた、写真のふりをしたリンクを開くと、お店の決済の鍵が、そのまま返ってくる） | CWE-59 | labs/lab70 | symlinkArchive | 予約済 | [WcqmbJxW9cU](https://youtu.be/WcqmbJxW9cU) | 4:16 | 2026-12-31 6:00 |
 
 ## ショート
 
