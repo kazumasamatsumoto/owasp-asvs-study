@@ -1,0 +1,119 @@
+{
+ "url": "https://cake.example/charged?pay=P-7001&user=hanako&yen=1000&sig=7190d8e08081594c779b7bda209bdcc21da2a88e95d7545d300657f92ce27cdd",
+ "exercise": {
+  "tampered": {
+   "code": 403,
+   "body": "署名が違います",
+   "balance": 0
+  },
+  "opens": [
+   {
+    "code": 200,
+    "body": "1000 円をチャージしました",
+    "balance": 1000
+   },
+   {
+    "code": 200,
+    "body": "1000 円をチャージしました",
+    "balance": 2000
+   },
+   {
+    "code": 200,
+    "body": "1000 円をチャージしました",
+    "balance": 3000
+   },
+   {
+    "code": 200,
+    "body": "1000 円をチャージしました",
+    "balance": 4000
+   },
+   {
+    "code": 200,
+    "body": "1000 円をチャージしました",
+    "balance": 5000
+   }
+  ],
+  "other": {
+   "code": 200,
+   "body": "1000 円をチャージしました",
+   "balance": 6000
+  }
+ },
+ "solution": {
+  "tampered": {
+   "code": 403,
+   "body": "署名が違います",
+   "balance": 0
+  },
+  "opens": [
+   {
+    "code": 200,
+    "body": "1000 円をチャージしました",
+    "balance": 1000
+   },
+   {
+    "code": 409,
+    "body": "この支払いは受け取り済みです",
+    "balance": 1000
+   },
+   {
+    "code": 409,
+    "body": "この支払いは受け取り済みです",
+    "balance": 1000
+   },
+   {
+    "code": 409,
+    "body": "この支払いは受け取り済みです",
+    "balance": 1000
+   },
+   {
+    "code": 409,
+    "body": "この支払いは受け取り済みです",
+    "balance": 1000
+   }
+  ],
+  "other": {
+   "code": 200,
+   "body": "1000 円をチャージしました",
+   "balance": 2000
+  }
+ },
+ "time_only": [
+  {
+   "sec": 10,
+   "code": 200,
+   "body": "1000 円をチャージしました",
+   "balance": 1000
+  },
+  {
+   "sec": 20,
+   "code": 200,
+   "body": "1000 円をチャージしました",
+   "balance": 2000
+  },
+  {
+   "sec": 30,
+   "code": 200,
+   "body": "1000 円をチャージしました",
+   "balance": 3000
+  },
+  {
+   "sec": 40,
+   "code": 200,
+   "body": "1000 円をチャージしました",
+   "balance": 4000
+  },
+  {
+   "sec": 50,
+   "code": 200,
+   "body": "1000 円をチャージしました",
+   "balance": 5000
+  },
+  {
+   "sec": 301,
+   "code": 410,
+   "body": "期限切れの URL です",
+   "balance": 5000
+  }
+ ]
+}

@@ -69,4 +69,5 @@ export const THUMBS: Record<string, Thumb> = {
   argumentInjection: { cwe: 'CWE-88', title: '引数\nインジェクション', hook: '名前の欄だけで店長になる', glyph: '-f', tags: ['コマンド', 'ログイン', 'telnetd'] },
   caseSensitivity: { cwe: 'CWE-178', title: '大文字と\n小文字の違い', hook: '1文字で管理画面が開く', glyph: '/Admin', tags: ['URL', 'アクセス制御', 'Vite'] },
   failOpen: { cwe: 'CWE-636', title: '失敗したら\n通す', hook: '0円でケーキが買える', glyph: '「あ」', tags: ['エラー', 'except', 'WPvivid'] },
+  replayAttack: { cwe: 'CWE-294', title: 'リプレイ\n攻撃', hook: '1,000円が5,000円に', glyph: '×5', tags: ['署名', 'URL', 'リモコンキー'] },
 };
