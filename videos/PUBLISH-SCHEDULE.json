@@ -68,5 +68,6 @@
   { "id": "eQZKmISaWkc", "video": "failOpen", "cwe": "CWE-636", "at": "2026-12-29T18:00:00+09:00" },
   { "id": "oUsvXnmEgsw", "video": "replayAttack", "cwe": "CWE-294", "at": "2026-12-30T06:00:00+09:00" },
   { "id": "DXTgX-TB9jM", "video": "trustedCookie", "cwe": "CWE-565", "at": "2026-12-30T18:00:00+09:00" },
-  { "id": "WcqmbJxW9cU", "video": "symlinkArchive", "cwe": "CWE-59", "at": "2026-12-31T06:00:00+09:00" }
+  { "id": "WcqmbJxW9cU", "video": "symlinkArchive", "cwe": "CWE-59", "at": "2026-12-31T06:00:00+09:00" },
+  { "id": "-m3D2A4c5OI", "video": "photoLocation", "cwe": "CWE-212", "at": "2026-12-31T18:00:00+09:00" }
 ]

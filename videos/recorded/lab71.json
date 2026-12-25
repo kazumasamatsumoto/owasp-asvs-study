@@ -1,0 +1,267 @@
+{
+ "python": "3.14.6",
+ "exercise": {
+  "plain": {
+   "sent": 700,
+   "code": 200,
+   "body": "口コミに載せました",
+   "shown": 700,
+   "memo": {},
+   "picture_same": true,
+   "segments": [
+    {
+     "kind": "E0",
+     "size": 18
+    },
+    {
+     "kind": "C0",
+     "size": 19
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DD",
+     "size": 6
+    }
+   ]
+  },
+  "text": {
+   "sent": 27,
+   "code": 400,
+   "body": "JPEG の写真を送ってください"
+  },
+  "phone": {
+   "sent": 894,
+   "code": 200,
+   "body": "口コミに載せました",
+   "shown": 894,
+   "memo": {
+    "日時": "2026:12:24 19:05:00",
+    "機種": "DemoPhone 1",
+    "場所": "35.6812, 139.7671"
+   },
+   "picture_same": true,
+   "segments": [
+    {
+     "kind": "E0",
+     "size": 18
+    },
+    {
+     "kind": "E1",
+     "size": 194
+    },
+    {
+     "kind": "C0",
+     "size": 19
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DD",
+     "size": 6
+    }
+   ]
+  }
+ },
+ "solution": {
+  "plain": {
+   "sent": 700,
+   "code": 200,
+   "body": "口コミに載せました",
+   "shown": 700,
+   "memo": {},
+   "picture_same": true,
+   "segments": [
+    {
+     "kind": "E0",
+     "size": 18
+    },
+    {
+     "kind": "C0",
+     "size": 19
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DD",
+     "size": 6
+    }
+   ]
+  },
+  "text": {
+   "sent": 27,
+   "code": 400,
+   "body": "JPEG の写真を送ってください"
+  },
+  "phone": {
+   "sent": 894,
+   "code": 200,
+   "body": "口コミに載せました",
+   "shown": 700,
+   "memo": {},
+   "picture_same": true,
+   "segments": [
+    {
+     "kind": "E0",
+     "size": 18
+    },
+    {
+     "kind": "C0",
+     "size": 19
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "C4",
+     "size": 33
+    },
+    {
+     "kind": "C4",
+     "size": 183
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DB",
+     "size": 69
+    },
+    {
+     "kind": "DD",
+     "size": 6
+    }
+   ]
+  }
+ },
+ "exif_only": {
+  "before": {
+   "日時": "2026:12:24 19:05:00",
+   "機種": "DemoPhone 1",
+   "場所": "35.6812, 139.7671",
+   "コメント": "花子の家の台所で撮影"
+  },
+  "sent": 928,
+  "code": 200,
+  "body": "口コミに載せました",
+  "shown": 734,
+  "memo": {
+   "コメント": "花子の家の台所で撮影"
+  },
+  "picture_same": true,
+  "segments": [
+   {
+    "kind": "E0",
+    "size": 18
+   },
+   {
+    "kind": "FE",
+    "size": 34
+   },
+   {
+    "kind": "C0",
+    "size": 19
+   },
+   {
+    "kind": "C4",
+    "size": 33
+   },
+   {
+    "kind": "C4",
+    "size": 183
+   },
+   {
+    "kind": "C4",
+    "size": 33
+   },
+   {
+    "kind": "C4",
+    "size": 183
+   },
+   {
+    "kind": "DB",
+    "size": 69
+   },
+   {
+    "kind": "DB",
+    "size": 69
+   },
+   {
+    "kind": "DD",
+    "size": 6
+   }
+  ]
+ }
+}
