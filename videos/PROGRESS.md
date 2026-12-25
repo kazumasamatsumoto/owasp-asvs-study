@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 80 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 81 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -86,6 +86,7 @@
 | 78 | 別の書き方の名前（全角で「ｈａｎａｋｏ」と会員登録するだけで、花子さんのパスワードなしで、花子さんの会員ページが開く） | CWE-289 | labs/lab78 | alternateName | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [frpeHgeUeVU](https://youtu.be/frpeHgeUeVU) | 4:19 | 2026-12-29 6:00 |
 | 79 | 整数の桁あふれ（800 ポイントしかないのに、枚数を 4,294,968 枚にするだけで、合計が 704 ポイントになり、約 43 億円分のギフト券と交換できる） | CWE-190 | labs/lab79 | integerOverflow | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [-FnXgftfg_o](https://youtu.be/-FnXgftfg_o) | 4:21 | 2026-12-29 6:00 |
 | 80 | LDAP インジェクション（返事は「います」「いません」だけなのに、社員を探す入力欄から、社長の扉の暗証番号 4 桁が、26 回の質問で全部読まれる） | CWE-90 | labs/lab80 | ldapInjection | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [T_YWVYoExZ0](https://youtu.be/T_YWVYoExZ0) | 4:32 | 2026-12-29 6:00 |
+| 81 | リンクを出していないだけのページ（URL の 2026 を 2027 に変えるだけで、元日に公開する福袋の中身も、先着 10 名の半額の合言葉も、4 日前に見られる） | CWE-425 | labs/lab81 | unlinkedPage | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [lvY-13uRvoo](https://youtu.be/lvY-13uRvoo) | 4:22 | 2026-12-29 18:00 |
 
 ## ショート
 

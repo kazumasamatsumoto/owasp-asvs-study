@@ -1,0 +1,72 @@
+{
+ "exercise": {
+  "links": [
+   "/fukubukuro/2026"
+  ],
+  "y2026": {
+   "now": "2026-12-28 10:00",
+   "path": "/fukubukuro/2026",
+   "status": 200,
+   "body": "福袋 2026（売り切れ）"
+  },
+  "y2027": {
+   "now": "2026-12-28 10:00",
+   "path": "/fukubukuro/2027",
+   "status": 200,
+   "body": "福袋 2027　5,000円　中身：チョコ缶・クッキー・紅茶　先着10名は半額　合言葉 OTOSHIDAMA"
+  },
+  "y2028": {
+   "now": "2026-12-28 10:00",
+   "path": "/fukubukuro/2028",
+   "status": 404,
+   "body": "ページがありません"
+  },
+  "photo": {
+   "now": "2026-12-28 10:00",
+   "path": "/img/fukubukuro-2027.jpg",
+   "status": 200,
+   "body": "（福袋 2027 の中身の写真）"
+  },
+  "newYear": {
+   "now": "2027-01-01 00:00",
+   "path": "/fukubukuro/2027",
+   "status": 200,
+   "body": "福袋 2027　5,000円　中身：チョコ缶・クッキー・紅茶　先着10名は半額　合言葉 OTOSHIDAMA"
+  }
+ },
+ "solution": {
+  "links": [
+   "/fukubukuro/2026"
+  ],
+  "y2026": {
+   "now": "2026-12-28 10:00",
+   "path": "/fukubukuro/2026",
+   "status": 200,
+   "body": "福袋 2026（売り切れ）"
+  },
+  "y2027": {
+   "now": "2026-12-28 10:00",
+   "path": "/fukubukuro/2027",
+   "status": 404,
+   "body": "ページがありません"
+  },
+  "y2028": {
+   "now": "2026-12-28 10:00",
+   "path": "/fukubukuro/2028",
+   "status": 404,
+   "body": "ページがありません"
+  },
+  "photo": {
+   "now": "2026-12-28 10:00",
+   "path": "/img/fukubukuro-2027.jpg",
+   "status": 404,
+   "body": "ページがありません"
+  },
+  "newYear": {
+   "now": "2027-01-01 00:00",
+   "path": "/fukubukuro/2027",
+   "status": 200,
+   "body": "福袋 2027　5,000円　中身：チョコ缶・クッキー・紅茶　先着10名は半額　合言葉 OTOSHIDAMA"
+  }
+ }
+}
