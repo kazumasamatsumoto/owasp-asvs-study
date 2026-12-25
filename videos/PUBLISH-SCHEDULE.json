@@ -496,5 +496,11 @@
     "video": "fakeNotice",
     "cwe": "CWE-345",
     "at": "2026-12-29T18:00:00+09:00"
+  },
+  {
+    "id": "MJYwT8mOzJ4",
+    "video": "fakePhoto",
+    "cwe": "CWE-451",
+    "at": "2026-12-30T06:00:00+09:00"
   }
 ]

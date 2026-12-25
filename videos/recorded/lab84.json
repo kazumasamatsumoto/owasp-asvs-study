@@ -1,0 +1,54 @@
+{
+ "exercise": {
+  "photo": {
+   "name": "nenga.jpg",
+   "mime": "image/jpeg",
+   "head": "FF D8 FF",
+   "show": "写真",
+   "tap": "写真アプリで表示",
+   "stolen": 0
+  },
+  "fake": {
+   "name": "nenga.exe",
+   "mime": "image/jpeg",
+   "head": "4D 5A 20",
+   "show": "写真",
+   "tap": "プログラムが動いた",
+   "stolen": 120
+  },
+  "renamed": {
+   "name": "nenga.jpg",
+   "mime": "image/jpeg",
+   "head": "4D 5A 20",
+   "show": "写真",
+   "tap": "写真アプリで表示",
+   "stolen": 0
+  }
+ },
+ "solution": {
+  "photo": {
+   "name": "nenga.jpg",
+   "mime": "image/jpeg",
+   "head": "FF D8 FF",
+   "show": "写真",
+   "tap": "写真アプリで表示",
+   "stolen": 0
+  },
+  "fake": {
+   "name": "nenga.exe",
+   "mime": "image/jpeg",
+   "head": "4D 5A 20",
+   "show": "不明なファイル",
+   "tap": "開きません",
+   "stolen": 0
+  },
+  "renamed": {
+   "name": "nenga.jpg",
+   "mime": "image/jpeg",
+   "head": "4D 5A 20",
+   "show": "不明なファイル",
+   "tap": "開きません",
+   "stolen": 0
+  }
+ }
+}
