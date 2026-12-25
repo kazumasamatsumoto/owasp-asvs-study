@@ -106,6 +106,7 @@
 | 98 | 全員で 1 つのメモ（今の人の名前をサイト全体で 1 つの変数に書くと、自分のボーナスの明細を開いただけの太郎さんの画面に、同じころに開いた花子さんの 648,000 円が出る） | CWE-488 | labs/lab98 | sharedMemo | 上げ待ち（題: 全員で1つの変数｜自分の明細を開くと同僚のボーナスが見える【CWE-488】、説明: drafts/desc-sharedMemo.txt、サムネイル: out/thumbs/sharedMemo.png、動画: out/sharedMemo.mp4） | — | 4:32 | 未予約 |
 | 99 | 暗号化しただけの Cookie（鍵を知らず中身も読めないまま、Cookie を 1 文字変えるだけで、5% 引きが 95% 引きになり、初売りの 98,000 円のテレビが 4,900 円になる） | CWE-649 | labs/lab99 | flipCookie | 上げ待ち（題: 暗号化したCookie｜1文字変えると98,000円のテレビが4,900円に【CWE-649】、説明: drafts/desc-flipCookie.txt、サムネイル: out/thumbs/flipCookie.png、動画: out/flipCookie.mp4） | — | 4:37 | 未予約 |
 | 100 | 1 円ずつの両替（端数を四捨五入しているので、1 円をドルにして戻すと 2 円になり、3 往復で、お年玉の 10,000 円が 80,000 円になる） | CWE-1339 | labs/lab100 | tinyExchange | 上げ待ち（題: 1円ずつの両替｜端数の四捨五入でお年玉1万円が8万円に増える【CWE-1339】、説明: drafts/desc-tinyExchange.txt、サムネイル: out/thumbs/tinyExchange.png、動画: out/tinyExchange.mp4） | — | 4:29 | 未予約 |
+| 101 | 鳴らない警報（ログインの失敗を記録していないので、お正月休みの 3 日間、会員 3,000 人に 1 回ずつ試されて 36 人のページが開かれても、警報が 1 回も鳴らない） | CWE-778 | labs/lab101 | silentAlarm | 上げ待ち（題: 鳴らない警報｜3日で36人のページが開かれてもお店は気づけない【CWE-778】、説明: drafts/desc-silentAlarm.txt、サムネイル: out/thumbs/silentAlarm.png、動画: out/silentAlarm.mp4） | — | 4:43 | 未予約 |
 
 ## ショート
 

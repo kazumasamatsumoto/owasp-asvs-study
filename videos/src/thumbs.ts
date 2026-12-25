@@ -102,4 +102,5 @@ export const THUMBS: Record<string, Thumb> = {
   sharedMemo: { cwe: 'CWE-488', title: '開いたら\n同僚の明細', hook: 'ボーナス64.8万円が丸見え', glyph: 'now = {}', tags: ['社内サイト', '共有の変数', '同時アクセス', 'Quarkus'] },
   flipCookie: { cwe: 'CWE-649', title: '読めないのに\n書き換えた', hook: '98,000円のTVが4,900円', glyph: '05 → 95', tags: ['Cookie', '暗号', 'AES', '初売り'] },
   tinyExchange: { cwe: 'CWE-1339', title: '1円ずつの\n両替で増殖', hook: 'お年玉1万円が8万円に', glyph: '1→2円', tags: ['両替アプリ', '端数', '四捨五入', 'WoodMart'] },
+  silentAlarm: { cwe: 'CWE-778', title: '鳴らない\n警報', hook: '36人のページが開かれた', glyph: 'fail: 0', tags: ['ログイン', '記録', '1人1回', 'FortiSandbox'] },
 };
