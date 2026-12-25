@@ -100,4 +100,5 @@ export const THUMBS: Record<string, Thumb> = {
   smallTotal: { cwe: 'CWE-841', title: '払ったのは\n1人前だけ', hook: '7.5万円の寿司が2,500円', glyph: '30 → 1', tags: ['注文サイト', 'かご', '支払い', 'TastyIgniter'] },
   hashLogin: { cwe: 'CWE-836', title: 'ハッシュが\nそのまま鍵に', hook: 'お年玉86,000円が0円に', glyph: '478788…', tags: ['パスワード', '名簿の控え', 'SHA-256', 'LiteLLM'] },
   sharedMemo: { cwe: 'CWE-488', title: '開いたら\n同僚の明細', hook: 'ボーナス64.8万円が丸見え', glyph: 'now = {}', tags: ['社内サイト', '共有の変数', '同時アクセス', 'Quarkus'] },
+  flipCookie: { cwe: 'CWE-649', title: '読めないのに\n書き換えた', hook: '98,000円のTVが4,900円', glyph: '05 → 95', tags: ['Cookie', '暗号', 'AES', '初売り'] },
 };

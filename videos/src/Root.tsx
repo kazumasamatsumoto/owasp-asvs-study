@@ -250,6 +250,7 @@ import { SCRIPT as SOCIAL_LOGIN } from './videos/socialLogin/script';
 import { SCRIPT as SMALL_TOTAL } from './videos/smallTotal/script';
 import { SCRIPT as HASH_LOGIN } from './videos/hashLogin/script';
 import { SCRIPT as SHARED_MEMO } from './videos/sharedMemo/script';
+import { SCRIPT as FLIP_COOKIE } from './videos/flipCookie/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -270,6 +271,7 @@ import { SCENES as SOCIAL_LOGIN_SCENES } from './videos/socialLogin/Scenes';
 import { SCENES as SMALL_TOTAL_SCENES } from './videos/smallTotal/Scenes';
 import { SCENES as HASH_LOGIN_SCENES } from './videos/hashLogin/Scenes';
 import { SCENES as SHARED_MEMO_SCENES } from './videos/sharedMemo/Scenes';
+import { SCENES as FLIP_COOKIE_SCENES } from './videos/flipCookie/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -290,6 +292,7 @@ import socialLoginDurations from './videos/socialLogin/durations.json';
 import smallTotalDurations from './videos/smallTotal/durations.json';
 import hashLoginDurations from './videos/hashLogin/durations.json';
 import sharedMemoDurations from './videos/sharedMemo/durations.json';
+import flipCookieDurations from './videos/flipCookie/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -403,6 +406,7 @@ const socialLogin = makeVideo('socialLogin', SOCIAL_LOGIN, SOCIAL_LOGIN_SCENES, 
 const smallTotal = makeVideo('smallTotal', SMALL_TOTAL, SMALL_TOTAL_SCENES, smallTotalDurations, { credit });
 const hashLogin = makeVideo('hashLogin', HASH_LOGIN, HASH_LOGIN_SCENES, hashLoginDurations, { credit });
 const sharedMemo = makeVideo('sharedMemo', SHARED_MEMO, SHARED_MEMO_SCENES, sharedMemoDurations, { credit });
+const flipCookie = makeVideo('flipCookie', FLIP_COOKIE, FLIP_COOKIE_SCENES, flipCookieDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -505,6 +509,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SmallTotal" component={smallTotal.Video} durationInFrames={smallTotal.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="HashLogin" component={hashLogin.Video} durationInFrames={hashLogin.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SharedMemo" component={sharedMemo.Video} durationInFrames={sharedMemo.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="FlipCookie" component={flipCookie.Video} durationInFrames={flipCookie.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

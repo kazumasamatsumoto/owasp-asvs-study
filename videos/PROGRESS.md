@@ -104,6 +104,7 @@
 | 96 | 注文と支払いのずれ（30 人前で注文を保存した後、かごを 1 人前に減らしてから支払い方法を選ぶと、75,000 円分のお寿司 30 人前が、2,500 円で支払い済みになって届く） | CWE-841 | labs/lab96 | smallTotal | 上げ待ち（題: 注文と支払いのずれ｜75,000円のお寿司30人前が2,500円で届く【CWE-841】、説明: drafts/desc-smallTotal.txt、サムネイル: out/thumbs/smallTotal.png、動画: out/smallTotal.mp4） | — | 4:37 | 未予約 |
 | 97 | ハッシュがそのまま鍵になる（もれた名簿の控えのハッシュを、パスワードの欄に貼り付けるだけで、パスワードを知らない人が、花子さんのお年玉 86,000 円を全部引き出す） | CWE-836 | labs/lab97 | hashLogin | 上げ待ち（題: ハッシュがそのまま鍵に｜もれた名簿だけでお年玉86,000円が消える【CWE-836】、説明: drafts/desc-hashLogin.txt、サムネイル: out/thumbs/hashLogin.png、動画: out/hashLogin.mp4） | — | 4:34 | 未予約 |
 | 98 | 全員で 1 つのメモ（今の人の名前をサイト全体で 1 つの変数に書くと、自分のボーナスの明細を開いただけの太郎さんの画面に、同じころに開いた花子さんの 648,000 円が出る） | CWE-488 | labs/lab98 | sharedMemo | 上げ待ち（題: 全員で1つの変数｜自分の明細を開くと同僚のボーナスが見える【CWE-488】、説明: drafts/desc-sharedMemo.txt、サムネイル: out/thumbs/sharedMemo.png、動画: out/sharedMemo.mp4） | — | 4:32 | 未予約 |
+| 99 | 暗号化しただけの Cookie（鍵を知らず中身も読めないまま、Cookie を 1 文字変えるだけで、5% 引きが 95% 引きになり、初売りの 98,000 円のテレビが 4,900 円になる） | CWE-649 | labs/lab99 | flipCookie | 上げ待ち（題: 暗号化したCookie｜1文字変えると98,000円のテレビが4,900円に【CWE-649】、説明: drafts/desc-flipCookie.txt、サムネイル: out/thumbs/flipCookie.png、動画: out/flipCookie.mp4） | — | 4:37 | 未予約 |
 
 ## ショート
 
