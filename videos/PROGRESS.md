@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 78 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 79 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -84,6 +84,7 @@
 | 76 | http のままログインさせる（カフェの Wi-Fi で、花子さんが http のお店にログインすると、近くの席で、パスワードがそのまま読める） | CWE-319 | labs/lab76 | plainHttp | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [TxA2y0Z8PEw](https://youtu.be/TxA2y0Z8PEw) | 4:46 | 2026-12-28 18:00 |
 | 77 | 買ったままのパスワード（説明書に載っている admin1234 を入れるだけで、5 軒のうち 3 軒のお店の防犯カメラの映像が開く） | CWE-1393 | labs/lab77 | defaultPassword | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [_Bxrxv67v9w](https://youtu.be/_Bxrxv67v9w) | 4:24 | 2026-12-28 18:00 |
 | 78 | 別の書き方の名前（全角で「ｈａｎａｋｏ」と会員登録するだけで、花子さんのパスワードなしで、花子さんの会員ページが開く） | CWE-289 | labs/lab78 | alternateName | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [frpeHgeUeVU](https://youtu.be/frpeHgeUeVU) | 4:19 | 2026-12-29 6:00 |
+| 79 | 整数の桁あふれ（800 ポイントしかないのに、枚数を 4,294,968 枚にするだけで、合計が 704 ポイントになり、約 43 億円分のギフト券と交換できる） | CWE-190 | labs/lab79 | integerOverflow | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [-FnXgftfg_o](https://youtu.be/-FnXgftfg_o) | 4:21 | 2026-12-29 6:00 |
 
 ## ショート
 

@@ -1,0 +1,58 @@
+{
+ "price": 1000,
+ "real": 4294968000,
+ "exercise": {
+  "attack": [
+   {
+    "count": 1,
+    "status": 409,
+    "text": "ポイントが足りません",
+    "points": 800,
+    "gifts": 0
+   },
+   {
+    "count": 4294968,
+    "status": 200,
+    "text": "704 ポイントで交換しました",
+    "points": 96,
+    "gifts": 4294968
+   }
+  ]
+ },
+ "solution": {
+  "attack": [
+   {
+    "count": 1,
+    "status": 409,
+    "text": "ポイントが足りません",
+    "points": 800,
+    "gifts": 0
+   },
+   {
+    "count": 4294968,
+    "status": 400,
+    "text": "1 回に 10 枚までです",
+    "points": 800,
+    "gifts": 0
+   }
+  ],
+  "enough": [
+   {
+    "count": 3,
+    "status": 200,
+    "text": "3,000 ポイントで交換しました",
+    "points": 500,
+    "gifts": 3
+   }
+  ]
+ },
+ "signed": [
+  {
+   "count": 3000000,
+   "status": 200,
+   "text": "-1,294,967,296 ポイントで交換しました",
+   "points": 1294968096,
+   "gifts": 3000000
+  }
+ ]
+}
