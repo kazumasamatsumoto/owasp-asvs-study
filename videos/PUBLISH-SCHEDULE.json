@@ -1,83 +1,494 @@
 [
-  { "id": "rvmQNVNCDXw", "video": "sqlInjection", "cwe": "CWE-89", "at": "2026-11-21T07:00:00+09:00" },
-  { "id": "2LCDqsHjs-E", "video": "xss", "cwe": "CWE-79", "at": "2026-11-22T07:00:00+09:00" },
-  { "id": "T_dG4eYp8jw", "video": "idor", "cwe": "CWE-639", "at": "2026-11-24T07:00:00+09:00" },
-  { "id": "jQXaEJjrZ-Y", "video": "fileUpload", "cwe": "CWE-434", "at": "2026-11-25T07:00:00+09:00" },
-  { "id": "R3N1Q-yvgxo", "video": "passwordStorage", "cwe": "CWE-916", "at": "2026-11-26T07:00:00+09:00" },
-  { "id": "A6zy8u7zf5s", "video": "sessionFixation", "cwe": "CWE-384", "at": "2026-11-27T07:00:00+09:00" },
-  { "id": "yYDE6ARGENY", "video": "jwtVerification", "cwe": "CWE-347", "at": "2026-11-28T07:00:00+09:00" },
-  { "id": "WykG4ziKcFo", "video": "securityHeaders", "cwe": "CWE-693", "at": "2026-11-29T07:00:00+09:00" },
-  { "id": "SXHzMt02HT8", "video": "csrf", "cwe": "CWE-352", "at": "2026-11-30T07:00:00+09:00" },
-  { "id": "-KEV7FoSb8M", "video": "pathTraversal", "cwe": "CWE-22", "at": "2026-12-01T07:00:00+09:00" },
-  { "id": "pkjOuOQjpBQ", "video": "commandInjection", "cwe": "CWE-78", "at": "2026-12-02T07:00:00+09:00" },
-  { "id": "hFGA2tmkhbk", "video": "ssrf", "cwe": "CWE-918", "at": "2026-12-03T07:00:00+09:00" },
-  { "id": "noDzM0SG3k0", "video": "deserialization", "cwe": "CWE-502", "at": "2026-12-04T07:00:00+09:00" },
-  { "id": "fXW7J1FukoY", "video": "missingAuthorization", "cwe": "CWE-862", "at": "2026-12-05T07:00:00+09:00" },
-  { "id": "9DYEHBA27WY", "video": "codeInjection", "cwe": "CWE-94", "at": "2026-12-06T07:00:00+09:00" },
-  { "id": "xOWPzP8XYZ8", "video": "missingAuthentication", "cwe": "CWE-306", "at": "2026-12-07T07:00:00+09:00" },
-  { "id": "dN8rdVZmxrY", "video": "rateLimit", "cwe": "CWE-307", "at": "2026-12-08T07:00:00+09:00" },
-  { "id": "djATHLnygVE", "video": "errorDisclosure", "cwe": "CWE-209", "at": "2026-12-09T07:00:00+09:00" },
-  { "id": "S-Keep9Roxs", "video": "openRedirect", "cwe": "CWE-601", "at": "2026-12-01T19:00:00+09:00" },
-  { "id": "Fb7Uju6_sXE", "video": "hardcodedCredentials", "cwe": "CWE-798", "at": "2026-12-02T19:00:00+09:00" },
-  { "id": "wwInMj4NVBM", "video": "xxe", "cwe": "CWE-611", "at": "2026-12-03T19:00:00+09:00" },
-  { "id": "DwCTw3ZkSbU", "video": "massAssignment", "cwe": "CWE-915", "at": "2026-12-04T19:00:00+09:00" },
-  { "id": "sIxkJNWsKD4", "video": "predictableRandom", "cwe": "CWE-330", "at": "2026-12-05T19:00:00+09:00" },
-  { "id": "TWPUyMNwcLo", "video": "log4shell", "cwe": "CWE-917", "at": "2026-12-06T19:00:00+09:00" },
-  { "id": "a2PYBlfMluw", "video": "assessmentVsPentest", "cwe": "—", "at": "2026-12-07T19:00:00+09:00" },
-  { "id": "NZhkXvHcBhM", "video": "raceCondition", "cwe": "CWE-367", "at": "2026-12-08T19:00:00+09:00" },
-  { "id": "jeCAeAzMvFE", "video": "moveit", "cwe": "CWE-89", "at": "2026-12-09T19:00:00+09:00" },
-  { "id": "9knG3-K7bG8", "video": "webAssessmentDay", "cwe": "—", "at": "2026-12-10T07:00:00+09:00" },
-  { "id": "Su8h4d7mdpQ", "video": "redos", "cwe": "CWE-1333", "at": "2026-12-10T19:00:00+09:00" },
-  { "id": "UhGuWuOMMUE", "video": "heartbleed", "cwe": "CWE-125", "at": "2026-12-11T07:00:00+09:00" },
-  { "id": "ETRxvjmUHf4", "video": "autoScanner", "cwe": "—", "at": "2026-12-11T19:00:00+09:00" },
-  { "id": "liP05GLM3cc", "video": "prototypePollution", "cwe": "CWE-1321", "at": "2026-12-12T07:00:00+09:00" },
-  { "id": "N2nnB_7U5uQ", "video": "struts", "cwe": "CWE-755", "at": "2026-12-12T19:00:00+09:00" },
-  { "id": "99kO_piq5Mc", "video": "assessmentReport", "cwe": "—", "at": "2026-12-13T07:00:00+09:00" },
-  { "id": "zJqslYFogjs", "video": "clickjacking", "cwe": "CWE-1021", "at": "2026-12-13T19:00:00+09:00" },
-  { "id": "v9d0ixnIiy8", "video": "xzUtils", "cwe": "CWE-506", "at": "2026-12-14T07:00:00+09:00" },
-  { "id": "R18djJYqb1k", "video": "sourceCodeScan", "cwe": "—", "at": "2026-12-14T19:00:00+09:00" },
-  { "id": "Mos5WBHrHr0", "video": "logSecrets", "cwe": "CWE-532", "at": "2026-12-15T07:00:00+09:00" },
-  { "id": "RQHP0yvAbDk", "video": "citrixBleed", "cwe": "CWE-119", "at": "2026-12-15T19:00:00+09:00" },
-  { "id": "Al4i6RVoj7s", "video": "dependencyAudit", "cwe": "—", "at": "2026-12-16T07:00:00+09:00" },
-  { "id": "WCLoeUDe7Kw", "video": "logInjection", "cwe": "CWE-117", "at": "2026-12-16T19:00:00+09:00" },
-  { "id": "fTuAyO4f2aw", "video": "shellshock", "cwe": "CWE-78", "at": "2026-12-17T07:00:00+09:00" },
-  { "id": "tWt-JrZ4Pko", "video": "commonFindings", "cwe": "—", "at": "2026-12-17T19:00:00+09:00" },
-  { "id": "191S8xnlu1Y", "video": "negativeQuantity", "cwe": "CWE-20", "at": "2026-12-18T06:00:00+09:00" },
-  { "id": "LLhCbuwo6Fw", "video": "weakCrypto", "cwe": "CWE-327", "at": "2026-12-18T18:00:00+09:00" },
-  { "id": "VcFJ-ZH-6w8", "video": "wrongCondition", "cwe": "CWE-863", "at": "2026-12-19T06:00:00+09:00" },
-  { "id": "8cvmzUMnmSA", "video": "compressionBomb", "cwe": "CWE-770", "at": "2026-12-19T18:00:00+09:00" },
-  { "id": "UrJq5ham-NI", "video": "excessData", "cwe": "CWE-200", "at": "2026-12-20T06:00:00+09:00" },
-  { "id": "SEQaNqpo45U", "video": "passwordReset", "cwe": "CWE-640", "at": "2026-12-20T18:00:00+09:00" },
-  { "id": "lcBeyzw7B7s", "video": "headerInjection", "cwe": "CWE-113", "at": "2026-12-21T06:00:00+09:00" },
-  { "id": "YJx_nq59Hsc", "video": "nosqlInjection", "cwe": "CWE-943", "at": "2026-12-21T18:00:00+09:00" },
-  { "id": "LgSyK8e0Od0", "video": "templateInjection", "cwe": "CWE-1336", "at": "2026-12-22T06:00:00+09:00" },
-  { "id": "IfxbydsVirA", "video": "sessionExpiration", "cwe": "CWE-613", "at": "2026-12-22T18:00:00+09:00" },
-  { "id": "HyHnGRl5hcs", "video": "csvInjection", "cwe": "CWE-1236", "at": "2026-12-23T06:00:00+09:00" },
-  { "id": "pNJ_JuTBhcg", "video": "timingAttack", "cwe": "CWE-208", "at": "2026-12-23T18:00:00+09:00" },
-  { "id": "CYhtkuP2ru8", "video": "scriptIntegrity", "cwe": "CWE-829", "at": "2026-12-24T06:00:00+09:00" },
-  { "id": "QNyY1iA7kwY", "video": "forwardedIp", "cwe": "CWE-348", "at": "2026-12-24T18:00:00+09:00" },
-  { "id": "WC_5YYSDHqo", "video": "sharedCache", "cwe": "CWE-524", "at": "2026-12-25T06:00:00+09:00" },
-  { "id": "FttehKrIO6Y", "video": "websocketHijack", "cwe": "CWE-1385", "at": "2026-12-25T18:00:00+09:00" },
-  { "id": "SBKaWoqSh3s", "video": "requestSmuggling", "cwe": "CWE-444", "at": "2026-12-26T06:00:00+09:00" },
-  { "id": "hI3k0oKqTS8", "video": "certificateCheck", "cwe": "CWE-295", "at": "2026-12-26T18:00:00+09:00" },
-  { "id": "UoAQzbLvwos", "video": "skipSecondStep", "cwe": "CWE-288", "at": "2026-12-27T06:00:00+09:00" },
-  { "id": "u2NSlRTqFWA", "video": "corsReflect", "cwe": "CWE-942", "at": "2026-12-27T18:00:00+09:00" },
-  { "id": "8LtVIMHNGV4", "video": "exposedGit", "cwe": "CWE-527", "at": "2026-12-28T06:00:00+09:00" },
-  { "id": "P6VXnzvZqxU", "video": "argumentInjection", "cwe": "CWE-88", "at": "2026-12-28T18:00:00+09:00" },
-  { "id": "F6b82chjsQg", "video": "caseSensitivity", "cwe": "CWE-178", "at": "2026-12-29T06:00:00+09:00" },
-  { "id": "eQZKmISaWkc", "video": "failOpen", "cwe": "CWE-636", "at": "2026-12-29T18:00:00+09:00" },
-  { "id": "oUsvXnmEgsw", "video": "replayAttack", "cwe": "CWE-294", "at": "2026-12-30T06:00:00+09:00" },
-  { "id": "DXTgX-TB9jM", "video": "trustedCookie", "cwe": "CWE-565", "at": "2026-12-30T18:00:00+09:00" },
-  { "id": "WcqmbJxW9cU", "video": "symlinkArchive", "cwe": "CWE-59", "at": "2026-12-31T06:00:00+09:00" },
-  { "id": "-m3D2A4c5OI", "video": "photoLocation", "cwe": "CWE-212", "at": "2026-12-31T18:00:00+09:00" },
-  { "id": "aVHGKLbh2Ms", "video": "hiddenPrice", "cwe": "CWE-472", "at": "2027-01-01T06:00:00+09:00" },
-  { "id": "Qrf9yvlrEJg", "video": "sessionInUrl", "cwe": "CWE-598", "at": "2027-01-01T18:00:00+09:00" },
-  { "id": "zaiuXsQFvUI", "video": "passwordChange", "cwe": "CWE-620", "at": "2027-01-02T06:00:00+09:00" },
-  { "id": "1LZbf30d4xI", "video": "memberLookup", "cwe": "CWE-204", "at": "2027-01-02T18:00:00+09:00" },
-  { "id": "TxA2y0Z8PEw", "video": "plainHttp", "cwe": "CWE-319", "at": "2026-12-28T18:00:00+09:00" },
-  { "id": "_Bxrxv67v9w", "video": "defaultPassword", "cwe": "CWE-1393", "at": "2026-12-28T18:00:00+09:00" },
-  { "id": "frpeHgeUeVU", "video": "alternateName", "cwe": "CWE-289", "at": "2026-12-29T06:00:00+09:00" },
-  { "id": "-FnXgftfg_o", "video": "integerOverflow", "cwe": "CWE-190", "at": "2026-12-29T06:00:00+09:00" },
-  { "id": "T_YWVYoExZ0", "video": "ldapInjection", "cwe": "CWE-90", "at": "2026-12-29T06:00:00+09:00" },
-  { "id": "lvY-13uRvoo", "video": "unlinkedPage", "cwe": "CWE-425", "at": "2026-12-29T18:00:00+09:00" }
+  {
+    "id": "rvmQNVNCDXw",
+    "video": "sqlInjection",
+    "cwe": "CWE-89",
+    "at": "2026-11-21T07:00:00+09:00"
+  },
+  {
+    "id": "2LCDqsHjs-E",
+    "video": "xss",
+    "cwe": "CWE-79",
+    "at": "2026-11-22T07:00:00+09:00"
+  },
+  {
+    "id": "T_dG4eYp8jw",
+    "video": "idor",
+    "cwe": "CWE-639",
+    "at": "2026-11-24T07:00:00+09:00"
+  },
+  {
+    "id": "jQXaEJjrZ-Y",
+    "video": "fileUpload",
+    "cwe": "CWE-434",
+    "at": "2026-11-25T07:00:00+09:00"
+  },
+  {
+    "id": "R3N1Q-yvgxo",
+    "video": "passwordStorage",
+    "cwe": "CWE-916",
+    "at": "2026-11-26T07:00:00+09:00"
+  },
+  {
+    "id": "A6zy8u7zf5s",
+    "video": "sessionFixation",
+    "cwe": "CWE-384",
+    "at": "2026-11-27T07:00:00+09:00"
+  },
+  {
+    "id": "yYDE6ARGENY",
+    "video": "jwtVerification",
+    "cwe": "CWE-347",
+    "at": "2026-11-28T07:00:00+09:00"
+  },
+  {
+    "id": "WykG4ziKcFo",
+    "video": "securityHeaders",
+    "cwe": "CWE-693",
+    "at": "2026-11-29T07:00:00+09:00"
+  },
+  {
+    "id": "SXHzMt02HT8",
+    "video": "csrf",
+    "cwe": "CWE-352",
+    "at": "2026-11-30T07:00:00+09:00"
+  },
+  {
+    "id": "-KEV7FoSb8M",
+    "video": "pathTraversal",
+    "cwe": "CWE-22",
+    "at": "2026-12-01T07:00:00+09:00"
+  },
+  {
+    "id": "pkjOuOQjpBQ",
+    "video": "commandInjection",
+    "cwe": "CWE-78",
+    "at": "2026-12-02T07:00:00+09:00"
+  },
+  {
+    "id": "hFGA2tmkhbk",
+    "video": "ssrf",
+    "cwe": "CWE-918",
+    "at": "2026-12-03T07:00:00+09:00"
+  },
+  {
+    "id": "noDzM0SG3k0",
+    "video": "deserialization",
+    "cwe": "CWE-502",
+    "at": "2026-12-04T07:00:00+09:00"
+  },
+  {
+    "id": "fXW7J1FukoY",
+    "video": "missingAuthorization",
+    "cwe": "CWE-862",
+    "at": "2026-12-05T07:00:00+09:00"
+  },
+  {
+    "id": "9DYEHBA27WY",
+    "video": "codeInjection",
+    "cwe": "CWE-94",
+    "at": "2026-12-06T07:00:00+09:00"
+  },
+  {
+    "id": "xOWPzP8XYZ8",
+    "video": "missingAuthentication",
+    "cwe": "CWE-306",
+    "at": "2026-12-07T07:00:00+09:00"
+  },
+  {
+    "id": "dN8rdVZmxrY",
+    "video": "rateLimit",
+    "cwe": "CWE-307",
+    "at": "2026-12-08T07:00:00+09:00"
+  },
+  {
+    "id": "djATHLnygVE",
+    "video": "errorDisclosure",
+    "cwe": "CWE-209",
+    "at": "2026-12-09T07:00:00+09:00"
+  },
+  {
+    "id": "S-Keep9Roxs",
+    "video": "openRedirect",
+    "cwe": "CWE-601",
+    "at": "2026-12-01T19:00:00+09:00"
+  },
+  {
+    "id": "Fb7Uju6_sXE",
+    "video": "hardcodedCredentials",
+    "cwe": "CWE-798",
+    "at": "2026-12-02T19:00:00+09:00"
+  },
+  {
+    "id": "wwInMj4NVBM",
+    "video": "xxe",
+    "cwe": "CWE-611",
+    "at": "2026-12-03T19:00:00+09:00"
+  },
+  {
+    "id": "DwCTw3ZkSbU",
+    "video": "massAssignment",
+    "cwe": "CWE-915",
+    "at": "2026-12-04T19:00:00+09:00"
+  },
+  {
+    "id": "sIxkJNWsKD4",
+    "video": "predictableRandom",
+    "cwe": "CWE-330",
+    "at": "2026-12-05T19:00:00+09:00"
+  },
+  {
+    "id": "TWPUyMNwcLo",
+    "video": "log4shell",
+    "cwe": "CWE-917",
+    "at": "2026-12-06T19:00:00+09:00"
+  },
+  {
+    "id": "a2PYBlfMluw",
+    "video": "assessmentVsPentest",
+    "cwe": "—",
+    "at": "2026-12-07T19:00:00+09:00"
+  },
+  {
+    "id": "NZhkXvHcBhM",
+    "video": "raceCondition",
+    "cwe": "CWE-367",
+    "at": "2026-12-08T19:00:00+09:00"
+  },
+  {
+    "id": "jeCAeAzMvFE",
+    "video": "moveit",
+    "cwe": "CWE-89",
+    "at": "2026-12-09T19:00:00+09:00"
+  },
+  {
+    "id": "9knG3-K7bG8",
+    "video": "webAssessmentDay",
+    "cwe": "—",
+    "at": "2026-12-10T07:00:00+09:00"
+  },
+  {
+    "id": "Su8h4d7mdpQ",
+    "video": "redos",
+    "cwe": "CWE-1333",
+    "at": "2026-12-10T19:00:00+09:00"
+  },
+  {
+    "id": "UhGuWuOMMUE",
+    "video": "heartbleed",
+    "cwe": "CWE-125",
+    "at": "2026-12-11T07:00:00+09:00"
+  },
+  {
+    "id": "ETRxvjmUHf4",
+    "video": "autoScanner",
+    "cwe": "—",
+    "at": "2026-12-11T19:00:00+09:00"
+  },
+  {
+    "id": "liP05GLM3cc",
+    "video": "prototypePollution",
+    "cwe": "CWE-1321",
+    "at": "2026-12-12T07:00:00+09:00"
+  },
+  {
+    "id": "N2nnB_7U5uQ",
+    "video": "struts",
+    "cwe": "CWE-755",
+    "at": "2026-12-12T19:00:00+09:00"
+  },
+  {
+    "id": "99kO_piq5Mc",
+    "video": "assessmentReport",
+    "cwe": "—",
+    "at": "2026-12-13T07:00:00+09:00"
+  },
+  {
+    "id": "zJqslYFogjs",
+    "video": "clickjacking",
+    "cwe": "CWE-1021",
+    "at": "2026-12-13T19:00:00+09:00"
+  },
+  {
+    "id": "v9d0ixnIiy8",
+    "video": "xzUtils",
+    "cwe": "CWE-506",
+    "at": "2026-12-14T07:00:00+09:00"
+  },
+  {
+    "id": "R18djJYqb1k",
+    "video": "sourceCodeScan",
+    "cwe": "—",
+    "at": "2026-12-14T19:00:00+09:00"
+  },
+  {
+    "id": "Mos5WBHrHr0",
+    "video": "logSecrets",
+    "cwe": "CWE-532",
+    "at": "2026-12-15T07:00:00+09:00"
+  },
+  {
+    "id": "RQHP0yvAbDk",
+    "video": "citrixBleed",
+    "cwe": "CWE-119",
+    "at": "2026-12-15T19:00:00+09:00"
+  },
+  {
+    "id": "Al4i6RVoj7s",
+    "video": "dependencyAudit",
+    "cwe": "—",
+    "at": "2026-12-16T07:00:00+09:00"
+  },
+  {
+    "id": "WCLoeUDe7Kw",
+    "video": "logInjection",
+    "cwe": "CWE-117",
+    "at": "2026-12-16T19:00:00+09:00"
+  },
+  {
+    "id": "fTuAyO4f2aw",
+    "video": "shellshock",
+    "cwe": "CWE-78",
+    "at": "2026-12-17T07:00:00+09:00"
+  },
+  {
+    "id": "tWt-JrZ4Pko",
+    "video": "commonFindings",
+    "cwe": "—",
+    "at": "2026-12-17T19:00:00+09:00"
+  },
+  {
+    "id": "191S8xnlu1Y",
+    "video": "negativeQuantity",
+    "cwe": "CWE-20",
+    "at": "2026-12-18T06:00:00+09:00"
+  },
+  {
+    "id": "LLhCbuwo6Fw",
+    "video": "weakCrypto",
+    "cwe": "CWE-327",
+    "at": "2026-12-18T18:00:00+09:00"
+  },
+  {
+    "id": "VcFJ-ZH-6w8",
+    "video": "wrongCondition",
+    "cwe": "CWE-863",
+    "at": "2026-12-19T06:00:00+09:00"
+  },
+  {
+    "id": "8cvmzUMnmSA",
+    "video": "compressionBomb",
+    "cwe": "CWE-770",
+    "at": "2026-12-19T18:00:00+09:00"
+  },
+  {
+    "id": "UrJq5ham-NI",
+    "video": "excessData",
+    "cwe": "CWE-200",
+    "at": "2026-12-20T06:00:00+09:00"
+  },
+  {
+    "id": "SEQaNqpo45U",
+    "video": "passwordReset",
+    "cwe": "CWE-640",
+    "at": "2026-12-20T18:00:00+09:00"
+  },
+  {
+    "id": "lcBeyzw7B7s",
+    "video": "headerInjection",
+    "cwe": "CWE-113",
+    "at": "2026-12-21T06:00:00+09:00"
+  },
+  {
+    "id": "YJx_nq59Hsc",
+    "video": "nosqlInjection",
+    "cwe": "CWE-943",
+    "at": "2026-12-21T18:00:00+09:00"
+  },
+  {
+    "id": "LgSyK8e0Od0",
+    "video": "templateInjection",
+    "cwe": "CWE-1336",
+    "at": "2026-12-22T06:00:00+09:00"
+  },
+  {
+    "id": "IfxbydsVirA",
+    "video": "sessionExpiration",
+    "cwe": "CWE-613",
+    "at": "2026-12-22T18:00:00+09:00"
+  },
+  {
+    "id": "HyHnGRl5hcs",
+    "video": "csvInjection",
+    "cwe": "CWE-1236",
+    "at": "2026-12-23T06:00:00+09:00"
+  },
+  {
+    "id": "pNJ_JuTBhcg",
+    "video": "timingAttack",
+    "cwe": "CWE-208",
+    "at": "2026-12-23T18:00:00+09:00"
+  },
+  {
+    "id": "CYhtkuP2ru8",
+    "video": "scriptIntegrity",
+    "cwe": "CWE-829",
+    "at": "2026-12-24T06:00:00+09:00"
+  },
+  {
+    "id": "QNyY1iA7kwY",
+    "video": "forwardedIp",
+    "cwe": "CWE-348",
+    "at": "2026-12-24T18:00:00+09:00"
+  },
+  {
+    "id": "WC_5YYSDHqo",
+    "video": "sharedCache",
+    "cwe": "CWE-524",
+    "at": "2026-12-25T06:00:00+09:00"
+  },
+  {
+    "id": "FttehKrIO6Y",
+    "video": "websocketHijack",
+    "cwe": "CWE-1385",
+    "at": "2026-12-25T18:00:00+09:00"
+  },
+  {
+    "id": "SBKaWoqSh3s",
+    "video": "requestSmuggling",
+    "cwe": "CWE-444",
+    "at": "2026-12-26T06:00:00+09:00"
+  },
+  {
+    "id": "hI3k0oKqTS8",
+    "video": "certificateCheck",
+    "cwe": "CWE-295",
+    "at": "2026-12-26T06:00:00+09:00"
+  },
+  {
+    "id": "UoAQzbLvwos",
+    "video": "skipSecondStep",
+    "cwe": "CWE-288",
+    "at": "2026-12-26T06:00:00+09:00"
+  },
+  {
+    "id": "u2NSlRTqFWA",
+    "video": "corsReflect",
+    "cwe": "CWE-942",
+    "at": "2026-12-26T18:00:00+09:00"
+  },
+  {
+    "id": "8LtVIMHNGV4",
+    "video": "exposedGit",
+    "cwe": "CWE-527",
+    "at": "2026-12-26T18:00:00+09:00"
+  },
+  {
+    "id": "P6VXnzvZqxU",
+    "video": "argumentInjection",
+    "cwe": "CWE-88",
+    "at": "2026-12-26T18:00:00+09:00"
+  },
+  {
+    "id": "F6b82chjsQg",
+    "video": "caseSensitivity",
+    "cwe": "CWE-178",
+    "at": "2026-12-27T06:00:00+09:00"
+  },
+  {
+    "id": "eQZKmISaWkc",
+    "video": "failOpen",
+    "cwe": "CWE-636",
+    "at": "2026-12-27T06:00:00+09:00"
+  },
+  {
+    "id": "oUsvXnmEgsw",
+    "video": "replayAttack",
+    "cwe": "CWE-294",
+    "at": "2026-12-27T06:00:00+09:00"
+  },
+  {
+    "id": "DXTgX-TB9jM",
+    "video": "trustedCookie",
+    "cwe": "CWE-565",
+    "at": "2026-12-27T18:00:00+09:00"
+  },
+  {
+    "id": "WcqmbJxW9cU",
+    "video": "symlinkArchive",
+    "cwe": "CWE-59",
+    "at": "2026-12-27T18:00:00+09:00"
+  },
+  {
+    "id": "-m3D2A4c5OI",
+    "video": "photoLocation",
+    "cwe": "CWE-212",
+    "at": "2026-12-27T18:00:00+09:00"
+  },
+  {
+    "id": "aVHGKLbh2Ms",
+    "video": "hiddenPrice",
+    "cwe": "CWE-472",
+    "at": "2026-12-28T06:00:00+09:00"
+  },
+  {
+    "id": "Qrf9yvlrEJg",
+    "video": "sessionInUrl",
+    "cwe": "CWE-598",
+    "at": "2026-12-28T06:00:00+09:00"
+  },
+  {
+    "id": "zaiuXsQFvUI",
+    "video": "passwordChange",
+    "cwe": "CWE-620",
+    "at": "2026-12-28T06:00:00+09:00"
+  },
+  {
+    "id": "1LZbf30d4xI",
+    "video": "memberLookup",
+    "cwe": "CWE-204",
+    "at": "2026-12-28T18:00:00+09:00"
+  },
+  {
+    "id": "TxA2y0Z8PEw",
+    "video": "plainHttp",
+    "cwe": "CWE-319",
+    "at": "2026-12-28T18:00:00+09:00"
+  },
+  {
+    "id": "_Bxrxv67v9w",
+    "video": "defaultPassword",
+    "cwe": "CWE-1393",
+    "at": "2026-12-28T18:00:00+09:00"
+  },
+  {
+    "id": "frpeHgeUeVU",
+    "video": "alternateName",
+    "cwe": "CWE-289",
+    "at": "2026-12-29T06:00:00+09:00"
+  },
+  {
+    "id": "-FnXgftfg_o",
+    "video": "integerOverflow",
+    "cwe": "CWE-190",
+    "at": "2026-12-29T06:00:00+09:00"
+  },
+  {
+    "id": "T_YWVYoExZ0",
+    "video": "ldapInjection",
+    "cwe": "CWE-90",
+    "at": "2026-12-29T06:00:00+09:00"
+  },
+  {
+    "id": "lvY-13uRvoo",
+    "video": "unlinkedPage",
+    "cwe": "CWE-425",
+    "at": "2026-12-29T18:00:00+09:00"
+  },
+  {
+    "id": "2U6kAGZMgJ4",
+    "video": "oneDraw",
+    "cwe": "CWE-837",
+    "at": "2026-12-29T18:00:00+09:00"
+  }
 ]

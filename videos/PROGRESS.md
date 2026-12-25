@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 81 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 82 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -66,27 +66,28 @@
 | 58 | 共有キャッシュ（マイページが置かれて、次に開いた人に花子さんの住所が出る） | CWE-524 | labs/lab58 | sharedCache | 予約済 | [WC_5YYSDHqo](https://youtu.be/WC_5YYSDHqo) | 4:38 | 2026-12-25 6:00 |
 | 59 | どこからでもつながるチャット（WebSocket の Origin を見ないと、占いのページを開いただけで、お店での会話が読まれる） | CWE-1385 | labs/lab59 | websocketHijack | 予約済 | [FttehKrIO6Y](https://youtu.be/FttehKrIO6Y) | 4:41 | 2026-12-25 18:00 |
 | 60 | HTTP リクエストスマグリング（前と後ろのサーバーで切れ目がずれて、マイページを開いた花子さんの Cookie が口コミのページに載る） | CWE-444 | labs/lab60 | requestSmuggling | 予約済 | [SBKaWoqSh3s](https://youtu.be/SBKaWoqSh3s) | 4:28 | 2026-12-26 6:00 |
-| 61 | 証明書を確かめない（暗号化して送ったカード番号が、手作りの証明書を出した偽物の決済会社に届く） | CWE-295 | labs/lab61 | certificateCheck | 予約済 | [hI3k0oKqTS8](https://youtu.be/hI3k0oKqTS8) | 4:41 | 2026-12-26 18:00 |
-| 62 | 二段階認証を飛ばす（パスワードだけでログイン済みになり、6 桁の番号を入れずに、花子さんのマイページが開く） | CWE-288 | labs/lab62 | skipSecondStep | 予約済 | [UoAQzbLvwos](https://youtu.be/UoAQzbLvwos) | 4:54 | 2026-12-27 6:00 |
-| 63 | CORS の許可しすぎ（名乗ったサイトをそのまま許可して、懸賞のページを開いただけで、お店の会員情報が懸賞のページに読まれる） | CWE-942 | labs/lab63 | corsReflect | 予約済 | [u2NSlRTqFWA](https://youtu.be/u2NSlRTqFWA) | 4:37 | 2026-12-27 18:00 |
-| 64 | 公開フォルダに残った .git（作業フォルダをまるごと公開して、消したはずの決済の鍵が、サイトの URL から出てくる） | CWE-527 | labs/lab64 | exposedGit | 予約済 | [8LtVIMHNGV4](https://youtu.be/8LtVIMHNGV4) | 4:45 | 2026-12-28 6:00 |
-| 65 | 引数インジェクション（シェルを使わなくても、名前の欄に -ftencho と書くだけで、パスワードなしで店長になる） | CWE-88 | labs/lab65 | argumentInjection | 予約済 | [P6VXnzvZqxU](https://youtu.be/P6VXnzvZqxU) | 4:34 | 2026-12-28 18:00 |
-| 66 | 大文字と小文字の違い（/admin は止めるのに、/Admin と 1 文字変えるだけで、店長だけの注文一覧が、ログインなしで開く） | CWE-178 | labs/lab66 | caseSensitivity | 予約済 | [F6b82chjsQg](https://youtu.be/F6b82chjsQg) | 4:25 | 2026-12-29 6:00 |
-| 67 | 失敗したら通す（ギフト券の番号に「あ」と書くと、残高の確認がエラーになり、1 円も払わずに、3,200 円のケーキが支払い済みになる） | CWE-636 | labs/lab67 | failOpen | 予約済 | [eQZKmISaWkc](https://youtu.be/eQZKmISaWkc) | 4:25 | 2026-12-29 18:00 |
-| 68 | リプレイ攻撃（署名が本物の、支払いのあとに戻る URL を 5 回開くと、1,000 円のチャージが 5,000 円になる） | CWE-294 | labs/lab68 | replayAttack | 予約済 | [oUsvXnmEgsw](https://youtu.be/oUsvXnmEgsw) | 4:26 | 2026-12-30 6:00 |
-| 69 | Cookie の中身を信じる（Cookie の名前を taro から hanako に書き換えるだけで、パスワードなしで、花子さんのマイページが開く） | CWE-565 | labs/lab69 | trustedCookie | 予約済 | [DXTgX-TB9jM](https://youtu.be/DXTgX-TB9jM) | 4:20 | 2026-12-30 18:00 |
-| 70 | シンボリックリンク（写真の tar に混ぜた、写真のふりをしたリンクを開くと、お店の決済の鍵が、そのまま返ってくる） | CWE-59 | labs/lab70 | symlinkArchive | 予約済 | [WcqmbJxW9cU](https://youtu.be/WcqmbJxW9cU) | 4:16 | 2026-12-31 6:00 |
-| 71 | 写真の中の位置情報（口コミに載せたケーキの写真を保存して中を読むと、撮った場所の緯度と経度が出てくる） | CWE-212 | labs/lab71 | photoLocation | 予約済 | [-m3D2A4c5OI](https://youtu.be/-m3D2A4c5OI) | 4:09 | 2026-12-31 18:00 |
-| 72 | 画面から届いた値段を信じる（見えない欄の 3200 を 1 に書き換えて送ると、3,200 円のケーキが 1 円で買える） | CWE-472 | labs/lab72 | hiddenPrice | 予約済 | [aVHGKLbh2Ms](https://youtu.be/aVHGKLbh2Ms) | 4:15 | 2027-01-01 6:00 |
-| 73 | URL に入れたログインの印（ケーキのリンクを友だちに送ると、開いた友だちが花子さんでログイン中になり、届け先の住所まで見える） | CWE-598 | labs/lab73 | sessionInUrl | 予約済 | [Qrf9yvlrEJg](https://youtu.be/Qrf9yvlrEJg) | 4:12 | 2027-01-01 18:00 |
-| 74 | 今のパスワードを聞かない、パスワード変更（ログインしたまま席を離れた 1 分で、パスワードを変えられて、花子さんが自分のパスワードで入れなくなる） | CWE-620 | labs/lab74 | passwordChange | 予約済 | [zaiuXsQFvUI](https://youtu.be/zaiuXsQFvUI) | 4:03 | 2027-01-02 6:00 |
-| 75 | 会員かどうかが、返事で分かる（会社の上司が、転職サイトの「パスワードを忘れた」に花子さんのアドレスを入れると、「再設定のメールを送りました」と返り、花子さんが会員だとばれる） | CWE-204 | labs/lab75 | memberLookup | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [1LZbf30d4xI](https://youtu.be/1LZbf30d4xI) | 4:14 | 2027-01-02 18:00 |
+| 61 | 証明書を確かめない（暗号化して送ったカード番号が、手作りの証明書を出した偽物の決済会社に届く） | CWE-295 | labs/lab61 | certificateCheck | 予約済 | [hI3k0oKqTS8](https://youtu.be/hI3k0oKqTS8) | 4:41 | 2026-12-26 6:00 |
+| 62 | 二段階認証を飛ばす（パスワードだけでログイン済みになり、6 桁の番号を入れずに、花子さんのマイページが開く） | CWE-288 | labs/lab62 | skipSecondStep | 予約済 | [UoAQzbLvwos](https://youtu.be/UoAQzbLvwos) | 4:54 | 2026-12-26 6:00 |
+| 63 | CORS の許可しすぎ（名乗ったサイトをそのまま許可して、懸賞のページを開いただけで、お店の会員情報が懸賞のページに読まれる） | CWE-942 | labs/lab63 | corsReflect | 予約済 | [u2NSlRTqFWA](https://youtu.be/u2NSlRTqFWA) | 4:37 | 2026-12-26 18:00 |
+| 64 | 公開フォルダに残った .git（作業フォルダをまるごと公開して、消したはずの決済の鍵が、サイトの URL から出てくる） | CWE-527 | labs/lab64 | exposedGit | 予約済 | [8LtVIMHNGV4](https://youtu.be/8LtVIMHNGV4) | 4:45 | 2026-12-26 18:00 |
+| 65 | 引数インジェクション（シェルを使わなくても、名前の欄に -ftencho と書くだけで、パスワードなしで店長になる） | CWE-88 | labs/lab65 | argumentInjection | 予約済 | [P6VXnzvZqxU](https://youtu.be/P6VXnzvZqxU) | 4:34 | 2026-12-26 18:00 |
+| 66 | 大文字と小文字の違い（/admin は止めるのに、/Admin と 1 文字変えるだけで、店長だけの注文一覧が、ログインなしで開く） | CWE-178 | labs/lab66 | caseSensitivity | 予約済 | [F6b82chjsQg](https://youtu.be/F6b82chjsQg) | 4:25 | 2026-12-27 6:00 |
+| 67 | 失敗したら通す（ギフト券の番号に「あ」と書くと、残高の確認がエラーになり、1 円も払わずに、3,200 円のケーキが支払い済みになる） | CWE-636 | labs/lab67 | failOpen | 予約済 | [eQZKmISaWkc](https://youtu.be/eQZKmISaWkc) | 4:25 | 2026-12-27 6:00 |
+| 68 | リプレイ攻撃（署名が本物の、支払いのあとに戻る URL を 5 回開くと、1,000 円のチャージが 5,000 円になる） | CWE-294 | labs/lab68 | replayAttack | 予約済 | [oUsvXnmEgsw](https://youtu.be/oUsvXnmEgsw) | 4:26 | 2026-12-27 6:00 |
+| 69 | Cookie の中身を信じる（Cookie の名前を taro から hanako に書き換えるだけで、パスワードなしで、花子さんのマイページが開く） | CWE-565 | labs/lab69 | trustedCookie | 予約済 | [DXTgX-TB9jM](https://youtu.be/DXTgX-TB9jM) | 4:20 | 2026-12-27 18:00 |
+| 70 | シンボリックリンク（写真の tar に混ぜた、写真のふりをしたリンクを開くと、お店の決済の鍵が、そのまま返ってくる） | CWE-59 | labs/lab70 | symlinkArchive | 予約済 | [WcqmbJxW9cU](https://youtu.be/WcqmbJxW9cU) | 4:16 | 2026-12-27 18:00 |
+| 71 | 写真の中の位置情報（口コミに載せたケーキの写真を保存して中を読むと、撮った場所の緯度と経度が出てくる） | CWE-212 | labs/lab71 | photoLocation | 予約済 | [-m3D2A4c5OI](https://youtu.be/-m3D2A4c5OI) | 4:09 | 2026-12-27 18:00 |
+| 72 | 画面から届いた値段を信じる（見えない欄の 3200 を 1 に書き換えて送ると、3,200 円のケーキが 1 円で買える） | CWE-472 | labs/lab72 | hiddenPrice | 予約済 | [aVHGKLbh2Ms](https://youtu.be/aVHGKLbh2Ms) | 4:15 | 2026-12-28 6:00 |
+| 73 | URL に入れたログインの印（ケーキのリンクを友だちに送ると、開いた友だちが花子さんでログイン中になり、届け先の住所まで見える） | CWE-598 | labs/lab73 | sessionInUrl | 予約済 | [Qrf9yvlrEJg](https://youtu.be/Qrf9yvlrEJg) | 4:12 | 2026-12-28 6:00 |
+| 74 | 今のパスワードを聞かない、パスワード変更（ログインしたまま席を離れた 1 分で、パスワードを変えられて、花子さんが自分のパスワードで入れなくなる） | CWE-620 | labs/lab74 | passwordChange | 予約済 | [zaiuXsQFvUI](https://youtu.be/zaiuXsQFvUI) | 4:03 | 2026-12-28 6:00 |
+| 75 | 会員かどうかが、返事で分かる（会社の上司が、転職サイトの「パスワードを忘れた」に花子さんのアドレスを入れると、「再設定のメールを送りました」と返り、花子さんが会員だとばれる） | CWE-204 | labs/lab75 | memberLookup | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [1LZbf30d4xI](https://youtu.be/1LZbf30d4xI) | 4:14 | 2026-12-28 18:00 |
 | 76 | http のままログインさせる（カフェの Wi-Fi で、花子さんが http のお店にログインすると、近くの席で、パスワードがそのまま読める） | CWE-319 | labs/lab76 | plainHttp | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [TxA2y0Z8PEw](https://youtu.be/TxA2y0Z8PEw) | 4:46 | 2026-12-28 18:00 |
 | 77 | 買ったままのパスワード（説明書に載っている admin1234 を入れるだけで、5 軒のうち 3 軒のお店の防犯カメラの映像が開く） | CWE-1393 | labs/lab77 | defaultPassword | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [_Bxrxv67v9w](https://youtu.be/_Bxrxv67v9w) | 4:24 | 2026-12-28 18:00 |
 | 78 | 別の書き方の名前（全角で「ｈａｎａｋｏ」と会員登録するだけで、花子さんのパスワードなしで、花子さんの会員ページが開く） | CWE-289 | labs/lab78 | alternateName | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [frpeHgeUeVU](https://youtu.be/frpeHgeUeVU) | 4:19 | 2026-12-29 6:00 |
 | 79 | 整数の桁あふれ（800 ポイントしかないのに、枚数を 4,294,968 枚にするだけで、合計が 704 ポイントになり、約 43 億円分のギフト券と交換できる） | CWE-190 | labs/lab79 | integerOverflow | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [-FnXgftfg_o](https://youtu.be/-FnXgftfg_o) | 4:21 | 2026-12-29 6:00 |
 | 80 | LDAP インジェクション（返事は「います」「いません」だけなのに、社員を探す入力欄から、社長の扉の暗証番号 4 桁が、26 回の質問で全部読まれる） | CWE-90 | labs/lab80 | ldapInjection | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [T_YWVYoExZ0](https://youtu.be/T_YWVYoExZ0) | 4:32 | 2026-12-29 6:00 |
 | 81 | リンクを出していないだけのページ（URL の 2026 を 2027 に変えるだけで、元日に公開する福袋の中身も、先着 10 名の半額の合言葉も、4 日前に見られる） | CWE-425 | labs/lab81 | unlinkedPage | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [lvY-13uRvoo](https://youtu.be/lvY-13uRvoo) | 4:22 | 2026-12-29 18:00 |
+| 82 | 1 人 1 回のはずのくじ（引くたびに Cookie を消すだけで、太郎さんが 1 人で 100 回引いて、1 等の 1 万円も 2 等の 5 本も、全部ひとり占めにする） | CWE-837 | labs/lab82 | oneDraw | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [2U6kAGZMgJ4](https://youtu.be/2U6kAGZMgJ4) | 4:20 | 2026-12-29 18:00 |
 
 ## ショート
 
