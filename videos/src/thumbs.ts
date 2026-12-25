@@ -76,4 +76,5 @@ export const THUMBS: Record<string, Thumb> = {
   hiddenPrice: { cwe: 'CWE-472', title: '届いた値段\nを信じる', hook: '3,200円のケーキが1円', glyph: 'price=1', tags: ['hidden', '注文', '値段表', 'WPForms'] },
   sessionInUrl: { cwe: 'CWE-598', title: 'URLに\n入れた印', hook: '友だちが自分になる', glyph: '?sid=', tags: ['リンク共有', 'セッション', 'File Browser'] },
   passwordChange: { cwe: 'CWE-620', title: 'パスワード\n変更の穴', hook: '1分の離席で締め出される', glyph: '••••••', tags: ['ログイン中', '乗っ取り', 'Cisco'] },
+  memberLookup: { cwe: 'CWE-204', title: '返事で\n会員と分かる', hook: '転職サイトの登録がばれる', glyph: '200 / 404', tags: ['再設定', '名簿', '同じ返事', 'Piwigo'] },
 };

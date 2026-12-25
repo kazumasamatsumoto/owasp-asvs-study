@@ -1,0 +1,148 @@
+{
+ "exercise": {
+  "forgot": {
+   "rows": [
+    {
+     "email": "taro@example.com",
+     "status": 404,
+     "text": "このアドレスは登録されていません"
+    },
+    {
+     "email": "hanako@example.com",
+     "status": 200,
+     "text": "再設定のメールを送りました"
+    },
+    {
+     "email": "sakura@example.com",
+     "status": 404,
+     "text": "このアドレスは登録されていません"
+    },
+    {
+     "email": "ken@example.com",
+     "status": 200,
+     "text": "再設定のメールを送りました"
+    },
+    {
+     "email": "jiro@example.com",
+     "status": 404,
+     "text": "このアドレスは登録されていません"
+    }
+   ],
+   "outbox": [
+    [
+     "hanako@example.com",
+     "再設定のリンクです"
+    ],
+    [
+     "ken@example.com",
+     "再設定のリンクです"
+    ]
+   ]
+  },
+  "sign_up": {
+   "rows": [
+    {
+     "email": "hanako@example.com",
+     "status": 409,
+     "text": "このアドレスはすでに登録されています"
+    },
+    {
+     "email": "taro@example.com",
+     "status": 200,
+     "text": "確認のメールを送りました"
+    }
+   ],
+   "outbox": [
+    [
+     "taro@example.com",
+     "登録を続けるためのリンクです"
+    ]
+   ]
+  }
+ },
+ "solution": {
+  "forgot": {
+   "rows": [
+    {
+     "email": "taro@example.com",
+     "status": 200,
+     "text": "登録があれば、再設定のメールを送ります"
+    },
+    {
+     "email": "hanako@example.com",
+     "status": 200,
+     "text": "登録があれば、再設定のメールを送ります"
+    },
+    {
+     "email": "sakura@example.com",
+     "status": 200,
+     "text": "登録があれば、再設定のメールを送ります"
+    },
+    {
+     "email": "ken@example.com",
+     "status": 200,
+     "text": "登録があれば、再設定のメールを送ります"
+    },
+    {
+     "email": "jiro@example.com",
+     "status": 200,
+     "text": "登録があれば、再設定のメールを送ります"
+    }
+   ],
+   "outbox": [
+    [
+     "hanako@example.com",
+     "再設定のリンクです"
+    ],
+    [
+     "ken@example.com",
+     "再設定のリンクです"
+    ]
+   ]
+  },
+  "sign_up": {
+   "rows": [
+    {
+     "email": "hanako@example.com",
+     "status": 200,
+     "text": "確認のメールを送りました"
+    },
+    {
+     "email": "taro@example.com",
+     "status": 200,
+     "text": "確認のメールを送りました"
+    }
+   ],
+   "outbox": [
+    [
+     "hanako@example.com",
+     "すでに登録があります。覚えが無ければ、何もしなくて大丈夫です"
+    ],
+    [
+     "taro@example.com",
+     "登録を続けるためのリンクです"
+    ]
+   ]
+  }
+ },
+ "words": {
+  "rows": [
+   {
+    "email": "hanako@example.com",
+    "status": 200,
+    "text": "登録があれば、再設定のメールを送ります"
+   },
+   {
+    "email": "taro@example.com",
+    "status": 404,
+    "text": "登録があれば、再設定のメールを送ります"
+   }
+  ],
+  "outbox": [
+   [
+    "hanako@example.com",
+    "再設定のリンクです"
+   ]
+  ]
+ }
+}

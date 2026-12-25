@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 74 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 75 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -80,6 +80,7 @@
 | 72 | 画面から届いた値段を信じる（見えない欄の 3200 を 1 に書き換えて送ると、3,200 円のケーキが 1 円で買える） | CWE-472 | labs/lab72 | hiddenPrice | 予約済 | [aVHGKLbh2Ms](https://youtu.be/aVHGKLbh2Ms) | 4:15 | 2027-01-01 6:00 |
 | 73 | URL に入れたログインの印（ケーキのリンクを友だちに送ると、開いた友だちが花子さんでログイン中になり、届け先の住所まで見える） | CWE-598 | labs/lab73 | sessionInUrl | 予約済 | [Qrf9yvlrEJg](https://youtu.be/Qrf9yvlrEJg) | 4:12 | 2027-01-01 18:00 |
 | 74 | 今のパスワードを聞かない、パスワード変更（ログインしたまま席を離れた 1 分で、パスワードを変えられて、花子さんが自分のパスワードで入れなくなる） | CWE-620 | labs/lab74 | passwordChange | 予約済 | [zaiuXsQFvUI](https://youtu.be/zaiuXsQFvUI) | 4:03 | 2027-01-02 6:00 |
+| 75 | 会員かどうかが、返事で分かる（会社の上司が、転職サイトの「パスワードを忘れた」に花子さんのアドレスを入れると、「再設定のメールを送りました」と返り、花子さんが会員だとばれる） | CWE-204 | labs/lab75 | memberLookup | 予約済（サムネイルは未設定。2026-12-25、YouTube の 1 日の上限のため） | [1LZbf30d4xI](https://youtu.be/1LZbf30d4xI) | 4:14 | 2027-01-02 18:00 |
 
 ## ショート
 
