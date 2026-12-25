@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 66 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 67 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -72,6 +72,7 @@
 | 64 | 公開フォルダに残った .git（作業フォルダをまるごと公開して、消したはずの決済の鍵が、サイトの URL から出てくる） | CWE-527 | labs/lab64 | exposedGit | 予約済 | [8LtVIMHNGV4](https://youtu.be/8LtVIMHNGV4) | 4:45 | 2026-12-28 6:00 |
 | 65 | 引数インジェクション（シェルを使わなくても、名前の欄に -ftencho と書くだけで、パスワードなしで店長になる） | CWE-88 | labs/lab65 | argumentInjection | 予約済 | [P6VXnzvZqxU](https://youtu.be/P6VXnzvZqxU) | 4:34 | 2026-12-28 18:00 |
 | 66 | 大文字と小文字の違い（/admin は止めるのに、/Admin と 1 文字変えるだけで、店長だけの注文一覧が、ログインなしで開く） | CWE-178 | labs/lab66 | caseSensitivity | 予約済 | [F6b82chjsQg](https://youtu.be/F6b82chjsQg) | 4:25 | 2026-12-29 6:00 |
+| 67 | 失敗したら通す（ギフト券の番号に「あ」と書くと、残高の確認がエラーになり、1 円も払わずに、3,200 円のケーキが支払い済みになる） | CWE-636 | labs/lab67 | failOpen | 予約済 | [eQZKmISaWkc](https://youtu.be/eQZKmISaWkc) | 4:25 | 2026-12-29 18:00 |
 
 ## ショート
 

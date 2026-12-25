@@ -1,0 +1,77 @@
+{
+ "price": 3200,
+ "exercise": {
+  "enough": {
+   "card": "1001",
+   "down": false,
+   "code": 200,
+   "body": "支払い済み。ケーキを発送します"
+  },
+  "short": {
+   "card": "1002",
+   "down": false,
+   "code": 402,
+   "body": "残高が足りません"
+  },
+  "attack": {
+   "card": "あ",
+   "down": false,
+   "code": 200,
+   "body": "支払い済み。ケーキを発送します"
+  },
+  "down_short": {
+   "card": "1002",
+   "down": true,
+   "code": 200,
+   "body": "支払い済み。ケーキを発送します"
+  }
+ },
+ "solution": {
+  "enough": {
+   "card": "1001",
+   "down": false,
+   "code": 200,
+   "body": "支払い済み。ケーキを発送します"
+  },
+  "short": {
+   "card": "1002",
+   "down": false,
+   "code": 402,
+   "body": "残高が足りません"
+  },
+  "attack": {
+   "card": "あ",
+   "down": false,
+   "code": 503,
+   "body": "確かめられません。注文は受けていません"
+  },
+  "down_short": {
+   "card": "1002",
+   "down": true,
+   "code": 503,
+   "body": "確かめられません。注文は受けていません"
+  }
+ },
+ "error": "ValueError: invalid literal for int() with base 10: 'あ'",
+ "digits_first": {
+  "a": {
+   "card": "あ",
+   "down": false,
+   "code": 400,
+   "body": "数字で書いてください"
+  },
+  "square": {
+   "card": "²",
+   "down": false,
+   "code": 200,
+   "body": "支払い済み。ケーキを発送します",
+   "isdigit": true
+  },
+  "down_short": {
+   "card": "1002",
+   "down": true,
+   "code": 200,
+   "body": "支払い済み。ケーキを発送します"
+  }
+ }
+}
