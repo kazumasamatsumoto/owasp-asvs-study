@@ -5,6 +5,8 @@ import { C, mono, sans } from '../theme';
 export type Thumb = { cwe: string; title: string; hook: string; glyph: string; tags: string[] };
 
 const CYAN = '#38e1ff';
+/** 季節の帯（右上）。空にすると出ない。2026-12-25、ユーザー「サムネイルも年末年始にセキュリティを学ぼう的な感じにして」。年末年始（〜2027-01-03 公開分）が済んだら '' に戻す */
+export const SEASON = '年末年始にセキュリティを学ぼう';
 const LEFT_W = 700;
 const RIGHT_W = 440;
 
@@ -29,8 +31,15 @@ export const Thumbnail: React.FC<{ thumb: Thumb }> = ({ thumb }) => {
         <div style={{ fontFamily: mono, fontWeight: 800, fontSize: 60, color: '#fff', background: C.red, padding: '4px 22px', borderRadius: 10, transform: 'rotate(-3deg)', boxShadow: `6px 6px 0 ${C.gold}`, fontVariantLigatures: 'none' }}>
           {thumb.cwe}
         </div>
-        <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 40, color: C.dim }}>Webセキュリティ</div>
+        {/* 季節の帯を出すときは、重なるのでシリーズ名は出さない（帯に「セキュリティ」が入っている） */}
+        {SEASON ? null : <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 40, color: C.dim }}>Webセキュリティ</div>}
       </div>
+      {/* 右上: 季節の帯 */}
+      {SEASON ? (
+        <div lang="ja" style={{ position: 'absolute', right: 36, top: 44, fontFamily: sans, fontWeight: 900, fontSize: 42, color: '#fff', background: `linear-gradient(90deg, ${C.red}, #ff7a3d)`, border: `4px solid ${C.gold}`, borderRadius: 999, padding: '8px 26px', whiteSpace: 'nowrap', transform: 'rotate(2deg)', boxShadow: '6px 6px 0 #000' }}>
+          {SEASON}
+        </div>
+      ) : null}
       {/* 左: 弱点の名前と、ひとことの結果 */}
       <div lang="ja" style={{ position: 'absolute', left: 48, top: 170, width: LEFT_W }}>
         {lines.map((l) => (

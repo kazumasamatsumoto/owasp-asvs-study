@@ -141,7 +141,8 @@ YouTube Studio の「クリップとショート動画」は横の動画の中�
 - **YouTube で確かめる**：Studio の「コンテンツ」→「動画」で、各動画の公開設定が「スケジュール設定済み」になっていること。
 - **説明欄の控え**：`drafts/desc-<動画名>.txt`。アップロードし直すときはこれを貼る。
 - **作り直すとき**：`scripts/record-labNN.py` で記録 → `scripts/code-<動画名>.mjs` → `node scripts/verify-code.mjs` → `SPEED=1.05 node scripts/voice.mjs <動画名>` → 書き出し（上の「作り方」）。
-- **予約の空き**：枠は毎日 6:00 と 18:00。今から 6 時間以上先の枠のうち、`PUBLISH-SCHEDULE.json` にまだ無いものが「空き」。
+- **予約の空き**：枠は毎日 6:00 と 18:00。ふだんは 1 つの枠に 1 本。今から 6 時間以上先の枠のうち、`PUBLISH-SCHEDULE.json` にまだ無いものが「空き」。
+  **2026-12-26〜2027-01-03 の枠だけは、1 つの枠に 3 本まで入れる**（2026-12-25、ユーザー「セキュリティ解説は年末年始に一気に勉強したいからいい感じに公開して」）。この間は、`PUBLISH-SCHEDULE.json` に同じ日時が 3 本そろっていない枠が「空き」。同じ枠の動画は同じ日時で予約する。01-04 からは 1 枠 1 本に戻る。
 - **毎日の自動作成**：1 回の実行で、いちばん早い空きから 2 本作る。いちばん早い空きが 3 日以上先なら、作らずに終わる。
   PROGRESS.md に「未」の行が無ければ、CWE Top 25 や Web で重要な CWE から次のテーマを足してから作る。
 - **自動作成の仕組み**：[automation/daily.sh](automation/daily.sh) を launchd（[automation/com.owaps.security-videos.plist](automation/com.owaps.security-videos.plist)）が毎日 0:15 に呼び、`claude -p` を 1 本ずつ 2 回動かす。
