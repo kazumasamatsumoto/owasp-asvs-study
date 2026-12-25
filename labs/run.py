@@ -25,7 +25,7 @@ def main() -> int:
     os.environ["ASVS_LAB_TARGET"] = "solution" if args.solution else "exercise"
     lab_dirs = sorted(d for d in HERE.glob("lab*_*") if d.is_dir())
     if args.labs:
-        lab_dirs = [d for d in lab_dirs if any(d.name.startswith(x) for x in args.labs)]
+        lab_dirs = [d for d in lab_dirs if any(x in (d.name, d.name.split("_")[0]) for x in args.labs)]  # lab10 で lab100 まで動かさない
 
     total_ok = True
     for d in lab_dirs:

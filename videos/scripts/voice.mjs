@@ -1,6 +1,7 @@
 // 台本の yomi を読み上げ、public/voice/<動画>/<id>.wav と src/videos/<動画>/durations.json を作る。
 // 使い方: node scripts/voice.mjs <動画の名前（vit・vitShort・kar）>
 //   既定は VOICEVOX（手元のエンジン http://127.0.0.1:50021）の「青山龍星」。
+//   ONLY=hook,fix のように id を渡すと、その行だけ作り直す（ほかの長さは durations.json のものを残す）。
 //   ENGINE=say で macOS の say（仮の声）に切り替える。SPEAKER・STYLE・SPEED で声と速さを変える。
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -45,8 +46,9 @@ function say(text, wav) {
 }
 
 const speaker = engine === 'voicevox' ? await voicevoxSpeaker() : null;
-const durations = {};
-for (const { id, yomi } of lines) {
+const only = process.env.ONLY?.split(',');
+const durations = only ? JSON.parse(readFileSync(`src/videos/${name}/durations.json`, 'utf8')) : {};
+for (const { id, yomi } of lines.filter((l) => !only || only.includes(l.id))) {
   const wav = `public/voice/${name}/${id}.wav`;
   if (engine === 'voicevox') await voicevox(yomi, wav, speaker);
   else say(yomi, wav);
