@@ -88,4 +88,5 @@ export const THUMBS: Record<string, Thumb> = {
   fakePhoto: { cwe: 'CWE-451', title: '写真に見える\nプログラム', hook: '住所録120人分が読まれる', glyph: '.jpg≠.exe', tags: ['年賀状', '拡張子', 'MIME', 'WhatsApp'] },
   promptInjection: { cwe: 'CWE-1427', title: 'AI への\n指示の混入', hook: '要約を頼んだだけで漏れる', glyph: 'AI へ：', tags: ['生成 AI', 'メール', '要約', 'Copilot'] },
   lookalikeLink: { cwe: 'CWE-1007', title: '見た目が同じ\n別のURL', hook: '偽の店にカード番号', glyph: 'o ≠ \u043e', tags: ['フィッシング', 'おせち', 'xn--', 'Chrome'] },
+  fakeUpdate: { cwe: 'CWE-494', title: '自動更新の\n乗っ取り', hook: 'パスワード32件が外へ', glyph: '2.0→2.1', tags: ['更新', '署名', '年賀状', 'Notepad++'] },
 };

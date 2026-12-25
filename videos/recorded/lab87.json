@@ -1,0 +1,72 @@
+{
+ "exercise": {
+  "real": {
+   "result": "2.1 に更新しました",
+   "version": "2.1",
+   "leaked": 0,
+   "file": {
+    "app": "はがき屋",
+    "version": "2.1",
+    "adds": "新しい年賀状の絵"
+   }
+  },
+  "fake": {
+   "result": "2.1 に更新しました",
+   "version": "2.1",
+   "leaked": 32,
+   "file": {
+    "app": "はがき屋",
+    "version": "2.1",
+    "adds": "新しい年賀状の絵",
+    "sends": "保存したパスワード"
+   }
+  },
+  "old": {
+   "result": "1.9 に更新しました",
+   "version": "1.9",
+   "leaked": 0,
+   "file": {
+    "app": "はがき屋",
+    "version": "1.9",
+    "adds": "干支の絵"
+   }
+  }
+ },
+ "solution": {
+  "real": {
+   "result": "2.1 に更新しました",
+   "version": "2.1",
+   "leaked": 0,
+   "file": {
+    "app": "はがき屋",
+    "version": "2.1",
+    "adds": "新しい年賀状の絵"
+   }
+  },
+  "fake": {
+   "result": "作者の署名がないので、入れません",
+   "version": "2.0",
+   "leaked": 0,
+   "file": {
+    "app": "はがき屋",
+    "version": "2.1",
+    "adds": "新しい年賀状の絵",
+    "sends": "保存したパスワード"
+   }
+  },
+  "old": {
+   "result": "作者の署名がないので、入れません",
+   "version": "2.0",
+   "leaked": 0,
+   "file": {
+    "app": "はがき屋",
+    "version": "1.9",
+    "adds": "干支の絵"
+   }
+  }
+ },
+ "hash": {
+  "told": "9488397a8ad603cf1028e5aaef4e25fbe29d84a281d628544d78948ddbfe1f52",
+  "got": "9488397a8ad603cf1028e5aaef4e25fbe29d84a281d628544d78948ddbfe1f52"
+ }
+}
