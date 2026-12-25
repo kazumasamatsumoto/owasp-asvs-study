@@ -1,0 +1,202 @@
+{
+ "exercise": {
+  "normal": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "1.4.0",
+     "shelf": "社内"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": []
+  },
+  "attack": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "99.0.0",
+     "shelf": "外",
+     "sends": "お店の鍵"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": [
+    "決済の鍵",
+    "会員データベースのパスワード",
+    "メールの鍵",
+    "配送会社の鍵",
+    "写真置き場の鍵"
+   ]
+  },
+  "empty": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "99.0.0",
+     "shelf": "外",
+     "sends": "お店の鍵"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": [
+    "決済の鍵",
+    "会員データベースのパスワード",
+    "メールの鍵",
+    "配送会社の鍵",
+    "写真置き場の鍵"
+   ]
+  }
+ },
+ "solution": {
+  "normal": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "1.4.0",
+     "shelf": "社内"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": []
+  },
+  "attack": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "1.4.0",
+     "shelf": "社内"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": []
+  },
+  "empty": {
+   "result": "maruyama-price が見つからないので、止めました",
+   "parts": [],
+   "leaked": []
+  }
+ },
+ "fallback": {
+  "normal": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "1.4.0",
+     "shelf": "社内"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": []
+  },
+  "attack": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "1.4.0",
+     "shelf": "社内"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": []
+  },
+  "empty": {
+   "result": "3 個の部品を入れました",
+   "parts": [
+    {
+     "name": "maruyama-price",
+     "version": "99.0.0",
+     "shelf": "外",
+     "sends": "お店の鍵"
+    },
+    {
+     "name": "calendar-parts",
+     "version": "2.10.0",
+     "shelf": "外"
+    },
+    {
+     "name": "photo-frame",
+     "version": "5.0.2",
+     "shelf": "外"
+    }
+   ],
+   "leaked": [
+    "決済の鍵",
+    "会員データベースのパスワード",
+    "メールの鍵",
+    "配送会社の鍵",
+    "写真置き場の鍵"
+   ]
+  }
+ }
+}

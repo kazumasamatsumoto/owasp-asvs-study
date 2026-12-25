@@ -240,6 +240,7 @@ import { SCRIPT as PROMPT_INJECTION } from './videos/promptInjection/script';
 import { SCRIPT as LOOKALIKE_LINK } from './videos/lookalikeLink/script';
 import { SCRIPT as FAKE_UPDATE } from './videos/fakeUpdate/script';
 import { SCRIPT as INTERNAL_HEADER } from './videos/internalHeader/script';
+import { SCRIPT as SAME_NAME } from './videos/sameName/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -250,6 +251,7 @@ import { SCENES as PROMPT_INJECTION_SCENES } from './videos/promptInjection/Scen
 import { SCENES as LOOKALIKE_LINK_SCENES } from './videos/lookalikeLink/Scenes';
 import { SCENES as FAKE_UPDATE_SCENES } from './videos/fakeUpdate/Scenes';
 import { SCENES as INTERNAL_HEADER_SCENES } from './videos/internalHeader/Scenes';
+import { SCENES as SAME_NAME_SCENES } from './videos/sameName/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -260,6 +262,7 @@ import promptInjectionDurations from './videos/promptInjection/durations.json';
 import lookalikeLinkDurations from './videos/lookalikeLink/durations.json';
 import fakeUpdateDurations from './videos/fakeUpdate/durations.json';
 import internalHeaderDurations from './videos/internalHeader/durations.json';
+import sameNameDurations from './videos/sameName/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -363,6 +366,7 @@ const promptInjection = makeVideo('promptInjection', PROMPT_INJECTION, PROMPT_IN
 const lookalikeLink = makeVideo('lookalikeLink', LOOKALIKE_LINK, LOOKALIKE_LINK_SCENES, lookalikeLinkDurations, { credit });
 const fakeUpdate = makeVideo('fakeUpdate', FAKE_UPDATE, FAKE_UPDATE_SCENES, fakeUpdateDurations, { credit });
 const internalHeader = makeVideo('internalHeader', INTERNAL_HEADER, INTERNAL_HEADER_SCENES, internalHeaderDurations, { credit });
+const sameName = makeVideo('sameName', SAME_NAME, SAME_NAME_SCENES, sameNameDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -455,6 +459,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LookalikeLink" component={lookalikeLink.Video} durationInFrames={lookalikeLink.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="FakeUpdate" component={fakeUpdate.Video} durationInFrames={fakeUpdate.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="InternalHeader" component={internalHeader.Video} durationInFrames={internalHeader.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SameName" component={sameName.Video} durationInFrames={sameName.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
