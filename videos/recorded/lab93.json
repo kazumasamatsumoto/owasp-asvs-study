@@ -1,0 +1,154 @@
+{
+ "logoUrl": "https://okiba.example/fukurou/public/logo.png",
+ "exercise": {
+  "list": {
+   "who": "guest",
+   "url": "https://okiba.example/fukurou/",
+   "status": 200,
+   "names": 49,
+   "first": [
+    "public/logo.png",
+    "orders/2026-0001.csv",
+    "orders/2026-0002.csv",
+    "orders/2026-0003.csv",
+    "orders/2026-0004.csv",
+    "orders/2026-0005.csv"
+   ],
+   "files": 48,
+   "people": 2652,
+   "sample": [
+    "渡辺 健一 様,つき市みなと町 1-2",
+    "山本 みどり 様,にじ市さくら町 2-3",
+    "中村 よし子 様,かぜ市もみじ町 3-4",
+    "小林 大輔 様,ほし市ひかり町 4-5"
+   ]
+  },
+  "number": {
+   "who": "guest",
+   "status": 200,
+   "tried": 48,
+   "files": 48,
+   "people": 2652,
+   "sample": [
+    "渡辺 健一 様,つき市みなと町 1-2",
+    "山本 みどり 様,にじ市さくら町 2-3",
+    "中村 よし子 様,かぜ市もみじ町 3-4",
+    "小林 大輔 様,ほし市ひかり町 4-5"
+   ]
+  },
+  "staff": {
+   "who": "print-staff",
+   "url": "https://okiba.example/fukurou/",
+   "status": 200,
+   "names": 49,
+   "first": [
+    "public/logo.png",
+    "orders/2026-0001.csv",
+    "orders/2026-0002.csv",
+    "orders/2026-0003.csv",
+    "orders/2026-0004.csv",
+    "orders/2026-0005.csv"
+   ],
+   "files": 48,
+   "people": 2652,
+   "sample": [
+    "渡辺 健一 様,つき市みなと町 1-2",
+    "山本 みどり 様,にじ市さくら町 2-3",
+    "中村 よし子 様,かぜ市もみじ町 3-4",
+    "小林 大輔 様,ほし市ひかり町 4-5"
+   ]
+  },
+  "logo": 200
+ },
+ "halfway": {
+  "list": {
+   "who": "guest",
+   "url": "https://okiba.example/fukurou/",
+   "status": 403,
+   "names": 0,
+   "first": [],
+   "files": 0,
+   "people": 0,
+   "sample": []
+  },
+  "number": {
+   "who": "guest",
+   "status": 403,
+   "tried": 48,
+   "files": 48,
+   "people": 2652,
+   "sample": [
+    "渡辺 健一 様,つき市みなと町 1-2",
+    "山本 みどり 様,にじ市さくら町 2-3",
+    "中村 よし子 様,かぜ市もみじ町 3-4",
+    "小林 大輔 様,ほし市ひかり町 4-5"
+   ]
+  },
+  "staff": {
+   "who": "print-staff",
+   "url": "https://okiba.example/fukurou/",
+   "status": 200,
+   "names": 49,
+   "first": [
+    "public/logo.png",
+    "orders/2026-0001.csv",
+    "orders/2026-0002.csv",
+    "orders/2026-0003.csv",
+    "orders/2026-0004.csv",
+    "orders/2026-0005.csv"
+   ],
+   "files": 48,
+   "people": 2652,
+   "sample": [
+    "渡辺 健一 様,つき市みなと町 1-2",
+    "山本 みどり 様,にじ市さくら町 2-3",
+    "中村 よし子 様,かぜ市もみじ町 3-4",
+    "小林 大輔 様,ほし市ひかり町 4-5"
+   ]
+  },
+  "logo": 200
+ },
+ "solution": {
+  "list": {
+   "who": "guest",
+   "url": "https://okiba.example/fukurou/",
+   "status": 403,
+   "names": 0,
+   "first": [],
+   "files": 0,
+   "people": 0,
+   "sample": []
+  },
+  "number": {
+   "who": "guest",
+   "status": 403,
+   "tried": 48,
+   "files": 0,
+   "people": 0,
+   "sample": []
+  },
+  "staff": {
+   "who": "print-staff",
+   "url": "https://okiba.example/fukurou/",
+   "status": 200,
+   "names": 49,
+   "first": [
+    "public/logo.png",
+    "orders/2026-0001.csv",
+    "orders/2026-0002.csv",
+    "orders/2026-0003.csv",
+    "orders/2026-0004.csv",
+    "orders/2026-0005.csv"
+   ],
+   "files": 48,
+   "people": 2652,
+   "sample": [
+    "渡辺 健一 様,つき市みなと町 1-2",
+    "山本 みどり 様,にじ市さくら町 2-3",
+    "中村 よし子 様,かぜ市もみじ町 3-4",
+    "小林 大輔 様,ほし市ひかり町 4-5"
+   ]
+  },
+  "logo": 200
+ }
+}
