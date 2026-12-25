@@ -1,0 +1,101 @@
+{
+ "shop": "info@fukudaya.example",
+ "sent": {
+  "normal": {
+   "raw": "email=hanako%40example.com&message=%E3%81%AE%E3%81%97%E9%A4%85%E3%81%AF%E3%80%8130%20%E6%9",
+   "email_lines": [
+    "hanako@example.com"
+   ],
+   "message": "のし餅は、30 日に受け取れますか？"
+  },
+  "attack": {
+   "raw": "email=taro%40example.com%0D%0ABcc%3A%20user001%40example.com%2C%20user002%40example.com%2C",
+   "email_lines": [
+    "taro@example.com",
+    "Bcc: user001@example.com, user002@example.com, user003@examp"
+   ],
+   "message": "【福田屋】お年玉 1 万円プレゼント！ 受け取りはこちら https://otoshidama.example/"
+  }
+ },
+ "exercise": {
+  "normal": {
+   "screen": "お問い合わせを送りました",
+   "head": [
+    "From: info@fukudaya.example",
+    "To: info@fukudaya.example",
+    "Subject: 福田屋 お問い合わせ",
+    "Reply-To: hanako@example.com"
+   ],
+   "shop": true,
+   "others": 0,
+   "first": [],
+   "mail": {
+    "from": "info@fukudaya.example",
+    "subject": "福田屋 お問い合わせ",
+    "reply_to": "hanako@example.com",
+    "body": "のし餅は、30 日に受け取れますか？"
+   }
+  },
+  "attack": {
+   "screen": "お問い合わせを送りました",
+   "head": [
+    "From: info@fukudaya.example",
+    "To: info@fukudaya.example",
+    "Subject: 福田屋 お問い合わせ",
+    "Reply-To: taro@example.com",
+    "Bcc: user001@example.com, user002@example.com, user003@examp"
+   ],
+   "shop": true,
+   "others": 120,
+   "first": [
+    "user001@example.com",
+    "user002@example.com",
+    "user003@example.com"
+   ],
+   "mail": {
+    "from": "info@fukudaya.example",
+    "subject": "福田屋 お問い合わせ",
+    "reply_to": "taro@example.com",
+    "body": "【福田屋】お年玉 1 万円プレゼント！ 受け取りはこちら https://otoshidama.example/"
+   },
+   "mail_other": {
+    "from": "info@fukudaya.example",
+    "subject": "福田屋 お問い合わせ",
+    "reply_to": "taro@example.com",
+    "body": "【福田屋】お年玉 1 万円プレゼント！ 受け取りはこちら https://otoshidama.example/"
+   }
+  }
+ },
+ "solution": {
+  "normal": {
+   "screen": "お問い合わせを送りました",
+   "head": [
+    "From: info@fukudaya.example",
+    "To: info@fukudaya.example",
+    "Subject: =?utf-8?b?56aP55Sw5bGLIOOBiuWVj+OBhOWQiOOCj+OBmw==?",
+    "Reply-To: hanako@example.com",
+    "Content-Type: text/plain; charset=\"utf-8\"",
+    "Content-Transfer-Encoding: base64",
+    "MIME-Version: 1.0"
+   ],
+   "shop": true,
+   "others": 0,
+   "first": [],
+   "mail": {
+    "from": "info@fukudaya.example",
+    "subject": "福田屋 お問い合わせ",
+    "reply_to": "hanako@example.com",
+    "body": "のし餅は、30 日に受け取れますか？"
+   }
+  },
+  "attack": {
+   "screen": "メールアドレスを確かめてください",
+   "head": [],
+   "shop": false,
+   "others": 0,
+   "first": [],
+   "mail": null
+  }
+ },
+ "part": "ValueError: Header values may not contain linefeed or carriage return characters"
+}
