@@ -66,4 +66,5 @@ export const THUMBS: Record<string, Thumb> = {
   skipSecondStep: { cwe: 'CWE-288', title: '二段階認証\nを飛ばす', hook: '6桁の番号なしで開く', glyph: '/mypage', tags: ['ログイン', 'セッション', 'WordPress'] },
   corsReflect: { cwe: 'CWE-942', title: 'CORS の\n許可しすぎ', hook: '懸賞ページに住所が渡る', glyph: 'Origin', tags: ['CORS', 'Cookie', 'Langflow'] },
   exposedGit: { cwe: 'CWE-527', title: '.git の\n公開', hook: '消した決済の鍵が出てくる', glyph: '/.git/', tags: ['git', 'デプロイ', 'コミット履歴'] },
+  argumentInjection: { cwe: 'CWE-88', title: '引数\nインジェクション', hook: '名前の欄だけで店長になる', glyph: '-f', tags: ['コマンド', 'ログイン', 'telnetd'] },
 };

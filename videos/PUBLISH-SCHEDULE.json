@@ -62,5 +62,6 @@
   { "id": "hI3k0oKqTS8", "video": "certificateCheck", "cwe": "CWE-295", "at": "2026-12-26T18:00:00+09:00" },
   { "id": "UoAQzbLvwos", "video": "skipSecondStep", "cwe": "CWE-288", "at": "2026-12-27T06:00:00+09:00" },
   { "id": "u2NSlRTqFWA", "video": "corsReflect", "cwe": "CWE-942", "at": "2026-12-27T18:00:00+09:00" },
-  { "id": "8LtVIMHNGV4", "video": "exposedGit", "cwe": "CWE-527", "at": "2026-12-28T06:00:00+09:00" }
+  { "id": "8LtVIMHNGV4", "video": "exposedGit", "cwe": "CWE-527", "at": "2026-12-28T06:00:00+09:00" },
+  { "id": "P6VXnzvZqxU", "video": "argumentInjection", "cwe": "CWE-88", "at": "2026-12-28T18:00:00+09:00" }
 ]

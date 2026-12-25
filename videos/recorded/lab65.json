@@ -1,0 +1,58 @@
+{
+ "exercise": {
+  "hanako": {
+   "name": "hanako",
+   "password": "sakura-2031",
+   "result": "ログイン：hanako"
+  },
+  "wrong": {
+   "name": "tencho",
+   "password": "xxxx",
+   "result": "名前かパスワードが違います"
+  },
+  "semi": {
+   "name": "tencho; id",
+   "password": "",
+   "result": "名前かパスワードが違います"
+  },
+  "attack": {
+   "name": "-ftencho",
+   "password": "",
+   "result": "ログイン：tencho（パスワードは聞いていない）"
+  }
+ },
+ "solution": {
+  "hanako": {
+   "name": "hanako",
+   "password": "sakura-2031",
+   "result": "ログイン：hanako"
+  },
+  "wrong": {
+   "name": "tencho",
+   "password": "xxxx",
+   "result": "名前かパスワードが違います"
+  },
+  "semi": {
+   "name": "tencho; id",
+   "password": "",
+   "result": "その名前は使えません"
+  },
+  "attack": {
+   "name": "-ftencho",
+   "password": "",
+   "result": "その名前は使えません"
+  }
+ },
+ "dashes": {
+  "args": [
+   "--",
+   "-ftencho"
+  ],
+  "result": "名前かパスワードが違います"
+ },
+ "quote": {
+  "before": "-ftencho",
+  "after": "-ftencho",
+  "result": "ログイン：tencho（パスワードは聞いていない）"
+ }
+}

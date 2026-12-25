@@ -2,7 +2,7 @@
 
 次に作るのは、「状態」が「未」の最初の行です。順番は Web 開発で特に重要な CWE（[CWE Top 25](../docs/reference/cwe-top25.md) の ● の行）を、対応する Lab があるものから先に作ります。
 
-再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 64 本、公開日の古い順）
+再生リスト：[Webセキュリティを1本ずつ学ぶ（CWE と実際の事件）](https://www.youtube.com/playlist?list=PLeIBIw6LpdwQ)（本編 65 本、公開日の古い順）
 
 | # | テーマ | CWE | 題材（記録を録るもの） | 動画名 | 状態 | YouTube | 長さ | 公開 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,6 +70,7 @@
 | 62 | 二段階認証を飛ばす（パスワードだけでログイン済みになり、6 桁の番号を入れずに、花子さんのマイページが開く） | CWE-288 | labs/lab62 | skipSecondStep | 予約済 | [UoAQzbLvwos](https://youtu.be/UoAQzbLvwos) | 4:54 | 2026-12-27 6:00 |
 | 63 | CORS の許可しすぎ（名乗ったサイトをそのまま許可して、懸賞のページを開いただけで、お店の会員情報が懸賞のページに読まれる） | CWE-942 | labs/lab63 | corsReflect | 予約済 | [u2NSlRTqFWA](https://youtu.be/u2NSlRTqFWA) | 4:37 | 2026-12-27 18:00 |
 | 64 | 公開フォルダに残った .git（作業フォルダをまるごと公開して、消したはずの決済の鍵が、サイトの URL から出てくる） | CWE-527 | labs/lab64 | exposedGit | 予約済 | [8LtVIMHNGV4](https://youtu.be/8LtVIMHNGV4) | 4:45 | 2026-12-28 6:00 |
+| 65 | 引数インジェクション（シェルを使わなくても、名前の欄に -ftencho と書くだけで、パスワードなしで店長になる） | CWE-88 | labs/lab65 | argumentInjection | 予約済 | [P6VXnzvZqxU](https://youtu.be/P6VXnzvZqxU) | 4:34 | 2026-12-28 18:00 |
 
 ## ショート
 

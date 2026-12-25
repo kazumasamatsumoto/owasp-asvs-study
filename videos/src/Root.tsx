@@ -188,6 +188,9 @@ import corsReflectDurations from './videos/corsReflect/durations.json';
 import { SCRIPT as EXPOSED_GIT } from './videos/exposedGit/script';
 import { SCENES as EXPOSED_GIT_SCENES } from './videos/exposedGit/Scenes';
 import exposedGitDurations from './videos/exposedGit/durations.json';
+import { SCRIPT as ARGUMENT_INJECTION } from './videos/argumentInjection/script';
+import { SCENES as ARGUMENT_INJECTION_SCENES } from './videos/argumentInjection/Scenes';
+import argumentInjectionDurations from './videos/argumentInjection/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -267,6 +270,7 @@ const certificateCheck = makeVideo('certificateCheck', CERTIFICATE_CHECK, CERTIF
 const skipSecondStep = makeVideo('skipSecondStep', SKIP_SECOND_STEP, SKIP_SECOND_STEP_SCENES, skipSecondStepDurations, { credit });
 const corsReflect = makeVideo('corsReflect', CORS_REFLECT, CORS_REFLECT_SCENES, corsReflectDurations, { credit });
 const exposedGit = makeVideo('exposedGit', EXPOSED_GIT, EXPOSED_GIT_SCENES, exposedGitDurations, { credit });
+const argumentInjection = makeVideo('argumentInjection', ARGUMENT_INJECTION, ARGUMENT_INJECTION_SCENES, argumentInjectionDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -335,6 +339,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SkipSecondStep" component={skipSecondStep.Video} durationInFrames={skipSecondStep.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CorsReflect" component={corsReflect.Video} durationInFrames={corsReflect.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ExposedGit" component={exposedGit.Video} durationInFrames={exposedGit.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="ArgumentInjection" component={argumentInjection.Video} durationInFrames={argumentInjection.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
