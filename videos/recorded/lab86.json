@@ -1,0 +1,80 @@
+{
+ "exercise": {
+  "shop": {
+   "url": "https://osechi.example/pay",
+   "label": "osechi.example",
+   "asked": [],
+   "result": "いつものお店",
+   "cards": {
+    "いつものお店": 1,
+    "そっくりな偽物": 0,
+    "日本語の名前のお店": 0
+   }
+  },
+  "one": {
+   "url": "https://оsechi.example/pay",
+   "label": "оsechi.example",
+   "asked": [],
+   "result": "そっくりな偽物",
+   "cards": {
+    "いつものお店": 0,
+    "そっくりな偽物": 1,
+    "日本語の名前のお店": 0
+   }
+  },
+  "all": {
+   "url": "https://оѕесһі.example/pay",
+   "label": "оѕесһі.example",
+   "asked": [],
+   "result": "そっくりな偽物",
+   "cards": {
+    "いつものお店": 0,
+    "そっくりな偽物": 1,
+    "日本語の名前のお店": 0
+   }
+  }
+ },
+ "solution": {
+  "shop": {
+   "url": "https://osechi.example/pay",
+   "label": "osechi.example",
+   "asked": [],
+   "result": "いつものお店",
+   "cards": {
+    "いつものお店": 1,
+    "そっくりな偽物": 0,
+    "日本語の名前のお店": 0
+   }
+  },
+  "one": {
+   "url": "https://оsechi.example/pay",
+   "label": "xn--sechi-iye.example",
+   "asked": [
+    "xn--sechi-iye.example"
+   ],
+   "result": "開きませんでした",
+   "cards": {
+    "いつものお店": 0,
+    "そっくりな偽物": 0,
+    "日本語の名前のお店": 0
+   }
+  },
+  "all": {
+   "url": "https://оѕесһі.example/pay",
+   "label": "xn--e1ark2fh91d.example",
+   "asked": [
+    "xn--e1ark2fh91d.example"
+   ],
+   "result": "開きませんでした",
+   "cards": {
+    "いつものお店": 0,
+    "そっくりな偽物": 0,
+    "日本語の名前のお店": 0
+   }
+  }
+ },
+ "codes": {
+  "shop": "U+006F",
+  "one": "U+043E"
+ }
+}
