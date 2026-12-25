@@ -81,4 +81,5 @@ export const THUMBS: Record<string, Thumb> = {
   defaultPassword: { cwe: 'CWE-1393', title: '買ったままの\nパスワード', hook: 'お店のカメラが丸見え', glyph: 'admin1234', tags: ['初期設定', '説明書', '水道施設', 'PLC'] },
   alternateName: { cwe: 'CWE-289', title: '全角の名前で\n乗っ取り', hook: '登録しただけで他人のページ', glyph: 'ａ＝a', tags: ['会員登録', '半角', 'Unicode', 'Django'] },
   integerOverflow: { cwe: 'CWE-190', title: '整数の\n桁あふれ', hook: '800ポイントで43億円分', glyph: '2^32 → 0', tags: ['32ビット', 'ポイント', '上限', '暗号資産'] },
+  ldapInjection: { cwe: 'CWE-90', title: 'LDAP\nインジェクション', hook: '「います」で番号がばれる', glyph: ')(pin=7*', tags: ['社員名簿', '暗証番号', '26回', 'OpenAM'] },
 };

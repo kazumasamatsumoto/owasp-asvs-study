@@ -1,0 +1,232 @@
+{
+ "exercise": {
+  "normal": [
+   {
+    "input": "shacho",
+    "condition": "(&(uid=shacho)(cn=*))",
+    "answer": "います"
+   },
+   {
+    "input": "jiro",
+    "condition": "(&(uid=jiro)(cn=*))",
+    "answer": "いません"
+   }
+  ],
+  "attack": {
+   "count": 26,
+   "found": "7294",
+   "rows": [
+    {
+     "input": "shacho)(doorPin=0*",
+     "condition": "(&(uid=shacho)(doorPin=0*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=1*",
+     "condition": "(&(uid=shacho)(doorPin=1*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=2*",
+     "condition": "(&(uid=shacho)(doorPin=2*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=3*",
+     "condition": "(&(uid=shacho)(doorPin=3*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=4*",
+     "condition": "(&(uid=shacho)(doorPin=4*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=5*",
+     "condition": "(&(uid=shacho)(doorPin=5*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=6*",
+     "condition": "(&(uid=shacho)(doorPin=6*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=7*",
+     "condition": "(&(uid=shacho)(doorPin=7*)(cn=*))",
+     "answer": "います"
+    },
+    {
+     "input": "shacho)(doorPin=70*",
+     "condition": "(&(uid=shacho)(doorPin=70*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=71*",
+     "condition": "(&(uid=shacho)(doorPin=71*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=72*",
+     "condition": "(&(uid=shacho)(doorPin=72*)(cn=*))",
+     "answer": "います"
+    },
+    {
+     "input": "shacho)(doorPin=720*",
+     "condition": "(&(uid=shacho)(doorPin=720*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=721*",
+     "condition": "(&(uid=shacho)(doorPin=721*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=722*",
+     "condition": "(&(uid=shacho)(doorPin=722*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=723*",
+     "condition": "(&(uid=shacho)(doorPin=723*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=724*",
+     "condition": "(&(uid=shacho)(doorPin=724*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=725*",
+     "condition": "(&(uid=shacho)(doorPin=725*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=726*",
+     "condition": "(&(uid=shacho)(doorPin=726*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=727*",
+     "condition": "(&(uid=shacho)(doorPin=727*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=728*",
+     "condition": "(&(uid=shacho)(doorPin=728*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=729*",
+     "condition": "(&(uid=shacho)(doorPin=729*)(cn=*))",
+     "answer": "います"
+    },
+    {
+     "input": "shacho)(doorPin=7290*",
+     "condition": "(&(uid=shacho)(doorPin=7290*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=7291*",
+     "condition": "(&(uid=shacho)(doorPin=7291*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=7292*",
+     "condition": "(&(uid=shacho)(doorPin=7292*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=7293*",
+     "condition": "(&(uid=shacho)(doorPin=7293*)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=7294*",
+     "condition": "(&(uid=shacho)(doorPin=7294*)(cn=*))",
+     "answer": "います"
+    }
+   ]
+  },
+  "star": {
+   "input": "*",
+   "condition": "(&(uid=*)(cn=*))",
+   "answer": "います"
+  }
+ },
+ "solution": {
+  "normal": [
+   {
+    "input": "shacho",
+    "condition": "(&(uid=shacho)(cn=*))",
+    "answer": "います"
+   },
+   {
+    "input": "jiro",
+    "condition": "(&(uid=jiro)(cn=*))",
+    "answer": "いません"
+   }
+  ],
+  "attack": {
+   "count": 10,
+   "found": "",
+   "rows": [
+    {
+     "input": "shacho)(doorPin=0*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=0\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=1*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=1\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=2*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=2\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=3*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=3\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=4*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=4\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=5*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=5\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=6*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=6\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=7*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=7\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=8*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=8\\2a)(cn=*))",
+     "answer": "いません"
+    },
+    {
+     "input": "shacho)(doorPin=9*",
+     "condition": "(&(uid=shacho\\29\\28doorPin=9\\2a)(cn=*))",
+     "answer": "いません"
+    }
+   ]
+  },
+  "star": {
+   "input": "*",
+   "condition": "(&(uid=\\2a)(cn=*))",
+   "answer": "いません"
+  }
+ }
+}
