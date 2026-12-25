@@ -99,6 +99,7 @@
 | 91 | 別の窓からの知らせ（おみくじのページのリンクから本物のお店を開くと、後ろのページが届け先をこっそり書き換えて、花子さんが買った 12,800 円のかにが、知らない人の家に送られる） | CWE-346 | labs/lab91 | windowMessage | 上げ待ち（題: 別の窓からの知らせ｜本物の店で買ったかにが知らない人の家に【CWE-346】、説明: drafts/desc-windowMessage.txt、サムネイル: out/thumbs/windowMessage.png、動画: out/windowMessage.mp4） | — | 4:17 | 未予約 |
 | 92 | DNS リバインディング（占いのページを開いただけで、家の Wi-Fi の中の写真置き場から、家族の写真 240 枚が、知らない人に渡る） | CWE-350 | labs/lab92 | dnsRebinding | 上げ待ち（題: DNS リバインディング｜占いのページを開くと家の写真240枚が漏れる【CWE-350】、説明: drafts/desc-dnsRebinding.txt、サムネイル: out/thumbs/dnsRebinding.png、動画: out/dnsRebinding.mp4） | — | 4:25 | 未予約 |
 | 93 | だれでも見られるクラウドの置き場（お店のロゴの URL の最後を消すだけで、年賀状の宛名印刷のお店から、2,652 人分の名前と住所が、パスワードなしで読まれる） | CWE-732 | labs/lab93 | publicBucket | 上げ待ち（題: だれでも見られる置き場｜年賀状の宛名2,652人分が丸見え【CWE-732】、説明: drafts/desc-publicBucket.txt、サムネイル: out/thumbs/publicBucket.png、動画: out/publicBucket.mp4） | — | 4:27 | 未予約 |
+| 94 | 【事件編】React2Shell（申込書に書かれた名前をそのまま呼ぶと、ログインの前の 1 通で、サーバーでコマンドが動き、スキー場の予約 318 人分が読まれ、トップページも書き換わる） | CWE-502（CVE-2025-55182） | labs/lab94 | react2shell | 上げ待ち（題: React2Shell｜1通送るだけで予約318人分が漏れる【CVE-2025-55182】、説明: drafts/desc-react2shell.txt、サムネイル: out/thumbs/react2shell.png、動画: out/react2shell.mp4） | — | 4:34 | 未予約 |
 
 ## ショート
 

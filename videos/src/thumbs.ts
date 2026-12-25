@@ -95,4 +95,5 @@ export const THUMBS: Record<string, Thumb> = {
   windowMessage: { cwe: 'CWE-346', title: '別の窓から\nの知らせ', hook: 'かにが知らない人の家に', glyph: 'postMessage', tags: ['origin', 'おみくじ', '届け先', 'Jetpack'] },
   dnsRebinding: { cwe: 'CWE-350', title: '占いを見た\nだけなのに', hook: '家の写真240枚が漏れる', glyph: '192.168.1.20', tags: ['DNS リバインディング', 'Host', 'MCP', 'AI'] },
   publicBucket: { cwe: 'CWE-732', title: 'だれでも\n見られる置き場', hook: '2,652人分の住所が丸見え', glyph: '"who": "*"', tags: ['クラウド', '年賀状', '公開設定', 'VitaFit'] },
+  react2shell: { cwe: 'CWE-502', title: 'React2\nShell', hook: '1通でサーバー乗っ取り', glyph: '⚛ → $_', tags: ['事件編', 'CVE-2025-55182', 'CVSS 10.0'] },
 };

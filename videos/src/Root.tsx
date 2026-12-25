@@ -245,6 +245,7 @@ import { SCRIPT as MAIL_HEADER } from './videos/mailHeader/script';
 import { SCRIPT as WINDOW_MESSAGE } from './videos/windowMessage/script';
 import { SCRIPT as DNS_REBINDING } from './videos/dnsRebinding/script';
 import { SCRIPT as PUBLIC_BUCKET } from './videos/publicBucket/script';
+import { SCRIPT as REACT2SHELL } from './videos/react2shell/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -260,6 +261,7 @@ import { SCENES as MAIL_HEADER_SCENES } from './videos/mailHeader/Scenes';
 import { SCENES as WINDOW_MESSAGE_SCENES } from './videos/windowMessage/Scenes';
 import { SCENES as DNS_REBINDING_SCENES } from './videos/dnsRebinding/Scenes';
 import { SCENES as PUBLIC_BUCKET_SCENES } from './videos/publicBucket/Scenes';
+import { SCENES as REACT2SHELL_SCENES } from './videos/react2shell/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -275,6 +277,7 @@ import mailHeaderDurations from './videos/mailHeader/durations.json';
 import windowMessageDurations from './videos/windowMessage/durations.json';
 import dnsRebindingDurations from './videos/dnsRebinding/durations.json';
 import publicBucketDurations from './videos/publicBucket/durations.json';
+import react2shellDurations from './videos/react2shell/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -383,6 +386,7 @@ const mailHeader = makeVideo('mailHeader', MAIL_HEADER, MAIL_HEADER_SCENES, mail
 const windowMessage = makeVideo('windowMessage', WINDOW_MESSAGE, WINDOW_MESSAGE_SCENES, windowMessageDurations, { credit });
 const dnsRebinding = makeVideo('dnsRebinding', DNS_REBINDING, DNS_REBINDING_SCENES, dnsRebindingDurations, { credit });
 const publicBucket = makeVideo('publicBucket', PUBLIC_BUCKET, PUBLIC_BUCKET_SCENES, publicBucketDurations, { credit });
+const react2shell = makeVideo('react2shell', REACT2SHELL, REACT2SHELL_SCENES, react2shellDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -480,6 +484,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="WindowMessage" component={windowMessage.Video} durationInFrames={windowMessage.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="DnsRebinding" component={dnsRebinding.Video} durationInFrames={dnsRebinding.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PublicBucket" component={publicBucket.Video} durationInFrames={publicBucket.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="React2Shell" component={react2shell.Video} durationInFrames={react2shell.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
