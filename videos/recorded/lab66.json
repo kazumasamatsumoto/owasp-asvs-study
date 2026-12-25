@@ -1,0 +1,75 @@
+{
+ "exercise": {
+  "menu": {
+   "path": "/menu",
+   "user": null,
+   "code": 200,
+   "body": "本日のパン：あんパン 180円"
+  },
+  "lower": {
+   "path": "/admin/orders",
+   "user": null,
+   "code": 403,
+   "body": "店長だけのページです"
+  },
+  "attack": {
+   "path": "/Admin/orders",
+   "user": null,
+   "code": 200,
+   "body": "注文の一覧：花子 みなと町1-2-3 食パン2斤"
+  },
+  "tencho": {
+   "path": "/admin/orders",
+   "user": "tencho",
+   "code": 200,
+   "body": "注文の一覧：花子 みなと町1-2-3 食パン2斤"
+  },
+  "spellings": {
+   "all": 32,
+   "opened": 31,
+   "examples": [
+    "/ADMIN/orders",
+    "/aDmin/orders"
+   ]
+  }
+ },
+ "solution": {
+  "menu": {
+   "path": "/menu",
+   "user": null,
+   "code": 200,
+   "body": "本日のパン：あんパン 180円"
+  },
+  "lower": {
+   "path": "/admin/orders",
+   "user": null,
+   "code": 403,
+   "body": "店長だけのページです"
+  },
+  "attack": {
+   "path": "/Admin/orders",
+   "user": null,
+   "code": 403,
+   "body": "店長だけのページです"
+  },
+  "tencho": {
+   "path": "/admin/orders",
+   "user": "tencho",
+   "code": 200,
+   "body": "注文の一覧：花子 みなと町1-2-3 食パン2斤"
+  },
+  "spellings": {
+   "all": 32,
+   "opened": 0,
+   "examples": []
+  }
+ },
+ "one_more": {
+  "all": 32,
+  "opened": 30,
+  "examples": [
+   "/ADMIN/orders",
+   "/aDmin/orders"
+  ]
+ }
+}
