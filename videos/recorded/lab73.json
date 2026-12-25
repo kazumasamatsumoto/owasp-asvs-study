@@ -1,0 +1,20 @@
+{
+ "exercise": {
+  "url": "/cake?id=7&sid=PHUknxcCCTg2z5OonfA9_g",
+  "own": "いちごのホールケーキ　花子さんでログイン中　届け先：みどり町 1-2-3",
+  "friend": "いちごのホールケーキ　花子さんでログイン中　届け先：みどり町 1-2-3",
+  "log": "\"GET /cake?id=7&sid=PHUknxcCCTg2z5OonfA9_g HTTP/1.1\" 200"
+ },
+ "solution": {
+  "url": "/cake?id=7",
+  "own": "いちごのホールケーキ　花子さんでログイン中　届け先：みどり町 1-2-3",
+  "friend": "いちごのホールケーキ　ログインしていません",
+  "log": "\"GET /cake?id=7 HTTP/1.1\" 200"
+ },
+ "long": {
+  "url": "/cake?id=7&sid=ZhW-O_KPHqiXIQC-wxnXQJYsF0kwuxnvyopqGY8RLa9oVHHDAQSHTzT-tgdsvWd6OXHzYpSfDxTn6zoc8r_buw",
+  "own": "いちごのホールケーキ　花子さんでログイン中　届け先：みどり町 1-2-3",
+  "friend": "いちごのホールケーキ　花子さんでログイン中　届け先：みどり町 1-2-3",
+  "log": "\"GET /cake?id=7&sid=ZhW-O_KPHqiXIQC-wxnXQJYsF0kwuxnvyopqGY8RLa9oVHHDAQSHTzT-tgdsvWd6OXHzYpSfDxTn6zoc8r_buw HTTP/1.1\" 200"
+ }
+}
