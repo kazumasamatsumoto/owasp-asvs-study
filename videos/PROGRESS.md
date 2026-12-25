@@ -101,6 +101,7 @@
 | 93 | だれでも見られるクラウドの置き場（お店のロゴの URL の最後を消すだけで、年賀状の宛名印刷のお店から、2,652 人分の名前と住所が、パスワードなしで読まれる） | CWE-732 | labs/lab93 | publicBucket | 上げ待ち（題: だれでも見られる置き場｜年賀状の宛名2,652人分が丸見え【CWE-732】、説明: drafts/desc-publicBucket.txt、サムネイル: out/thumbs/publicBucket.png、動画: out/publicBucket.mp4） | — | 4:27 | 未予約 |
 | 94 | 【事件編】React2Shell（申込書に書かれた名前をそのまま呼ぶと、ログインの前の 1 通で、サーバーでコマンドが動き、スキー場の予約 318 人分が読まれ、トップページも書き換わる） | CWE-502（CVE-2025-55182） | labs/lab94 | react2shell | 上げ待ち（題: React2Shell｜1通送るだけで予約318人分が漏れる【CVE-2025-55182】、説明: drafts/desc-react2shell.txt、サムネイル: out/thumbs/react2shell.png、動画: out/react2shell.mp4） | — | 4:34 | 未予約 |
 | 95 | ソーシャルログイン（別のサービスに花子さんのメールアドレスを書いて登録しただけの人が、「そのサービスでログイン」で本のお店に入り、花子さんの 12,500 ポイントを全部使う） | CWE-287 | labs/lab95 | socialLogin | 上げ待ち（題: ソーシャルログイン｜アドレスを書くだけで他人の12,500ポイントを使える【CWE-287】、説明: drafts/desc-socialLogin.txt、サムネイル: out/thumbs/socialLogin.png、動画: out/socialLogin.mp4） | — | 4:23 | 未予約 |
+| 96 | 注文と支払いのずれ（30 人前で注文を保存した後、かごを 1 人前に減らしてから支払い方法を選ぶと、75,000 円分のお寿司 30 人前が、2,500 円で支払い済みになって届く） | CWE-841 | labs/lab96 | smallTotal | 上げ待ち（題: 注文と支払いのずれ｜75,000円のお寿司30人前が2,500円で届く【CWE-841】、説明: drafts/desc-smallTotal.txt、サムネイル: out/thumbs/smallTotal.png、動画: out/smallTotal.mp4） | — | 4:37 | 未予約 |
 
 ## ショート
 

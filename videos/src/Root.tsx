@@ -247,6 +247,7 @@ import { SCRIPT as DNS_REBINDING } from './videos/dnsRebinding/script';
 import { SCRIPT as PUBLIC_BUCKET } from './videos/publicBucket/script';
 import { SCRIPT as REACT2SHELL } from './videos/react2shell/script';
 import { SCRIPT as SOCIAL_LOGIN } from './videos/socialLogin/script';
+import { SCRIPT as SMALL_TOTAL } from './videos/smallTotal/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -264,6 +265,7 @@ import { SCENES as DNS_REBINDING_SCENES } from './videos/dnsRebinding/Scenes';
 import { SCENES as PUBLIC_BUCKET_SCENES } from './videos/publicBucket/Scenes';
 import { SCENES as REACT2SHELL_SCENES } from './videos/react2shell/Scenes';
 import { SCENES as SOCIAL_LOGIN_SCENES } from './videos/socialLogin/Scenes';
+import { SCENES as SMALL_TOTAL_SCENES } from './videos/smallTotal/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -281,6 +283,7 @@ import dnsRebindingDurations from './videos/dnsRebinding/durations.json';
 import publicBucketDurations from './videos/publicBucket/durations.json';
 import react2shellDurations from './videos/react2shell/durations.json';
 import socialLoginDurations from './videos/socialLogin/durations.json';
+import smallTotalDurations from './videos/smallTotal/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -391,6 +394,7 @@ const dnsRebinding = makeVideo('dnsRebinding', DNS_REBINDING, DNS_REBINDING_SCEN
 const publicBucket = makeVideo('publicBucket', PUBLIC_BUCKET, PUBLIC_BUCKET_SCENES, publicBucketDurations, { credit });
 const react2shell = makeVideo('react2shell', REACT2SHELL, REACT2SHELL_SCENES, react2shellDurations, { credit });
 const socialLogin = makeVideo('socialLogin', SOCIAL_LOGIN, SOCIAL_LOGIN_SCENES, socialLoginDurations, { credit });
+const smallTotal = makeVideo('smallTotal', SMALL_TOTAL, SMALL_TOTAL_SCENES, smallTotalDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -490,6 +494,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PublicBucket" component={publicBucket.Video} durationInFrames={publicBucket.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="React2Shell" component={react2shell.Video} durationInFrames={react2shell.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SocialLogin" component={socialLogin.Video} durationInFrames={socialLogin.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SmallTotal" component={smallTotal.Video} durationInFrames={smallTotal.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

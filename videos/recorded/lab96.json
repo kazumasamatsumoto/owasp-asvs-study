@@ -1,0 +1,200 @@
+{
+ "exercise": {
+  "honest": {
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 75000
+    }
+   ],
+   "delivered": 30,
+   "worth": 75000,
+   "paid": 75000
+  },
+  "attack": {
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 0
+    },
+    {
+     "count": 30,
+     "total": 2500,
+     "paid": 0
+    },
+    {
+     "count": 30,
+     "total": 2500,
+     "paid": 2500
+    }
+   ],
+   "delivered": 30,
+   "worth": 75000,
+   "paid": 2500
+  },
+  "after_paid": {
+   "steps": [
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 2500
+    },
+    {
+     "count": 1,
+     "total": 75000,
+     "paid": 2500
+    }
+   ],
+   "delivered": 1,
+   "worth": 2500,
+   "paid": 2500
+  },
+  "while_paying": {
+   "accepted": false,
+   "steps": [
+    {
+     "count": 1,
+     "total": 75000,
+     "paid": 0
+    }
+   ],
+   "delivered": 0,
+   "worth": 0,
+   "paid": 0
+  }
+ },
+ "halfway": {
+  "honest": {
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 75000
+    }
+   ],
+   "delivered": 30,
+   "worth": 75000,
+   "paid": 75000
+  },
+  "attack": {
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 0
+    },
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 0
+    },
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 2500
+    }
+   ],
+   "delivered": 1,
+   "worth": 2500,
+   "paid": 2500
+  },
+  "after_paid": {
+   "steps": [
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 2500
+    },
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 2500
+    }
+   ],
+   "delivered": 30,
+   "worth": 75000,
+   "paid": 2500
+  },
+  "while_paying": {
+   "accepted": false,
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 0
+    }
+   ],
+   "delivered": 0,
+   "worth": 0,
+   "paid": 0
+  }
+ },
+ "solution": {
+  "honest": {
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 75000
+    }
+   ],
+   "delivered": 30,
+   "worth": 75000,
+   "paid": 75000
+  },
+  "attack": {
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 0
+    },
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 0
+    },
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 2500
+    }
+   ],
+   "delivered": 1,
+   "worth": 2500,
+   "paid": 2500
+  },
+  "after_paid": {
+   "steps": [
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 2500
+    },
+    {
+     "count": 1,
+     "total": 2500,
+     "paid": 2500
+    }
+   ],
+   "delivered": 1,
+   "worth": 2500,
+   "paid": 2500
+  },
+  "while_paying": {
+   "accepted": false,
+   "steps": [
+    {
+     "count": 30,
+     "total": 75000,
+     "paid": 0
+    }
+   ],
+   "delivered": 0,
+   "worth": 0,
+   "paid": 0
+  }
+ }
+}
