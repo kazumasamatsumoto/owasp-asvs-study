@@ -200,6 +200,9 @@ import failOpenDurations from './videos/failOpen/durations.json';
 import { SCRIPT as REPLAY_ATTACK } from './videos/replayAttack/script';
 import { SCENES as REPLAY_ATTACK_SCENES } from './videos/replayAttack/Scenes';
 import replayAttackDurations from './videos/replayAttack/durations.json';
+import { SCRIPT as TRUSTED_COOKIE } from './videos/trustedCookie/script';
+import { SCENES as TRUSTED_COOKIE_SCENES } from './videos/trustedCookie/Scenes';
+import trustedCookieDurations from './videos/trustedCookie/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -283,6 +286,7 @@ const argumentInjection = makeVideo('argumentInjection', ARGUMENT_INJECTION, ARG
 const caseSensitivity = makeVideo('caseSensitivity', CASE_SENSITIVITY, CASE_SENSITIVITY_SCENES, caseSensitivityDurations, { credit });
 const failOpen = makeVideo('failOpen', FAIL_OPEN, FAIL_OPEN_SCENES, failOpenDurations, { credit });
 const replayAttack = makeVideo('replayAttack', REPLAY_ATTACK, REPLAY_ATTACK_SCENES, replayAttackDurations, { credit });
+const trustedCookie = makeVideo('trustedCookie', TRUSTED_COOKIE, TRUSTED_COOKIE_SCENES, trustedCookieDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -355,6 +359,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CaseSensitivity" component={caseSensitivity.Video} durationInFrames={caseSensitivity.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="FailOpen" component={failOpen.Video} durationInFrames={failOpen.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ReplayAttack" component={replayAttack.Video} durationInFrames={replayAttack.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="TrustedCookie" component={trustedCookie.Video} durationInFrames={trustedCookie.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

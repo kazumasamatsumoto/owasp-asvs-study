@@ -1,0 +1,73 @@
+{
+ "exercise": {
+  "set_cookie": "remember=taro; Max-Age=2592000; HttpOnly; Secure; SameSite=Lax",
+  "none": {
+   "cookie": "",
+   "code": 401,
+   "body": "ログインしてください"
+  },
+  "own": {
+   "cookie": "remember=taro",
+   "code": 200,
+   "body": "太郎さん　届け先：あおば町 4-5-6"
+  },
+  "hanako": {
+   "cookie": "remember=hanako",
+   "code": 200,
+   "body": "花子さん　届け先：みどり町 1-2-3"
+  },
+  "one": {
+   "cookie": "remember=tarA",
+   "code": 401,
+   "body": "ログインしてください"
+  },
+  "ledger": []
+ },
+ "solution": {
+  "set_cookie": "remember=CUIMCoeVRjpJaG4Cfvj6LwXmWbsM75YwlH20JAZqrAQ; Max-Age=2592000; HttpOnly; Secure; SameSite=Lax",
+  "none": {
+   "cookie": "",
+   "code": 401,
+   "body": "ログインしてください"
+  },
+  "own": {
+   "cookie": "remember=CUIMCoeVRjpJaG4Cfvj6LwXmWbsM75YwlH20JAZqrAQ",
+   "code": 200,
+   "body": "太郎さん　届け先：あおば町 4-5-6"
+  },
+  "hanako": {
+   "cookie": "remember=hanako",
+   "code": 401,
+   "body": "ログインしてください"
+  },
+  "one": {
+   "cookie": "remember=CUIMCoeVRjpJaG4Cfvj6LwXmWbsM75YwlH20JAZqrAA",
+   "code": 401,
+   "body": "ログインしてください"
+  },
+  "ledger": [
+   {
+    "token": "CUIMCoeVRjpJaG4Cfvj6LwXmWbsM75YwlH20JAZqrAQ",
+    "user": "taro"
+   },
+   {
+    "token": "5ydhfghspLzX3483JGbo9EjNff0PfrRG83suGny-NA8",
+    "user": "hanako"
+   }
+  ]
+ },
+ "base64": [
+  {
+   "name": "taro",
+   "cookie": "remember=dGFybw==",
+   "code": 200,
+   "body": "太郎さん　届け先：あおば町 4-5-6"
+  },
+  {
+   "name": "hanako",
+   "cookie": "remember=aGFuYWtv",
+   "code": 200,
+   "body": "花子さん　届け先：みどり町 1-2-3"
+  }
+ ]
+}
