@@ -1,0 +1,82 @@
+{
+ "exercise": {
+  "attack": [
+   {
+    "what": "登録",
+    "name": "hanako",
+    "status": 409,
+    "text": "その名前は使われています"
+   },
+   {
+    "what": "登録",
+    "name": "ｈａｎａｋｏ",
+    "status": 200,
+    "text": "登録しました"
+   },
+   {
+    "what": "ログイン",
+    "name": "ｈａｎａｋｏ",
+    "status": 200,
+    "text": "hanako さんのページ　お届け先 みどり町 1-2-3"
+   }
+  ]
+ },
+ "solution": {
+  "attack": [
+   {
+    "what": "登録",
+    "name": "hanako",
+    "status": 409,
+    "text": "その名前は使われています"
+   },
+   {
+    "what": "登録",
+    "name": "ｈａｎａｋｏ",
+    "status": 409,
+    "text": "その名前は使われています"
+   },
+   {
+    "what": "ログイン",
+    "name": "ｈａｎａｋｏ",
+    "status": 401,
+    "text": "名前かパスワードが違います"
+   }
+  ],
+  "owner": [
+   {
+    "what": "ログイン",
+    "name": "hanako",
+    "status": 200,
+    "text": "hanako さんのページ　お届け先 みどり町 1-2-3"
+   },
+   {
+    "what": "ログイン",
+    "name": "ｈａｎａｋｏ",
+    "status": 200,
+    "text": "hanako さんのページ　お届け先 みどり町 1-2-3"
+   }
+  ]
+ },
+ "look": [
+  {
+   "what": "登録",
+   "name": "hаnako",
+   "status": 200,
+   "text": "登録しました"
+  },
+  {
+   "what": "ログイン",
+   "name": "hаnako",
+   "status": 200,
+   "text": "hаnako さんのページ　お届け先 まだありません"
+  }
+ ],
+ "strict": [
+  {
+   "what": "登録",
+   "name": "hаnako",
+   "status": 400,
+   "text": "名前は半角の英数字で書いてください"
+  }
+ ]
+}

@@ -79,4 +79,5 @@ export const THUMBS: Record<string, Thumb> = {
   memberLookup: { cwe: 'CWE-204', title: '返事で\n会員と分かる', hook: '転職サイトの登録がばれる', glyph: '200 / 404', tags: ['再設定', '名簿', '同じ返事', 'Piwigo'] },
   plainHttp: { cwe: 'CWE-319', title: 'http のまま\nログイン', hook: '隣の席でパスワードが読める', glyph: 'http://', tags: ['Wi-Fi', 'https', 'HSTS', 'Docker'] },
   defaultPassword: { cwe: 'CWE-1393', title: '買ったままの\nパスワード', hook: 'お店のカメラが丸見え', glyph: 'admin1234', tags: ['初期設定', '説明書', '水道施設', 'PLC'] },
+  alternateName: { cwe: 'CWE-289', title: '全角の名前で\n乗っ取り', hook: '登録しただけで他人のページ', glyph: 'ａ＝a', tags: ['会員登録', '半角', 'Unicode', 'Django'] },
 };

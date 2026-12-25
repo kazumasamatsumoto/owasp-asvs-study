@@ -227,6 +227,9 @@ import plainHttpDurations from './videos/plainHttp/durations.json';
 import { SCRIPT as DEFAULT_PASSWORD } from './videos/defaultPassword/script';
 import { SCENES as DEFAULT_PASSWORD_SCENES } from './videos/defaultPassword/Scenes';
 import defaultPasswordDurations from './videos/defaultPassword/durations.json';
+import { SCRIPT as ALTERNATE_NAME } from './videos/alternateName/script';
+import { SCENES as ALTERNATE_NAME_SCENES } from './videos/alternateName/Scenes';
+import alternateNameDurations from './videos/alternateName/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -319,6 +322,7 @@ const passwordChange = makeVideo('passwordChange', PASSWORD_CHANGE, PASSWORD_CHA
 const memberLookup = makeVideo('memberLookup', MEMBER_LOOKUP, MEMBER_LOOKUP_SCENES, memberLookupDurations, { credit });
 const plainHttp = makeVideo('plainHttp', PLAIN_HTTP, PLAIN_HTTP_SCENES, plainHttpDurations, { credit });
 const defaultPassword = makeVideo('defaultPassword', DEFAULT_PASSWORD, DEFAULT_PASSWORD_SCENES, defaultPasswordDurations, { credit });
+const alternateName = makeVideo('alternateName', ALTERNATE_NAME, ALTERNATE_NAME_SCENES, alternateNameDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -400,6 +404,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MemberLookup" component={memberLookup.Video} durationInFrames={memberLookup.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PlainHttp" component={plainHttp.Video} durationInFrames={plainHttp.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="DefaultPassword" component={defaultPassword.Video} durationInFrames={defaultPassword.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="AlternateName" component={alternateName.Video} durationInFrames={alternateName.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
