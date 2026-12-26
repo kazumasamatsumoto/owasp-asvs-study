@@ -131,4 +131,5 @@ export const THUMBS: Record<string, Thumb> = {
   sameWeight: { cwe: 'CWE-328', title: '月3千円が\n月30万円に', hook: '申込書の指紋は同じまま', glyph: '📝→💸', tags: ['電子契約', '120人全員', 'MD5', 'Flame'], season: false },
   farRuler: { cwe: 'CWE-681', title: '他人の結果が\n画面に出た', hook: '自分の番号を正しく入れたのに', glyph: '…123→124', tags: ['検査の受付番号', '178人', '17けた', '小数で読む'], season: false },
   openedDoor: { cwe: 'CWE-650', title: '押してないのに\n予約が消えた', hook: 'メールを送っただけで84組', glyph: '📩→❌', tags: ['取り消しリンク', 'メールの点検', 'GETとPOST', 'Google'], season: false },
+  sameBirthday: { cwe: 'CWE-1023', title: '別の花子さんの\n薬が出た', hook: '名前と誕生日が同じだけで', glyph: '👩≠👩', tags: ['保険証のひも付け', '7人', '同姓同名', 'マイナンバー'], season: false },
 };
