@@ -159,4 +159,5 @@ export const THUMBS: Record<string, Thumb> = {
   obeyedLetter: { cwe: 'CWE-150', title: 'お茶代の\nはずが320万', hook: '画面だけが書き直されていた', glyph: '\\x1b[2K\\r', tags: ['支払いの承認', '見えない命令', '端末の画面', 'Tomcatの例'], season: false },
   purpleYen: { cwe: 'CWE-1284', title: '残高500円で\n1,283万円', hook: '金額の欄に3文字打つだけ', glyph: 'nan > 500', tags: ['スマホ決済', '数ではない値', 'むらさき円', 'vLLMの例'], season: false },
   jokerCard: { cwe: 'CWE-155', title: '1文字で\n1,500席', hook: '正しいコードの人が入れない', glyph: "LIKE '%'", tags: ['電子チケット', '記号1つ', 'ジョーカー', 'WordPressの例'], season: false },
+  commaName: { cwe: 'CWE-140', title: '子ども券1枚で\n大人500人', hook: '名前の欄に「,」を書いただけ', glyph: '1 → ,500', tags: ['遊園地のQR', '署名は本物', '区切り文字', 'WordPressの例'], season: false },
 };
