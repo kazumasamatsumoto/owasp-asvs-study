@@ -105,4 +105,5 @@ export const THUMBS: Record<string, Thumb> = {
   silentAlarm: { cwe: 'CWE-778', title: '鳴らない\n警報', hook: '36人のページが開かれた', glyph: 'fail: 0', tags: ['ログイン', '記録', '1人1回', 'FortiSandbox'] },
   oldSignpost: { cwe: 'CWE-672', title: '本物のURL\nなのに偽物', hook: '144人のマイページが丸見え', glyph: 'DNS → ?', tags: ['サブドメイン', '去年の福袋', 'Cookie', 'Interactsh'] },
   backButton: { cwe: 'CWE-525', title: '戻るボタン\nで丸見え', hook: '家の住所と留守の日が出た', glyph: '←1回', tags: ['ログアウト', '共用PC', 'no-store', 'iTop'] },
+  keepsGoing: { cwe: 'CWE-698', title: '断ったのに\n続きが動く', hook: '着付け予約48人分が消えた', glyph: '48 → 0', tags: ['リダイレクト', '成人式', 'return', 'Tomcat'] },
 };

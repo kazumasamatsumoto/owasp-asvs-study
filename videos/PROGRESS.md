@@ -109,6 +109,7 @@
 | 101 | 鳴らない警報（ログインの失敗を記録していないので、お正月休みの 3 日間、会員 3,000 人に 1 回ずつ試されて 36 人のページが開かれても、警報が 1 回も鳴らない） | CWE-778 | labs/lab101 | silentAlarm | 上げ待ち（題: 鳴らない警報｜3日で36人のページが開かれてもお店は気づけない【CWE-778】、説明: drafts/desc-silentAlarm.txt、サムネイル: out/thumbs/silentAlarm.png、動画: out/silentAlarm.mp4） | — | 4:43 | 未予約 |
 | 102 | 消したページの案内（サブドメインの乗っ取り。去年の福袋のページは消したのに、DNS の案内が残っていて、去年のメールの本物の URL を開いただけで、144 人のマイページが、知らない人に開かれる） | CWE-672 | labs/lab102 | oldSignpost | 上げ待ち（題: 消したページの案内｜去年のリンクを開くと144人のマイページが丸見え【CWE-672】、説明: drafts/desc-oldSignpost.txt、サムネイル: out/thumbs/oldSignpost.png、動画: out/oldSignpost.mp4） | — | 4:36 | 未予約 |
 | 103 | ログアウトの後の「戻る」（ホテルのロビーの共用パソコンで、花子さんはきちんとログアウトしたのに、次の人が「戻る」を 1 回押すと、家の住所と留守の日が出る。押し続けると 18 人分） | CWE-525 | labs/lab103 | backButton | 上げ待ち（題: 「戻る」ボタン｜ログアウト後に1回押すと家の住所と留守の日が見える【CWE-525】、説明: drafts/desc-backButton.txt、サムネイル: out/thumbs/backButton.png、動画: out/backButton.mp4） | — | 4:28 | 未予約 |
+| 104 | 断ったのに、続きが動く（リダイレクト後の実行。ログインしていない人に「ログインしてください」と断ったのに、続きの行がそのまま動き、成人式の着付けの予約 48 人分が、全部消える） | CWE-698 | labs/lab104 | keepsGoing | 上げ待ち（題: 断ったのに続きが動く｜成人式の着付け予約48人分が全部消える【CWE-698】、説明: drafts/desc-keepsGoing.txt、サムネイル: out/thumbs/keepsGoing.png、動画: out/keepsGoing.mp4） | — | 4:34 | 未予約 |
 
 ## ショート
 
