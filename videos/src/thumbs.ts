@@ -121,4 +121,5 @@ export const THUMBS: Record<string, Thumb> = {
   nameAnswer: { cwe: 'CWE-804', title: '300席を\n1人で買い占め', hook: '答えはファイル名に', glyph: 'C29XM', tags: ['チケット', '絵の文字の確認', 'CAPTCHA', 'ルーターの事例'], season: false },
   shortLink: { cwe: 'CWE-334', title: '3000家族の\nアルバム丸見え', hook: '共有リンクが短すぎた', glyph: '/a/25826', tags: ['共有リンク', '5桁の数字', '73秒', 'Googleマップの事例'], season: false },
   unreturnedPen: { cwe: 'CWE-460', title: '10回送ると\n予約が全滅', hook: '「2月30日」と入れるだけ', glyph: '2/30', tags: ['病院の予約サイト', '接続の返し忘れ', '120人全員', 'finally'], season: false },
+  toEveryone: { cwe: 'CWE-201', title: '1通で240人\nの名前がばれる', hook: '相談室のお知らせメール', glyph: 'To:👥', tags: ['宛先に全員', 'Bccの落とし穴', '取り消せない', '1人に1通'], season: false },
 };
