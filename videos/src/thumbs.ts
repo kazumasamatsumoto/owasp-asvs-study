@@ -168,4 +168,5 @@ export const THUMBS: Record<string, Thumb> = {
   occupiedSign: { cwe: 'CWE-412', title: '避難所の案内が\n朝まで直せない', hook: '編集画面を開いて帰っただけ', glyph: '編集中', tags: ['市のサイト', '外からの鍵', 'トイレの札', 'Nextcloudの例'], season: false },
   cookFirst: { cwe: 'CWE-408', title: '86人の連絡が\n届かない朝', hook: 'カエルの声を50本断っただけ', glyph: '🐸×50', tags: ['小児科', '確かめる順番', 'AIの料金', 'OpenClawの例'], season: false },
   politeGoat: { cwe: 'CWE-184', title: '「見るだけ」で\n1.9億円消えた', hook: '240人の口座が朝0円になった', glyph: '🐐', tags: ['銀行アプリ', '予約振込', 'お断りの張り紙', 'Rowboatの例'], season: false },
+  tanukiShoulders: { cwe: 'CWE-268', title: '売店の係が夜に\n園長になった', hook: '62のおりが全部開いた', glyph: '🦁', tags: ['動物園', '権限をつなげる', '肩車のタヌキ', 'FooSales'], season: false },
 };
