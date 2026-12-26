@@ -261,6 +261,7 @@ import { SCRIPT as SECRET_SURVEY } from './videos/secretSurvey/script';
 import { SCRIPT as LOCKED_OUT } from './videos/lockedOut/script';
 import { SCRIPT as POISONED_CACHE } from './videos/poisonedCache/script';
 import { SCRIPT as SMS_BILL } from './videos/smsBill/script';
+import { SCRIPT as TEST_CODE } from './videos/testCode/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -292,6 +293,7 @@ import { SCENES as SECRET_SURVEY_SCENES } from './videos/secretSurvey/Scenes';
 import { SCENES as LOCKED_OUT_SCENES } from './videos/lockedOut/Scenes';
 import { SCENES as POISONED_CACHE_SCENES } from './videos/poisonedCache/Scenes';
 import { SCENES as SMS_BILL_SCENES } from './videos/smsBill/Scenes';
+import { SCENES as TEST_CODE_SCENES } from './videos/testCode/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -323,6 +325,7 @@ import secretSurveyDurations from './videos/secretSurvey/durations.json';
 import lockedOutDurations from './videos/lockedOut/durations.json';
 import poisonedCacheDurations from './videos/poisonedCache/durations.json';
 import smsBillDurations from './videos/smsBill/durations.json';
+import testCodeDurations from './videos/testCode/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -447,6 +450,7 @@ const secretSurvey = makeVideo('secretSurvey', SECRET_SURVEY, SECRET_SURVEY_SCEN
 const lockedOut = makeVideo('lockedOut', LOCKED_OUT, LOCKED_OUT_SCENES, lockedOutDurations, { credit });
 const poisonedCache = makeVideo('poisonedCache', POISONED_CACHE, POISONED_CACHE_SCENES, poisonedCacheDurations, { credit });
 const smsBill = makeVideo('smsBill', SMS_BILL, SMS_BILL_SCENES, smsBillDurations, { credit });
+const testCode = makeVideo('testCode', TEST_CODE, TEST_CODE_SCENES, testCodeDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -560,6 +564,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LockedOut" component={lockedOut.Video} durationInFrames={lockedOut.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PoisonedCache" component={poisonedCache.Video} durationInFrames={poisonedCache.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SmsBill" component={smsBill.Video} durationInFrames={smsBill.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="TestCode" component={testCode.Video} durationInFrames={testCode.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

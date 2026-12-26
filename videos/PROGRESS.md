@@ -115,6 +115,7 @@
 | 107 | わざと起こすロック（オークションの終了 2 分前に、花子さんの名前で 5 回間違えるだけで、花子さんは正しいパスワードでも入れなくなり、温泉の宿泊券を太郎さんが 30,500 円で競り落とす） | CWE-645 | labs/lab107 | lockedOut | 上げ待ち（題: わざと起こすロック｜5回間違えるだけでオークションの相手を締め出す【CWE-645】、説明: drafts/desc-lockedOut.txt、サムネイル: out/thumbs/lockedOut.png、動画: out/lockedOut.mp4） | — | 4:20 | 未予約 |
 | 108 | キャッシュポイズニング（1 人がヘッダを 1 行足して福袋のページを開くだけで、その返事が共有キャッシュに置かれ、次に本物の URL を開いた 300 人全員の「買う」ボタンが、偽のお店に向く） | CWE-349 | labs/lab108 | poisonedCache | 上げ待ち（題: キャッシュポイズニング｜1行足すだけで300人の「買う」が偽のお店へ【CWE-349】、説明: drafts/desc-poisonedCache.txt、サムネイル: out/thumbs/poisonedCache.png、動画: out/poisonedCache.mp4） | — | 4:35 | 未予約 |
 | 109 | SMS の確認コード（SMS ポンピング。会員登録の「確認コードを送る」ボタンを、海外の番号を変えながら一晩押し続けられるだけで、お店に 864,000 円の請求が来る） | CWE-799 | labs/lab109 | smsBill | 上げ待ち（題: SMSの確認コード｜送信ボタンを押し続けるだけで一晩86万円の請求【CWE-799】、説明: drafts/desc-smsBill.txt、サムネイル: out/thumbs/smsBill.png、動画: out/smsBill.mp4） | — | 4:36 | 未予約 |
+| 110 | テスト用の番号（開発中の「000000 なら通す」が本番に消し忘れで残っていて、電話番号と 000000 を入れるだけで、花子さんの商品券 30,000 円が使われる。名簿の 50 人とも入れる） | CWE-489 | labs/lab110 | testCode | 上げ待ち（題: テスト用の番号｜000000と入れるだけで他人の商品券3万円が使える【CWE-489】、説明: drafts/desc-testCode.txt、サムネイル: out/thumbs/testCode.png、動画: out/testCode.mp4） | — | 4:39 | 未予約 |
 
 ## ショート
 
