@@ -598,5 +598,11 @@
     "video": "tinyExchange",
     "cwe": "CWE-1339",
     "at": "2027-01-01T18:00:00+09:00"
+  },
+  {
+    "id": "WzGaYBKVOTM",
+    "video": "silentAlarm",
+    "cwe": "CWE-778",
+    "at": "2027-01-01T18:00:00+09:00"
   }
 ]
