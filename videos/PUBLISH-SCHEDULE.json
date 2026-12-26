@@ -640,5 +640,11 @@
     "video": "lockedOut",
     "cwe": "CWE-645",
     "at": "2027-01-02T18:00:00+09:00"
+  },
+  {
+    "id": "AnHRgSxb90Y",
+    "video": "poisonedCache",
+    "cwe": "CWE-349",
+    "at": "2027-01-03T06:00:00+09:00"
   }
 ]
