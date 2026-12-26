@@ -163,4 +163,5 @@ export const THUMBS: Record<string, Thumb> = {
   oneCard: { cwe: 'CWE-375', title: '1,600軒の\n留守が届く', hook: '自分の通知先を足しただけ', glyph: 'return FIRST', tags: ['スマートロック', '原本と写し', 'Camelの例'], season: false },
   kimonoSign: { cwe: 'CWE-694', title: '結婚式の写真\n800枚が消えた', hook: '開いたら知らない夫婦の式', glyph: '1/11=11/1', tags: ['結婚アルバム', '同じ名前', 'はきものと着物', 'Next.jsの例'], season: false },
   zeroSlices: { cwe: 'CWE-369', title: '1,795組の\n精算が停止', hook: '「0人で割って」と1件だけ', glyph: '÷ 0', tags: ['割り勘アプリ', '0で割る', 'ピザのロボット', 'Ollamaの例'], season: false },
+  parrotReturn: { cwe: 'CWE-1341', title: '79組の部屋が\nどこにも無い', hook: 'キャンセルを80回押しただけ', glyph: 'free += 1', tags: ['旅館の予約', '2回返す', 'オウム', 'Windowsの例'], season: false },
 };
