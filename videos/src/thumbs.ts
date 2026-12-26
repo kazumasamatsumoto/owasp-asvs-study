@@ -164,4 +164,5 @@ export const THUMBS: Record<string, Thumb> = {
   kimonoSign: { cwe: 'CWE-694', title: '結婚式の写真\n800枚が消えた', hook: '開いたら知らない夫婦の式', glyph: '1/11=11/1', tags: ['結婚アルバム', '同じ名前', 'はきものと着物', 'Next.jsの例'], season: false },
   zeroSlices: { cwe: 'CWE-369', title: '1,795組の\n精算が停止', hook: '「0人で割って」と1件だけ', glyph: '÷ 0', tags: ['割り勘アプリ', '0で割る', 'ピザのロボット', 'Ollamaの例'], season: false },
   parrotReturn: { cwe: 'CWE-1341', title: '79組の部屋が\nどこにも無い', hook: 'キャンセルを80回押しただけ', glyph: 'free += 1', tags: ['旅館の予約', '2回返す', 'オウム', 'Windowsの例'], season: false },
+  beefTag: { cwe: 'CWE-1288', title: '398万円の\n旅が800円', hook: '料金の番号を1つ変えただけ', glyph: '771 → 101', tags: ['旅行サイト', '組み合わせ', 'もやしの値札', 'TYPO3の例'], season: false },
 };
