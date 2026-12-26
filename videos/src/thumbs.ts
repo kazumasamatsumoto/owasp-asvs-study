@@ -117,4 +117,5 @@ export const THUMBS: Record<string, Thumb> = {
   fromLine: { cwe: 'CWE-290', title: '偽の校長が\n「休校です」', hook: '差出人を1行書いただけ', glyph: 'From:', tags: ['お知らせメール', '480人に届く', 'SPFとDMARC', 'Postie'] },
   cutOnce: { cwe: 'CWE-182', title: '消したのに\n危ない字が復活', hook: '健診結果260人分が丸見え', glyph: '....//', tags: ['健診センター', 'フォルダ', '消す対策', 'Cuberite'] },
   unreadReply: { cwe: 'CWE-252', title: '残高0円から\n100万円送金', hook: '「できません」を無視', glyph: 'False', tags: ['銀行の送金', '返事を見ない', '1億円まで増えた', 'NASAの事例'], season: false },
+  searchPeek: { cwe: 'CWE-612', title: '検索したら\n24人の異動先', hook: '開けない文書が読めた', glyph: '🔍異動', tags: ['社内検索', '抜粋に出る', '件数でも分かる', 'OpenSearch'], season: false },
 };

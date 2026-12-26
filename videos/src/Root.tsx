@@ -267,6 +267,7 @@ import { SCRIPT as CHECK_IN_PAGE } from './videos/checkInPage/script';
 import { SCRIPT as FROM_LINE } from './videos/fromLine/script';
 import { SCRIPT as CUT_ONCE } from './videos/cutOnce/script';
 import { SCRIPT as UNREAD_REPLY } from './videos/unreadReply/script';
+import { SCRIPT as SEARCH_PEEK } from './videos/searchPeek/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -304,6 +305,7 @@ import { SCENES as CHECK_IN_PAGE_SCENES } from './videos/checkInPage/Scenes';
 import { SCENES as FROM_LINE_SCENES } from './videos/fromLine/Scenes';
 import { SCENES as CUT_ONCE_SCENES } from './videos/cutOnce/Scenes';
 import { SCENES as UNREAD_REPLY_SCENES } from './videos/unreadReply/Scenes';
+import { SCENES as SEARCH_PEEK_SCENES } from './videos/searchPeek/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -341,6 +343,7 @@ import checkInPageDurations from './videos/checkInPage/durations.json';
 import fromLineDurations from './videos/fromLine/durations.json';
 import cutOnceDurations from './videos/cutOnce/durations.json';
 import unreadReplyDurations from './videos/unreadReply/durations.json';
+import searchPeekDurations from './videos/searchPeek/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -471,6 +474,7 @@ const checkInPage = makeVideo('checkInPage', CHECK_IN_PAGE, CHECK_IN_PAGE_SCENES
 const fromLine = makeVideo('fromLine', FROM_LINE, FROM_LINE_SCENES, fromLineDurations, { credit });
 const cutOnce = makeVideo('cutOnce', CUT_ONCE, CUT_ONCE_SCENES, cutOnceDurations, { credit });
 const unreadReply = makeVideo('unreadReply', UNREAD_REPLY, UNREAD_REPLY_SCENES, unreadReplyDurations, { credit });
+const searchPeek = makeVideo('searchPeek', SEARCH_PEEK, SEARCH_PEEK_SCENES, searchPeekDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -590,6 +594,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FromLine" component={fromLine.Video} durationInFrames={fromLine.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CutOnce" component={cutOnce.Video} durationInFrames={cutOnce.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="UnreadReply" component={unreadReply.Video} durationInFrames={unreadReply.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SearchPeek" component={searchPeek.Video} durationInFrames={searchPeek.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
