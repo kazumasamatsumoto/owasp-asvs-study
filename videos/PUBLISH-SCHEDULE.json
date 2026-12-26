@@ -592,5 +592,11 @@
     "video": "flipCookie",
     "cwe": "CWE-649",
     "at": "2027-01-01T18:00:00+09:00"
+  },
+  {
+    "id": "PkN60H02EOw",
+    "video": "tinyExchange",
+    "cwe": "CWE-1339",
+    "at": "2027-01-01T18:00:00+09:00"
   }
 ]
