@@ -108,4 +108,5 @@ export const THUMBS: Record<string, Thumb> = {
   keepsGoing: { cwe: 'CWE-698', title: '断ったのに\n続きが動く', hook: '着付け予約48人分が消えた', glyph: '48 → 0', tags: ['リダイレクト', '成人式', 'return', 'Tomcat'] },
   twoRooms: { cwe: 'CWE-235', title: '他人の部屋\nが開く', hook: '部屋番号を2つ書いただけ', glyph: '205&308', tags: ['ホテル', 'スマホの鍵', '同じ項目を2回', 'Laravel'] },
   secretSurvey: { cwe: 'CWE-202', title: '匿名なのに\n名前がばれる', hook: '「転職したい」が部長に', glyph: '1人=100%', tags: ['アンケート', '絞り込み', '引き算', 'Ash'] },
+  lockedOut: { cwe: 'CWE-645', title: '正しいのに\n入れない', hook: '5回間違えて相手を締め出す', glyph: '✕5→🔒', tags: ['オークション', 'ロック', '端末の印', 'Payload'] },
 };
