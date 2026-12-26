@@ -131,6 +131,7 @@
 | 123 | 5 年後に開く手紙（nonce の使い回し。暗号にして配ったクラスの手紙に、同じ nonce を使ったので、自分の手紙の中身を知っている太郎さんが、花子さんの「太郎くんのことが好きです」も、35 人分を今日、鍵なしで全部読む） | CWE-323 | labs/lab123 | openedEarly | 上げ待ち（題: 5年後に開く手紙｜暗号化したのに同級生35人の手紙が今日読める【CWE-323】、説明: drafts/desc-openedEarly.txt、サムネイル: out/thumbs/openedEarly.png、動画: out/openedEarly.mp4） | — | 4:26 | 未予約 |
 | 124 | 切り取ったはずの住所（短くなった写真を同じファイルに上書きするだけなので、後ろに前の写真が残る。当選はがきの写真から住所を切り取って掲示板に載せた 48 人の住所が、全員分、その写真から出てくる） | CWE-359 | labs/lab124 | cutOffAddress | 上げ待ち（題: 切り取った写真｜消したはずの住所が48人分そのまま出てきた【CWE-359】、説明: drafts/desc-cutOffAddress.txt、サムネイル: out/thumbs/cutOffAddress.png、動画: out/cutOffAddress.mp4） | — | 4:28 | 未予約 |
 | 125 | 匿名の貸出記録（電話番号のハッシュ。図書館が「匿名です」と公開した表を、花子さんの電話番号を入れて探すだけで、花子さんが借りた病気の本が、同僚の太郎さんに全部分かる。番号を全部試すと、400 人全員の電話番号が 3.6 秒で戻る） | CWE-759 | labs/lab125 | sameJuice | 上げ待ち（題: 匿名の貸出記録｜電話番号を入れるだけで借りた本が同僚にばれる【CWE-759】、説明: drafts/desc-sameJuice.txt、サムネイル: out/thumbs/sameJuice.png、動画: out/sameJuice.mp4） | — | 4:36 | 未予約 |
+| 126 | 長い名前のマンション（bcrypt の 72 バイト。名前の後ろに暗証番号をつないで bcrypt に入れているので、名前が 25 文字あるマンションでは暗証番号まで読まれず、でたらめの「0000」で、花子さんの宅配ボックスも、320 部屋も全部開く） | CWE-187 | labs/lab126 | longName | 上げ待ち（題: 長い名前のマンション｜でたらめの0000で宅配ボックス320部屋が開く【CWE-187】、説明: drafts/desc-longName.txt、サムネイル: out/thumbs/longName.png、動画: out/longName.mp4） | — | 4:39 | 未予約 |
 
 ## ショート
 
