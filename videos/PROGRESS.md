@@ -124,6 +124,7 @@
 | 116 | 開けない文書が、検索に出る（社内検索に「異動」と入れるだけで、開くと「見る権限がありません」と断られる内示の中身が抜粋に並び、24 人の異動先が、本人より先に分かる） | CWE-612 | labs/lab116 | searchPeek | 上げ待ち（題: 社内検索｜「異動」と入れるだけで24人の異動先が本人より先に分かる【CWE-612】、説明: drafts/desc-searchPeek.txt、サムネイル: out/thumbs/searchPeek.png、動画: out/searchPeek.mp4） | — | 4:26 | 未予約 |
 | 117 | 答えが書いてある、絵の名前（推測できる CAPTCHA。チケット売り場の「絵の文字を入れてください」の答えが、絵のファイル名に書いてあり、名前を写すだけのプログラムに、ライブの 300 席が 9 秒で買い占められる） | CWE-804 | labs/lab117 | nameAnswer | 上げ待ち（題: 絵の文字の確認｜答えがファイル名にあり300席を1人が買い占め【CWE-804】、説明: drafts/desc-nameAnswer.txt、サムネイル: out/thumbs/nameAnswer.png、動画: out/nameAnswer.mp4） | — | 4:28 | 未予約 |
 | 118 | 短すぎる共有リンク（家族アルバムの共有リンクの最後が 5 桁の数字なので、00000 から順に開くだけで、3,000 家族のアルバム、写真 94,500 枚が、73 秒で全部見られる） | CWE-334 | labs/lab118 | shortLink | 上げ待ち（題: 短い共有リンク｜5桁を順に開くだけで3,000家族の写真が丸見え【CWE-334】、説明: drafts/desc-shortLink.txt、サムネイル: out/thumbs/shortLink.png、動画: out/shortLink.mp4） | — | 4:40 | 未予約 |
+| 119 | 返ってこないペン（エラーのときの返し忘れ。病院の予約サイトで、無い日付の「2 月 30 日」を 10 回送るだけで、データベースへの接続 10 本が返ってこなくなり、朝の患者さん 120 人が、だれも予約できない） | CWE-460 | labs/lab119 | unreturnedPen | 上げ待ち（題: エラーの後片付け｜「2月30日」と10回送るだけで病院の予約が全滅【CWE-460】、説明: drafts/desc-unreturnedPen.txt、サムネイル: out/thumbs/unreturnedPen.png、動画: out/unreturnedPen.mp4） | — | 4:31 | 未予約 |
 
 ## ショート
 
