@@ -276,6 +276,7 @@ import { SCRIPT as REPLY_FOREVER } from './videos/replyForever/script';
 import { SCRIPT as REUSED_NUMBER } from './videos/reusedNumber/script';
 import { SCRIPT as OPENED_EARLY } from './videos/openedEarly/script';
 import { SCRIPT as CUT_OFF_ADDRESS } from './videos/cutOffAddress/script';
+import { SCRIPT as SAME_JUICE } from './videos/sameJuice/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -322,6 +323,7 @@ import { SCENES as REPLY_FOREVER_SCENES } from './videos/replyForever/Scenes';
 import { SCENES as REUSED_NUMBER_SCENES } from './videos/reusedNumber/Scenes';
 import { SCENES as OPENED_EARLY_SCENES } from './videos/openedEarly/Scenes';
 import { SCENES as CUT_OFF_ADDRESS_SCENES } from './videos/cutOffAddress/Scenes';
+import { SCENES as SAME_JUICE_SCENES } from './videos/sameJuice/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -368,6 +370,7 @@ import replyForeverDurations from './videos/replyForever/durations.json';
 import reusedNumberDurations from './videos/reusedNumber/durations.json';
 import openedEarlyDurations from './videos/openedEarly/durations.json';
 import cutOffAddressDurations from './videos/cutOffAddress/durations.json';
+import sameJuiceDurations from './videos/sameJuice/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -507,6 +510,7 @@ const replyForever = makeVideo('replyForever', REPLY_FOREVER, REPLY_FOREVER_SCEN
 const reusedNumber = makeVideo('reusedNumber', REUSED_NUMBER, REUSED_NUMBER_SCENES, reusedNumberDurations, { credit });
 const openedEarly = makeVideo('openedEarly', OPENED_EARLY, OPENED_EARLY_SCENES, openedEarlyDurations, { credit });
 const cutOffAddress = makeVideo('cutOffAddress', CUT_OFF_ADDRESS, CUT_OFF_ADDRESS_SCENES, cutOffAddressDurations, { credit });
+const sameJuice = makeVideo('sameJuice', SAME_JUICE, SAME_JUICE_SCENES, sameJuiceDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -635,6 +639,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ReusedNumber" component={reusedNumber.Video} durationInFrames={reusedNumber.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="OpenedEarly" component={openedEarly.Video} durationInFrames={openedEarly.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CutOffAddress" component={cutOffAddress.Video} durationInFrames={cutOffAddress.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SameJuice" component={sameJuice.Video} durationInFrames={sameJuice.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
