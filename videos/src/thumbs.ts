@@ -138,4 +138,5 @@ export const THUMBS: Record<string, Thumb> = {
   nestedDolls: { cwe: 'CWE-674', title: '運動会の朝\n連絡板が全滅', hook: 'しりとりの返信996回で停止', glyph: '((((…', tags: ['学校の連絡板', '返信の返信', '再帰', 'OpenLDAP'], season: false },
   zeroStations: { cwe: 'CWE-253', title: '卵焼きに\n「卵なし」', hook: '親子丼は正しく出るのに', glyph: '0→❌', tags: ['給食の献立アプリ', '見落とし5品', 'find', 'SAMLの事例'], season: false },
   fiveFingers: { cwe: 'CWE-193', title: '帰った客の鍵で\n部屋が開く', hook: '花子さんが寝ている夜に', glyph: '+1→🔓', tags: ['旅館のスマホの鍵', '239組', '2泊3日', 'sudo'], season: false },
+  copyMachine: { cwe: 'CWE-281', title: 'テストの問題が\n生徒に見えた', hook: '先生はコピーしただけなのに', glyph: '📄→👀', tags: ['学校の本棚アプリ', '14本', '見てよい人', 'Nextcloud'], season: false },
 };
