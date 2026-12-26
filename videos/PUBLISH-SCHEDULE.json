@@ -550,5 +550,11 @@
     "video": "dnsRebinding",
     "cwe": "CWE-350",
     "at": "2026-12-31T06:00:00+09:00"
+  },
+  {
+    "id": "bGiCfJz0Fnk",
+    "video": "publicBucket",
+    "cwe": "CWE-732",
+    "at": "2026-12-31T18:00:00+09:00"
   }
 ]
