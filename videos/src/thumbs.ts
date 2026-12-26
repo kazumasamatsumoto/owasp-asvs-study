@@ -114,4 +114,5 @@ export const THUMBS: Record<string, Thumb> = {
   testCode: { cwe: 'CWE-489', title: '消し忘れた\nテスト番号', hook: '他人の商品券3万円が使える', glyph: '000000', tags: ['商品券アプリ', 'SMSの番号', '裏口', 'ABB の事例'] },
   halfRead: { cwe: 'CWE-777', title: '社員だけの\n掲示板に侵入', hook: 'アドレスに書き足しただけ', glyph: '.taro', tags: ['正規表現', 're.match', '214人の連絡先', 'AFFiNE の事例'] },
   checkInPage: { cwe: 'CWE-603', title: '320人の\n合否が丸見え', hook: 'ソースを表示しただけ', glyph: 'rows=[ ]', tags: ['合格発表', '暗証番号なし', 'JavaScript', '工場の機器の事例'] },
+  fromLine: { cwe: 'CWE-290', title: '偽の校長が\n「休校です」', hook: '差出人を1行書いただけ', glyph: 'From:', tags: ['お知らせメール', '480人に届く', 'SPFとDMARC', 'Postie'] },
 };
