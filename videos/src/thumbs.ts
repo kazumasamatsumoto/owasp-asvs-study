@@ -150,4 +150,5 @@ export const THUMBS: Record<string, Thumb> = {
   cancelBuys: { cwe: 'CWE-783', title: '「やめる」で\n買えた', hook: '子どものゲームで29万円', glyph: '🚪→💎', tags: ['親の暗証番号', '30回押すだけ', '優先順位', 'Linuxの事例'], season: false },
   deadSwitch: { cwe: 'CWE-447', title: 'オンなのに\n入られた', hook: 'パスワードだけで312人', glyph: '✅→🔓', tags: ['二段階認証', '保存しました', '飾りのスイッチ', 'IEの事例'], season: false },
   twoCards: { cwe: 'CWE-683', title: 'ブロックした\nのに見える', hook: '430人の日記が相手に丸見え', glyph: '👩⇄🕵️', tags: ['日記アプリ', '渡す順番が逆', '今いる店', 'WikkaWikiの事例'], season: false },
+  samePaper: { cwe: 'CWE-595', title: '止めたカード\nで開いた', hook: '75枚のうち62枚で玄関が開く', glyph: '1412≠1412', tags: ['マンション', '257番から先', 'is と ==', 'Netmaskの例'], season: false },
 };
