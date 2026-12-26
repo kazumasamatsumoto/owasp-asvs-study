@@ -157,4 +157,5 @@ export const THUMBS: Record<string, Thumb> = {
   redSlip: { cwe: 'CWE-584', title: '貸金庫が\n全部開いた', hook: 'パン屋のポイントカードで900個', glyph: 'finally: return', tags: ['貸金庫', '捨てられた例外', '記録は残る', 'Python 3.14'], season: false },
   twoSpellings: { cwe: 'CWE-180', title: '1枚のカードで\n500万円', hook: '同じコードを1,000回使えた', glyph: 'HKTM = hKTM', tags: ['ギフトカード', '大文字小文字', '順番の間違い', 'WSS4Jの例'], season: false },
   obeyedLetter: { cwe: 'CWE-150', title: 'お茶代の\nはずが320万', hook: '画面だけが書き直されていた', glyph: '\\x1b[2K\\r', tags: ['支払いの承認', '見えない命令', '端末の画面', 'Tomcatの例'], season: false },
+  purpleYen: { cwe: 'CWE-1284', title: '残高500円で\n1,283万円', hook: '金額の欄に3文字打つだけ', glyph: 'nan > 500', tags: ['スマホ決済', '数ではない値', 'むらさき円', 'vLLMの例'], season: false },
 };

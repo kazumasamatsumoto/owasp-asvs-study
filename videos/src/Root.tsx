@@ -307,6 +307,7 @@ import { SCRIPT as BOTH_WRONG } from './videos/bothWrong/script';
 import { SCRIPT as RED_SLIP } from './videos/redSlip/script';
 import { SCRIPT as TWO_SPELLINGS } from './videos/twoSpellings/script';
 import { SCRIPT as OBEYED_LETTER } from './videos/obeyedLetter/script';
+import { SCRIPT as PURPLE_YEN } from './videos/purpleYen/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -384,6 +385,7 @@ import { SCENES as BOTH_WRONG_SCENES } from './videos/bothWrong/Scenes';
 import { SCENES as RED_SLIP_SCENES } from './videos/redSlip/Scenes';
 import { SCENES as TWO_SPELLINGS_SCENES } from './videos/twoSpellings/Scenes';
 import { SCENES as OBEYED_LETTER_SCENES } from './videos/obeyedLetter/Scenes';
+import { SCENES as PURPLE_YEN_SCENES } from './videos/purpleYen/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -461,6 +463,7 @@ import bothWrongDurations from './videos/bothWrong/durations.json';
 import redSlipDurations from './videos/redSlip/durations.json';
 import twoSpellingsDurations from './videos/twoSpellings/durations.json';
 import obeyedLetterDurations from './videos/obeyedLetter/durations.json';
+import purpleYenDurations from './videos/purpleYen/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -631,6 +634,7 @@ const bothWrong = makeVideo('bothWrong', BOTH_WRONG, BOTH_WRONG_SCENES, bothWron
 const redSlip = makeVideo('redSlip', RED_SLIP, RED_SLIP_SCENES, redSlipDurations, { credit });
 const twoSpellings = makeVideo('twoSpellings', TWO_SPELLINGS, TWO_SPELLINGS_SCENES, twoSpellingsDurations, { credit });
 const obeyedLetter = makeVideo('obeyedLetter', OBEYED_LETTER, OBEYED_LETTER_SCENES, obeyedLetterDurations, { credit });
+const purpleYen = makeVideo('purpleYen', PURPLE_YEN, PURPLE_YEN_SCENES, purpleYenDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -790,6 +794,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RedSlip" component={redSlip.Video} durationInFrames={redSlip.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="TwoSpellings" component={twoSpellings.Video} durationInFrames={twoSpellings.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ObeyedLetter" component={obeyedLetter.Video} durationInFrames={obeyedLetter.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="PurpleYen" component={purpleYen.Video} durationInFrames={purpleYen.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
