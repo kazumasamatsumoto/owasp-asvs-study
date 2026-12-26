@@ -586,5 +586,11 @@
     "video": "sharedMemo",
     "cwe": "CWE-488",
     "at": "2027-01-01T06:00:00+09:00"
+  },
+  {
+    "id": "WbcINUCVdTs",
+    "video": "flipCookie",
+    "cwe": "CWE-649",
+    "at": "2027-01-01T18:00:00+09:00"
   }
 ]
