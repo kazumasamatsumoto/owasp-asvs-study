@@ -119,4 +119,5 @@ export const THUMBS: Record<string, Thumb> = {
   unreadReply: { cwe: 'CWE-252', title: '残高0円から\n100万円送金', hook: '「できません」を無視', glyph: 'False', tags: ['銀行の送金', '返事を見ない', '1億円まで増えた', 'NASAの事例'], season: false },
   searchPeek: { cwe: 'CWE-612', title: '検索したら\n24人の異動先', hook: '開けない文書が読めた', glyph: '🔍異動', tags: ['社内検索', '抜粋に出る', '件数でも分かる', 'OpenSearch'], season: false },
   nameAnswer: { cwe: 'CWE-804', title: '300席を\n1人で買い占め', hook: '答えはファイル名に', glyph: 'C29XM', tags: ['チケット', '絵の文字の確認', 'CAPTCHA', 'ルーターの事例'], season: false },
+  shortLink: { cwe: 'CWE-334', title: '3000家族の\nアルバム丸見え', hook: '共有リンクが短すぎた', glyph: '/a/25826', tags: ['共有リンク', '5桁の数字', '73秒', 'Googleマップの事例'], season: false },
 };

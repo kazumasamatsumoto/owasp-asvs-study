@@ -123,6 +123,7 @@
 | 115 | だれも見ていない返事（引き出しの関数が「できません」と返しているのに、見ずに次の行で入金するので、残高 0 円の口座から 100 万円が送れて、100 回で 1 億円になる） | CWE-252 | labs/lab115 | unreadReply | 上げ待ち（題: 返事を見ない送金｜残高0円の口座から100万円が送れてしまう【CWE-252】、説明: drafts/desc-unreadReply.txt、サムネイル: out/thumbs/unreadReply.png、動画: out/unreadReply.mp4） | — | 4:28 | 未予約 |
 | 116 | 開けない文書が、検索に出る（社内検索に「異動」と入れるだけで、開くと「見る権限がありません」と断られる内示の中身が抜粋に並び、24 人の異動先が、本人より先に分かる） | CWE-612 | labs/lab116 | searchPeek | 上げ待ち（題: 社内検索｜「異動」と入れるだけで24人の異動先が本人より先に分かる【CWE-612】、説明: drafts/desc-searchPeek.txt、サムネイル: out/thumbs/searchPeek.png、動画: out/searchPeek.mp4） | — | 4:26 | 未予約 |
 | 117 | 答えが書いてある、絵の名前（推測できる CAPTCHA。チケット売り場の「絵の文字を入れてください」の答えが、絵のファイル名に書いてあり、名前を写すだけのプログラムに、ライブの 300 席が 9 秒で買い占められる） | CWE-804 | labs/lab117 | nameAnswer | 上げ待ち（題: 絵の文字の確認｜答えがファイル名にあり300席を1人が買い占め【CWE-804】、説明: drafts/desc-nameAnswer.txt、サムネイル: out/thumbs/nameAnswer.png、動画: out/nameAnswer.mp4） | — | 4:28 | 未予約 |
+| 118 | 短すぎる共有リンク（家族アルバムの共有リンクの最後が 5 桁の数字なので、00000 から順に開くだけで、3,000 家族のアルバム、写真 94,500 枚が、73 秒で全部見られる） | CWE-334 | labs/lab118 | shortLink | 上げ待ち（題: 短い共有リンク｜5桁を順に開くだけで3,000家族の写真が丸見え【CWE-334】、説明: drafts/desc-shortLink.txt、サムネイル: out/thumbs/shortLink.png、動画: out/shortLink.mp4） | — | 4:40 | 未予約 |
 
 ## ショート
 
