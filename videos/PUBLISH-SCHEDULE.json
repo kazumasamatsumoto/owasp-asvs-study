@@ -526,5 +526,11 @@
     "video": "internalHeader",
     "cwe": "CWE-863",
     "at": "2026-12-30T18:00:00+09:00"
+  },
+  {
+    "id": "FJKyJLJe1HU",
+    "video": "sameName",
+    "cwe": "CWE-427",
+    "at": "2026-12-30T18:00:00+09:00"
   }
 ]
