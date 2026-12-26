@@ -128,4 +128,5 @@ export const THUMBS: Record<string, Thumb> = {
   cutOffAddress: { cwe: 'CWE-359', title: '切り取った\n住所がもどる', hook: '当選はがきの写真から48人分', glyph: '✂️🏠', tags: ['掲示板の写真', '後ろに残る', 'Pixel', 'Windows'], season: false },
   sameJuice: { cwe: 'CWE-759', title: '借りた本が\n同僚にばれた', hook: '電話番号を入れただけ', glyph: '📞→📚', tags: ['図書館の記録', '匿名のはず', 'ハッシュ', 'NYのタクシー'], season: false },
   longName: { cwe: 'CWE-187', title: '名前が長いと\n全部開く', hook: '暗証番号は何でもいい', glyph: '0000', tags: ['宅配ボックス', '320部屋', 'bcrypt', '72バイト'], season: false },
+  sameWeight: { cwe: 'CWE-328', title: '月3千円が\n月30万円に', hook: '申込書の指紋は同じまま', glyph: '📝→💸', tags: ['電子契約', '120人全員', 'MD5', 'Flame'], season: false },
 };
