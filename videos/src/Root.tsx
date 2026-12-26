@@ -279,6 +279,7 @@ import { SCRIPT as CUT_OFF_ADDRESS } from './videos/cutOffAddress/script';
 import { SCRIPT as SAME_JUICE } from './videos/sameJuice/script';
 import { SCRIPT as LONG_NAME } from './videos/longName/script';
 import { SCRIPT as SAME_WEIGHT } from './videos/sameWeight/script';
+import { SCRIPT as FAR_RULER } from './videos/farRuler/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -328,6 +329,7 @@ import { SCENES as CUT_OFF_ADDRESS_SCENES } from './videos/cutOffAddress/Scenes'
 import { SCENES as SAME_JUICE_SCENES } from './videos/sameJuice/Scenes';
 import { SCENES as LONG_NAME_SCENES } from './videos/longName/Scenes';
 import { SCENES as SAME_WEIGHT_SCENES } from './videos/sameWeight/Scenes';
+import { SCENES as FAR_RULER_SCENES } from './videos/farRuler/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -377,6 +379,7 @@ import cutOffAddressDurations from './videos/cutOffAddress/durations.json';
 import sameJuiceDurations from './videos/sameJuice/durations.json';
 import longNameDurations from './videos/longName/durations.json';
 import sameWeightDurations from './videos/sameWeight/durations.json';
+import farRulerDurations from './videos/farRuler/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -519,6 +522,7 @@ const cutOffAddress = makeVideo('cutOffAddress', CUT_OFF_ADDRESS, CUT_OFF_ADDRES
 const sameJuice = makeVideo('sameJuice', SAME_JUICE, SAME_JUICE_SCENES, sameJuiceDurations, { credit });
 const longName = makeVideo('longName', LONG_NAME, LONG_NAME_SCENES, longNameDurations, { credit });
 const sameWeight = makeVideo('sameWeight', SAME_WEIGHT, SAME_WEIGHT_SCENES, sameWeightDurations, { credit });
+const farRuler = makeVideo('farRuler', FAR_RULER, FAR_RULER_SCENES, farRulerDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -650,6 +654,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SameJuice" component={sameJuice.Video} durationInFrames={sameJuice.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LongName" component={longName.Video} durationInFrames={longName.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SameWeight" component={sameWeight.Video} durationInFrames={sameWeight.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="FarRuler" component={farRuler.Video} durationInFrames={farRuler.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
