@@ -544,5 +544,11 @@
     "video": "windowMessage",
     "cwe": "CWE-346",
     "at": "2026-12-31T06:00:00+09:00"
+  },
+  {
+    "id": "EVeh7aQUWAY",
+    "video": "dnsRebinding",
+    "cwe": "CWE-350",
+    "at": "2026-12-31T06:00:00+09:00"
   }
 ]
