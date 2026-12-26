@@ -113,6 +113,7 @@
 | 105 | 同じ項目を 2 回送る（パラメータ汚染。自分の部屋しか開けられないはずのホテルのアプリで、部屋番号を 2 つ書いて送ると、受付は 1 つ目、鍵の機械は 2 つ目を読み、花子さんの部屋も、40 室のドアも全部開く） | CWE-235 | labs/lab105 | twoRooms | 上げ待ち（題: 同じ項目を2回送る｜ホテルのアプリで他人の部屋のドアが開く【CWE-235】、説明: drafts/desc-twoRooms.txt、サムネイル: out/thumbs/twoRooms.png、動画: out/twoRooms.mp4） | — | 4:41 | 未予約 |
 | 106 | 匿名アンケートの絞り込み（名前を書かない会社のアンケートなのに、結果のページで「経理」と「30代」に絞るだけで、花子さんの「転職を考えている」が、部長に分かる） | CWE-202 | labs/lab106 | secretSurvey | 上げ待ち（題: 匿名アンケート｜絞り込むだけで花子さんの「転職したい」が部長に【CWE-202】、説明: drafts/desc-secretSurvey.txt、サムネイル: out/thumbs/secretSurvey.png、動画: out/secretSurvey.mp4） | — | 4:36 | 未予約 |
 | 107 | わざと起こすロック（オークションの終了 2 分前に、花子さんの名前で 5 回間違えるだけで、花子さんは正しいパスワードでも入れなくなり、温泉の宿泊券を太郎さんが 30,500 円で競り落とす） | CWE-645 | labs/lab107 | lockedOut | 上げ待ち（題: わざと起こすロック｜5回間違えるだけでオークションの相手を締め出す【CWE-645】、説明: drafts/desc-lockedOut.txt、サムネイル: out/thumbs/lockedOut.png、動画: out/lockedOut.mp4） | — | 4:20 | 未予約 |
+| 108 | キャッシュポイズニング（1 人がヘッダを 1 行足して福袋のページを開くだけで、その返事が共有キャッシュに置かれ、次に本物の URL を開いた 300 人全員の「買う」ボタンが、偽のお店に向く） | CWE-349 | labs/lab108 | poisonedCache | 上げ待ち（題: キャッシュポイズニング｜1行足すだけで300人の「買う」が偽のお店へ【CWE-349】、説明: drafts/desc-poisonedCache.txt、サムネイル: out/thumbs/poisonedCache.png、動画: out/poisonedCache.mp4） | — | 4:35 | 未予約 |
 
 ## ショート
 
