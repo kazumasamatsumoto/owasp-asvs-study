@@ -574,5 +574,11 @@
     "video": "smallTotal",
     "cwe": "CWE-841",
     "at": "2027-01-01T06:00:00+09:00"
+  },
+  {
+    "id": "BaVMTNor2tk",
+    "video": "hashLogin",
+    "cwe": "CWE-836",
+    "at": "2027-01-01T06:00:00+09:00"
   }
 ]
