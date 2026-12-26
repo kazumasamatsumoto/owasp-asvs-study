@@ -158,4 +158,5 @@ export const THUMBS: Record<string, Thumb> = {
   twoSpellings: { cwe: 'CWE-180', title: '1枚のカードで\n500万円', hook: '同じコードを1,000回使えた', glyph: 'HKTM = hKTM', tags: ['ギフトカード', '大文字小文字', '順番の間違い', 'WSS4Jの例'], season: false },
   obeyedLetter: { cwe: 'CWE-150', title: 'お茶代の\nはずが320万', hook: '画面だけが書き直されていた', glyph: '\\x1b[2K\\r', tags: ['支払いの承認', '見えない命令', '端末の画面', 'Tomcatの例'], season: false },
   purpleYen: { cwe: 'CWE-1284', title: '残高500円で\n1,283万円', hook: '金額の欄に3文字打つだけ', glyph: 'nan > 500', tags: ['スマホ決済', '数ではない値', 'むらさき円', 'vLLMの例'], season: false },
+  jokerCard: { cwe: 'CWE-155', title: '1文字で\n1,500席', hook: '正しいコードの人が入れない', glyph: "LIKE '%'", tags: ['電子チケット', '記号1つ', 'ジョーカー', 'WordPressの例'], season: false },
 };
