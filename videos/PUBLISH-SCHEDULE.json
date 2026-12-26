@@ -580,5 +580,11 @@
     "video": "hashLogin",
     "cwe": "CWE-836",
     "at": "2027-01-01T06:00:00+09:00"
+  },
+  {
+    "id": "3AqgelqDV9A",
+    "video": "sharedMemo",
+    "cwe": "CWE-488",
+    "at": "2027-01-01T06:00:00+09:00"
   }
 ]
