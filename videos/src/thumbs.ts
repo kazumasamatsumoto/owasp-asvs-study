@@ -139,4 +139,5 @@ export const THUMBS: Record<string, Thumb> = {
   zeroStations: { cwe: 'CWE-253', title: '卵焼きに\n「卵なし」', hook: '親子丼は正しく出るのに', glyph: '0→❌', tags: ['給食の献立アプリ', '見落とし5品', 'find', 'SAMLの事例'], season: false },
   fiveFingers: { cwe: 'CWE-193', title: '帰った客の鍵で\n部屋が開く', hook: '花子さんが寝ている夜に', glyph: '+1→🔓', tags: ['旅館のスマホの鍵', '239組', '2泊3日', 'sudo'], season: false },
   copyMachine: { cwe: 'CWE-281', title: 'テストの問題が\n生徒に見えた', hook: '先生はコピーしただけなのに', glyph: '📄→👀', tags: ['学校の本棚アプリ', '14本', '見てよい人', 'Nextcloud'], season: false },
+  octopusTaxi: { cwe: 'CWE-1389', title: '10を012と\n書いただけ', hook: '旅券番号1,240人分が出た', glyph: '012=10', tags: ['旅のしおりアプリ', '番地の読み違え', 'SSRF', 'Python'], season: false },
 };

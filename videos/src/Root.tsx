@@ -289,6 +289,7 @@ import { SCRIPT as NESTED_DOLLS } from './videos/nestedDolls/script';
 import { SCRIPT as ZERO_STATIONS } from './videos/zeroStations/script';
 import { SCRIPT as FIVE_FINGERS } from './videos/fiveFingers/script';
 import { SCRIPT as COPY_MACHINE } from './videos/copyMachine/script';
+import { SCRIPT as OCTOPUS_TAXI } from './videos/octopusTaxi/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -348,6 +349,7 @@ import { SCENES as NESTED_DOLLS_SCENES } from './videos/nestedDolls/Scenes';
 import { SCENES as ZERO_STATIONS_SCENES } from './videos/zeroStations/Scenes';
 import { SCENES as FIVE_FINGERS_SCENES } from './videos/fiveFingers/Scenes';
 import { SCENES as COPY_MACHINE_SCENES } from './videos/copyMachine/Scenes';
+import { SCENES as OCTOPUS_TAXI_SCENES } from './videos/octopusTaxi/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -407,6 +409,7 @@ import nestedDollsDurations from './videos/nestedDolls/durations.json';
 import zeroStationsDurations from './videos/zeroStations/durations.json';
 import fiveFingersDurations from './videos/fiveFingers/durations.json';
 import copyMachineDurations from './videos/copyMachine/durations.json';
+import octopusTaxiDurations from './videos/octopusTaxi/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -559,6 +562,7 @@ const nestedDolls = makeVideo('nestedDolls', NESTED_DOLLS, NESTED_DOLLS_SCENES, 
 const zeroStations = makeVideo('zeroStations', ZERO_STATIONS, ZERO_STATIONS_SCENES, zeroStationsDurations, { credit });
 const fiveFingers = makeVideo('fiveFingers', FIVE_FINGERS, FIVE_FINGERS_SCENES, fiveFingersDurations, { credit });
 const copyMachine = makeVideo('copyMachine', COPY_MACHINE, COPY_MACHINE_SCENES, copyMachineDurations, { credit });
+const octopusTaxi = makeVideo('octopusTaxi', OCTOPUS_TAXI, OCTOPUS_TAXI_SCENES, octopusTaxiDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -700,6 +704,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ZeroStations" component={zeroStations.Video} durationInFrames={zeroStations.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="FiveFingers" component={fiveFingers.Video} durationInFrames={fiveFingers.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CopyMachine" component={copyMachine.Video} durationInFrames={copyMachine.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="OctopusTaxi" component={octopusTaxi.Video} durationInFrames={octopusTaxi.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
