@@ -165,4 +165,5 @@ export const THUMBS: Record<string, Thumb> = {
   zeroSlices: { cwe: 'CWE-369', title: '1,795組の\n精算が停止', hook: '「0人で割って」と1件だけ', glyph: '÷ 0', tags: ['割り勘アプリ', '0で割る', 'ピザのロボット', 'Ollamaの例'], season: false },
   parrotReturn: { cwe: 'CWE-1341', title: '79組の部屋が\nどこにも無い', hook: 'キャンセルを80回押しただけ', glyph: 'free += 1', tags: ['旅館の予約', '2回返す', 'オウム', 'Windowsの例'], season: false },
   beefTag: { cwe: 'CWE-1288', title: '398万円の\n旅が800円', hook: '料金の番号を1つ変えただけ', glyph: '771 → 101', tags: ['旅行サイト', '組み合わせ', 'もやしの値札', 'TYPO3の例'], season: false },
+  occupiedSign: { cwe: 'CWE-412', title: '避難所の案内が\n朝まで直せない', hook: '編集画面を開いて帰っただけ', glyph: '編集中', tags: ['市のサイト', '外からの鍵', 'トイレの札', 'Nextcloudの例'], season: false },
 };

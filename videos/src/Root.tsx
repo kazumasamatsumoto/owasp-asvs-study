@@ -315,6 +315,7 @@ import { SCRIPT as KIMONO_SIGN } from './videos/kimonoSign/script';
 import { SCRIPT as ZERO_SLICES } from './videos/zeroSlices/script';
 import { SCRIPT as PARROT_RETURN } from './videos/parrotReturn/script';
 import { SCRIPT as BEEF_TAG } from './videos/beefTag/script';
+import { SCRIPT as OCCUPIED_SIGN } from './videos/occupiedSign/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -400,6 +401,7 @@ import { SCENES as KIMONO_SIGN_SCENES } from './videos/kimonoSign/Scenes';
 import { SCENES as ZERO_SLICES_SCENES } from './videos/zeroSlices/Scenes';
 import { SCENES as PARROT_RETURN_SCENES } from './videos/parrotReturn/Scenes';
 import { SCENES as BEEF_TAG_SCENES } from './videos/beefTag/Scenes';
+import { SCENES as OCCUPIED_SIGN_SCENES } from './videos/occupiedSign/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -485,6 +487,7 @@ import kimonoSignDurations from './videos/kimonoSign/durations.json';
 import zeroSlicesDurations from './videos/zeroSlices/durations.json';
 import parrotReturnDurations from './videos/parrotReturn/durations.json';
 import beefTagDurations from './videos/beefTag/durations.json';
+import occupiedSignDurations from './videos/occupiedSign/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -663,6 +666,7 @@ const kimonoSign = makeVideo('kimonoSign', KIMONO_SIGN, KIMONO_SIGN_SCENES, kimo
 const zeroSlices = makeVideo('zeroSlices', ZERO_SLICES, ZERO_SLICES_SCENES, zeroSlicesDurations, { credit });
 const parrotReturn = makeVideo('parrotReturn', PARROT_RETURN, PARROT_RETURN_SCENES, parrotReturnDurations, { credit });
 const beefTag = makeVideo('beefTag', BEEF_TAG, BEEF_TAG_SCENES, beefTagDurations, { credit });
+const occupiedSign = makeVideo('occupiedSign', OCCUPIED_SIGN, OCCUPIED_SIGN_SCENES, occupiedSignDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -830,6 +834,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ZeroSlices" component={zeroSlices.Video} durationInFrames={zeroSlices.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ParrotReturn" component={parrotReturn.Video} durationInFrames={parrotReturn.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="BeefTag" component={beefTag.Video} durationInFrames={beefTag.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="OccupiedSign" component={occupiedSign.Video} durationInFrames={occupiedSign.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
