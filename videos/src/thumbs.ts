@@ -112,4 +112,5 @@ export const THUMBS: Record<string, Thumb> = {
   poisonedCache: { cwe: 'CWE-349', title: '本物の店が\n偽物行きに', hook: '300人の「買う」がすり替わる', glyph: '1→300', tags: ['キャッシュ', '元日の福袋', 'ヘッダ1行', 'Nuxt'] },
   smsBill: { cwe: 'CWE-799', title: '一晩で\n86万円請求', hook: '送信ボタンを押し続けただけ', glyph: '¥40×∞', tags: ['SMS', '確認コード', '海外の番号', 'Okta の報告'] },
   testCode: { cwe: 'CWE-489', title: '消し忘れた\nテスト番号', hook: '他人の商品券3万円が使える', glyph: '000000', tags: ['商品券アプリ', 'SMSの番号', '裏口', 'ABB の事例'] },
+  halfRead: { cwe: 'CWE-777', title: '社員だけの\n掲示板に侵入', hook: 'アドレスに書き足しただけ', glyph: '.taro', tags: ['正規表現', 're.match', '214人の連絡先', 'AFFiNE の事例'] },
 };
