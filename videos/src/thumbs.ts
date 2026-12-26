@@ -122,4 +122,5 @@ export const THUMBS: Record<string, Thumb> = {
   shortLink: { cwe: 'CWE-334', title: '3000家族の\nアルバム丸見え', hook: '共有リンクが短すぎた', glyph: '/a/25826', tags: ['共有リンク', '5桁の数字', '73秒', 'Googleマップの事例'], season: false },
   unreturnedPen: { cwe: 'CWE-460', title: '10回送ると\n予約が全滅', hook: '「2月30日」と入れるだけ', glyph: '2/30', tags: ['病院の予約サイト', '接続の返し忘れ', '120人全員', 'finally'], season: false },
   toEveryone: { cwe: 'CWE-201', title: '1通で240人\nの名前がばれる', hook: '相談室のお知らせメール', glyph: 'To:👥', tags: ['宛先に全員', 'Bccの落とし穴', '取り消せない', '1人に1通'], season: false },
+  replyForever: { cwe: 'CWE-835', title: '1通のメールが\n2万通になる', hook: '自動返信どうしが会話', glyph: '✉️⇄✉️', tags: ['お店の自動返信', '3:33に上限', '確認メール0通', '1日1通'], season: false },
 };
