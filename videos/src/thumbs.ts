@@ -143,4 +143,5 @@ export const THUMBS: Record<string, Thumb> = {
   fullDoorbell: { cwe: 'CWE-779', title: '侵入の記録が\n消えていた', hook: 'だれも消していないのに', glyph: '×5,000', tags: ['給与アプリ', '4分で消えた', '記録のしすぎ', 'ログの置き場'], season: false },
   sameShelf: { cwe: 'CWE-407', title: '荷物のページが\n動かない', hook: '番号を並べた20通だけで', glyph: '00,00→⏳', tags: ['荷物の追跡', '同じ棚', '2倍で4倍', 'Python'], season: false },
   sameCloset: { cwe: 'CWE-521', title: '50人の給与が\n丸見えに', hook: '1人に1回試しただけで', glyph: 'Winter2026!', tags: ['給与明細アプリ', '記号の決まり', 'パスワード', 'NIST'], season: false },
+  spareKey: { cwe: 'CWE-266', title: '386万円が\n消えた', hook: '招待メール1通だけで', glyph: '係→👑', tags: ['町内会の積立金', 'もちつきの係', '招待の役', 'Python'], season: false },
 };

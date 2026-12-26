@@ -293,6 +293,7 @@ import { SCRIPT as OCTOPUS_TAXI } from './videos/octopusTaxi/script';
 import { SCRIPT as FULL_DOORBELL } from './videos/fullDoorbell/script';
 import { SCRIPT as SAME_SHELF } from './videos/sameShelf/script';
 import { SCRIPT as SAME_CLOSET } from './videos/sameCloset/script';
+import { SCRIPT as SPARE_KEY } from './videos/spareKey/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -356,6 +357,7 @@ import { SCENES as OCTOPUS_TAXI_SCENES } from './videos/octopusTaxi/Scenes';
 import { SCENES as FULL_DOORBELL_SCENES } from './videos/fullDoorbell/Scenes';
 import { SCENES as SAME_SHELF_SCENES } from './videos/sameShelf/Scenes';
 import { SCENES as SAME_CLOSET_SCENES } from './videos/sameCloset/Scenes';
+import { SCENES as SPARE_KEY_SCENES } from './videos/spareKey/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -419,6 +421,7 @@ import octopusTaxiDurations from './videos/octopusTaxi/durations.json';
 import fullDoorbellDurations from './videos/fullDoorbell/durations.json';
 import sameShelfDurations from './videos/sameShelf/durations.json';
 import sameClosetDurations from './videos/sameCloset/durations.json';
+import spareKeyDurations from './videos/spareKey/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -575,6 +578,7 @@ const octopusTaxi = makeVideo('octopusTaxi', OCTOPUS_TAXI, OCTOPUS_TAXI_SCENES, 
 const fullDoorbell = makeVideo('fullDoorbell', FULL_DOORBELL, FULL_DOORBELL_SCENES, fullDoorbellDurations, { credit });
 const sameShelf = makeVideo('sameShelf', SAME_SHELF, SAME_SHELF_SCENES, sameShelfDurations, { credit });
 const sameCloset = makeVideo('sameCloset', SAME_CLOSET, SAME_CLOSET_SCENES, sameClosetDurations, { credit });
+const spareKey = makeVideo('spareKey', SPARE_KEY, SPARE_KEY_SCENES, spareKeyDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -720,6 +724,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FullDoorbell" component={fullDoorbell.Video} durationInFrames={fullDoorbell.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SameShelf" component={sameShelf.Video} durationInFrames={sameShelf.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SameCloset" component={sameCloset.Video} durationInFrames={sameCloset.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SpareKey" component={spareKey.Video} durationInFrames={spareKey.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
