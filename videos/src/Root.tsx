@@ -291,6 +291,7 @@ import { SCRIPT as FIVE_FINGERS } from './videos/fiveFingers/script';
 import { SCRIPT as COPY_MACHINE } from './videos/copyMachine/script';
 import { SCRIPT as OCTOPUS_TAXI } from './videos/octopusTaxi/script';
 import { SCRIPT as FULL_DOORBELL } from './videos/fullDoorbell/script';
+import { SCRIPT as SAME_SHELF } from './videos/sameShelf/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -352,6 +353,7 @@ import { SCENES as FIVE_FINGERS_SCENES } from './videos/fiveFingers/Scenes';
 import { SCENES as COPY_MACHINE_SCENES } from './videos/copyMachine/Scenes';
 import { SCENES as OCTOPUS_TAXI_SCENES } from './videos/octopusTaxi/Scenes';
 import { SCENES as FULL_DOORBELL_SCENES } from './videos/fullDoorbell/Scenes';
+import { SCENES as SAME_SHELF_SCENES } from './videos/sameShelf/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -413,6 +415,7 @@ import fiveFingersDurations from './videos/fiveFingers/durations.json';
 import copyMachineDurations from './videos/copyMachine/durations.json';
 import octopusTaxiDurations from './videos/octopusTaxi/durations.json';
 import fullDoorbellDurations from './videos/fullDoorbell/durations.json';
+import sameShelfDurations from './videos/sameShelf/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -567,6 +570,7 @@ const fiveFingers = makeVideo('fiveFingers', FIVE_FINGERS, FIVE_FINGERS_SCENES, 
 const copyMachine = makeVideo('copyMachine', COPY_MACHINE, COPY_MACHINE_SCENES, copyMachineDurations, { credit });
 const octopusTaxi = makeVideo('octopusTaxi', OCTOPUS_TAXI, OCTOPUS_TAXI_SCENES, octopusTaxiDurations, { credit });
 const fullDoorbell = makeVideo('fullDoorbell', FULL_DOORBELL, FULL_DOORBELL_SCENES, fullDoorbellDurations, { credit });
+const sameShelf = makeVideo('sameShelf', SAME_SHELF, SAME_SHELF_SCENES, sameShelfDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -710,6 +714,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CopyMachine" component={copyMachine.Video} durationInFrames={copyMachine.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="OctopusTaxi" component={octopusTaxi.Video} durationInFrames={octopusTaxi.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="FullDoorbell" component={fullDoorbell.Video} durationInFrames={fullDoorbell.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SameShelf" component={sameShelf.Video} durationInFrames={sameShelf.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
