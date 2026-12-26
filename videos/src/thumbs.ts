@@ -134,4 +134,5 @@ export const THUMBS: Record<string, Thumb> = {
   sameBirthday: { cwe: 'CWE-1023', title: '別の花子さんの\n薬が出た', hook: '名前と誕生日が同じだけで', glyph: '👩≠👩', tags: ['保険証のひも付け', '7人', '同姓同名', 'マイナンバー'], season: false },
   openCurtain: { cwe: 'CWE-1188', title: '鍵の置き場所が\n検索に出る', hook: '仲間だけのつもりで書いたのに', glyph: '🔍→🔑', tags: ['予定ボード', '48軒', '初期設定', 'Power Apps'], season: false },
   scissorsTape: { cwe: 'CWE-833', title: '180人が\n払えない昼', hook: '2つ同時に押しただけで', glyph: '🔒⇄🔒', tags: ['おさいふアプリ', '払うと取り消す', 'デッドロック'], season: false },
+  roundShelf: { cwe: 'CWE-129', title: '第0話を開くと\n最終回が出た', hook: '12週間先なのに犯人がばれる', glyph: '48→0', tags: ['まんがアプリ', '12話ぶん', '番号の確かめ', 'Android'], season: false },
 };
