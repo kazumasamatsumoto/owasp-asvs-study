@@ -107,4 +107,5 @@ export const THUMBS: Record<string, Thumb> = {
   backButton: { cwe: 'CWE-525', title: '戻るボタン\nで丸見え', hook: '家の住所と留守の日が出た', glyph: '←1回', tags: ['ログアウト', '共用PC', 'no-store', 'iTop'] },
   keepsGoing: { cwe: 'CWE-698', title: '断ったのに\n続きが動く', hook: '着付け予約48人分が消えた', glyph: '48 → 0', tags: ['リダイレクト', '成人式', 'return', 'Tomcat'] },
   twoRooms: { cwe: 'CWE-235', title: '他人の部屋\nが開く', hook: '部屋番号を2つ書いただけ', glyph: '205&308', tags: ['ホテル', 'スマホの鍵', '同じ項目を2回', 'Laravel'] },
+  secretSurvey: { cwe: 'CWE-202', title: '匿名なのに\n名前がばれる', hook: '「転職したい」が部長に', glyph: '1人=100%', tags: ['アンケート', '絞り込み', '引き算', 'Ash'] },
 };

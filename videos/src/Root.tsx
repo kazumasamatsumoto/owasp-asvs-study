@@ -257,6 +257,7 @@ import { SCRIPT as OLD_SIGNPOST } from './videos/oldSignpost/script';
 import { SCRIPT as BACK_BUTTON } from './videos/backButton/script';
 import { SCRIPT as KEEPS_GOING } from './videos/keepsGoing/script';
 import { SCRIPT as TWO_ROOMS } from './videos/twoRooms/script';
+import { SCRIPT as SECRET_SURVEY } from './videos/secretSurvey/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -284,6 +285,7 @@ import { SCENES as OLD_SIGNPOST_SCENES } from './videos/oldSignpost/Scenes';
 import { SCENES as BACK_BUTTON_SCENES } from './videos/backButton/Scenes';
 import { SCENES as KEEPS_GOING_SCENES } from './videos/keepsGoing/Scenes';
 import { SCENES as TWO_ROOMS_SCENES } from './videos/twoRooms/Scenes';
+import { SCENES as SECRET_SURVEY_SCENES } from './videos/secretSurvey/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -311,6 +313,7 @@ import oldSignpostDurations from './videos/oldSignpost/durations.json';
 import backButtonDurations from './videos/backButton/durations.json';
 import keepsGoingDurations from './videos/keepsGoing/durations.json';
 import twoRoomsDurations from './videos/twoRooms/durations.json';
+import secretSurveyDurations from './videos/secretSurvey/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -431,6 +434,7 @@ const oldSignpost = makeVideo('oldSignpost', OLD_SIGNPOST, OLD_SIGNPOST_SCENES, 
 const backButton = makeVideo('backButton', BACK_BUTTON, BACK_BUTTON_SCENES, backButtonDurations, { credit });
 const keepsGoing = makeVideo('keepsGoing', KEEPS_GOING, KEEPS_GOING_SCENES, keepsGoingDurations, { credit });
 const twoRooms = makeVideo('twoRooms', TWO_ROOMS, TWO_ROOMS_SCENES, twoRoomsDurations, { credit });
+const secretSurvey = makeVideo('secretSurvey', SECRET_SURVEY, SECRET_SURVEY_SCENES, secretSurveyDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -540,6 +544,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BackButton" component={backButton.Video} durationInFrames={backButton.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="KeepsGoing" component={keepsGoing.Video} durationInFrames={keepsGoing.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="TwoRooms" component={twoRooms.Video} durationInFrames={twoRooms.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="SecretSurvey" component={secretSurvey.Video} durationInFrames={secretSurvey.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
