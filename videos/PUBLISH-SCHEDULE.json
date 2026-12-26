@@ -556,5 +556,11 @@
     "video": "publicBucket",
     "cwe": "CWE-732",
     "at": "2026-12-31T18:00:00+09:00"
+  },
+  {
+    "id": "opW754gcowI",
+    "video": "react2shell",
+    "cwe": "CWE-502",
+    "at": "2026-12-31T18:00:00+09:00"
   }
 ]
