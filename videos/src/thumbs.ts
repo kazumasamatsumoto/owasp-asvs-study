@@ -130,4 +130,5 @@ export const THUMBS: Record<string, Thumb> = {
   longName: { cwe: 'CWE-187', title: '名前が長いと\n全部開く', hook: '暗証番号は何でもいい', glyph: '0000', tags: ['宅配ボックス', '320部屋', 'bcrypt', '72バイト'], season: false },
   sameWeight: { cwe: 'CWE-328', title: '月3千円が\n月30万円に', hook: '申込書の指紋は同じまま', glyph: '📝→💸', tags: ['電子契約', '120人全員', 'MD5', 'Flame'], season: false },
   farRuler: { cwe: 'CWE-681', title: '他人の結果が\n画面に出た', hook: '自分の番号を正しく入れたのに', glyph: '…123→124', tags: ['検査の受付番号', '178人', '17けた', '小数で読む'], season: false },
+  openedDoor: { cwe: 'CWE-650', title: '押してないのに\n予約が消えた', hook: 'メールを送っただけで84組', glyph: '📩→❌', tags: ['取り消しリンク', 'メールの点検', 'GETとPOST', 'Google'], season: false },
 };

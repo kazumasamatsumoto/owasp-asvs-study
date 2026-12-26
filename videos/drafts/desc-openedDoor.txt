@@ -1,0 +1,19 @@
+キャンプ場の予約が、取り消されていました。花子さんは「予約を取り消す」のリンクを一度も押しておらず、メールもまだ開いていません。確認のメールを 120 組に送っただけで、84 組の予約が消えます。リンクを開いたのは、人ではなく、メール会社の点検のプログラムでした。開かれただけで動くリンクの危なさと直し方を、夜の見回りの例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 押していないのに、予約が取り消された
+0:26 1. 開けただけで切れる電源
+1:12 2. 実際に動かしてみる（点検が開いただけで 84 組が取り消し）
+1:58 3. 実際の事件（2005 年の Google Web Accelerator・HortusFox の CVE-2026-135387）
+2:31 4. 防ぐには（GET は見せるだけ、変えるのは POST）
+3:27 まとめ
+3:47 クイズ（点検のプログラムを名前で断る。これで直る？）
+
+画面のコードは owasp-asvs-study の labs/lab129_opened_door のソースそのままです。キャンプ場も人もメール会社も架空のもので、予約の数（120 組）とメール会社ごとの分け方は、この演習で決めた値です。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab129_opened_door
+
+関連: CWE-650（「GET なら何も変わらない」という思いこみに頼る）／ ASVS V3.5.3 ／ RFC 9110 9.2.1 ／ RFC 8058（ワンクリックの配信停止）
+2005 年の話は、Backpack の開発元のブログによります: https://signalvnoise.com/archives2/google_web_accelerator_hey_not_so_fast_an_alert_for_web_app_designers.php
+メールの点検がリンクを開くことは、Supabase の文書にも書かれています: https://supabase.com/docs/guides/auth/auth-email-templates
+CVSS は、GitHub が付けて NVD に載っている値です（2026 年 12 月 26 日に確認）。CVE-2026-135387（HortusFox）: CVSS 3.1 の 7.1 AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N。
+
+VOICEVOX:青山龍星
