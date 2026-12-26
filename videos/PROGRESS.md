@@ -128,6 +128,7 @@
 | 120 | 全員の名前が載ったお知らせ（宛先に全員を並べたメール。日程変更のお知らせを 1 通送っただけで、心の相談室に通う 240 人のアドレスが全員に見え、同じ会社の太郎さんに、花子さんが通っていることが分かる。Bcc の行も消えずに届くことがある） | CWE-201 | labs/lab120 | toEveryone | 上げ待ち（題: 全員宛てのお知らせ｜1通で相談室に通う240人の名前が全員に見える【CWE-201】、説明: drafts/desc-toEveryone.txt、サムネイル: out/thumbs/toEveryone.png、動画: out/toEveryone.mp4） | — | 4:28 | 未予約 |
 | 121 | 終わらない自動返信（花屋さんを名乗るメールが 1 通届いただけで、ケーキ屋さんと花屋さんの自動返信が返事をし合い、真夜中に 2 万通。1 日に送れる 1 万通を 3:33 に使い切り、朝の予約 60 人の確認メールが、1 通も送れない） | CWE-835 | labs/lab121 | replyForever | 上げ待ち（題: 自動返信｜メール1通で2つの店が返事をし合い一晩で2万通【CWE-835】、説明: drafts/desc-replyForever.txt、サムネイル: out/thumbs/replyForever.png、動画: out/replyForever.mp4） | — | 4:28 | 未予約 |
 | 122 | 退会した人の番号（会員番号の使い回し。退会した花子さんの 52 番を、次に登録した人にまた付けるので、まだ 1 文字も書いていない太郎さんの日記アプリに、花子さんの日記が 31 日分出る） | CWE-226 | labs/lab122 | reusedNumber | 上げ待ち（題: 退会した人の番号｜登録したら他人の日記31日分が書いてあった【CWE-226】、説明: drafts/desc-reusedNumber.txt、サムネイル: out/thumbs/reusedNumber.png、動画: out/reusedNumber.mp4） | — | 4:34 | 未予約 |
+| 123 | 5 年後に開く手紙（nonce の使い回し。暗号にして配ったクラスの手紙に、同じ nonce を使ったので、自分の手紙の中身を知っている太郎さんが、花子さんの「太郎くんのことが好きです」も、35 人分を今日、鍵なしで全部読む） | CWE-323 | labs/lab123 | openedEarly | 上げ待ち（題: 5年後に開く手紙｜暗号化したのに同級生35人の手紙が今日読める【CWE-323】、説明: drafts/desc-openedEarly.txt、サムネイル: out/thumbs/openedEarly.png、動画: out/openedEarly.mp4） | — | 4:26 | 未予約 |
 
 ## ショート
 

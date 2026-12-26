@@ -274,6 +274,7 @@ import { SCRIPT as UNRETURNED_PEN } from './videos/unreturnedPen/script';
 import { SCRIPT as TO_EVERYONE } from './videos/toEveryone/script';
 import { SCRIPT as REPLY_FOREVER } from './videos/replyForever/script';
 import { SCRIPT as REUSED_NUMBER } from './videos/reusedNumber/script';
+import { SCRIPT as OPENED_EARLY } from './videos/openedEarly/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -318,6 +319,7 @@ import { SCENES as UNRETURNED_PEN_SCENES } from './videos/unreturnedPen/Scenes';
 import { SCENES as TO_EVERYONE_SCENES } from './videos/toEveryone/Scenes';
 import { SCENES as REPLY_FOREVER_SCENES } from './videos/replyForever/Scenes';
 import { SCENES as REUSED_NUMBER_SCENES } from './videos/reusedNumber/Scenes';
+import { SCENES as OPENED_EARLY_SCENES } from './videos/openedEarly/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -362,6 +364,7 @@ import unreturnedPenDurations from './videos/unreturnedPen/durations.json';
 import toEveryoneDurations from './videos/toEveryone/durations.json';
 import replyForeverDurations from './videos/replyForever/durations.json';
 import reusedNumberDurations from './videos/reusedNumber/durations.json';
+import openedEarlyDurations from './videos/openedEarly/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -499,6 +502,7 @@ const unreturnedPen = makeVideo('unreturnedPen', UNRETURNED_PEN, UNRETURNED_PEN_
 const toEveryone = makeVideo('toEveryone', TO_EVERYONE, TO_EVERYONE_SCENES, toEveryoneDurations, { credit });
 const replyForever = makeVideo('replyForever', REPLY_FOREVER, REPLY_FOREVER_SCENES, replyForeverDurations, { credit });
 const reusedNumber = makeVideo('reusedNumber', REUSED_NUMBER, REUSED_NUMBER_SCENES, reusedNumberDurations, { credit });
+const openedEarly = makeVideo('openedEarly', OPENED_EARLY, OPENED_EARLY_SCENES, openedEarlyDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -625,6 +629,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ToEveryone" component={toEveryone.Video} durationInFrames={toEveryone.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ReplyForever" component={replyForever.Video} durationInFrames={replyForever.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ReusedNumber" component={reusedNumber.Video} durationInFrames={reusedNumber.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="OpenedEarly" component={openedEarly.Video} durationInFrames={openedEarly.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
