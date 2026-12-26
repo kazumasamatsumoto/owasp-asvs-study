@@ -6,9 +6,10 @@ import { pop } from './motion';
 const KW = /\b(const|return|export|async|function|await|if|else|def|import|from|None|raise|is|not|in|try|except|finally)\b/;
 
 /** とても小さな色分け: コメント・文字列・キーワード・関数呼び出し・型 */
-function tokens(line: string): { t: string; c: string }[] {
+function tokens(line: string, py = false): { t: string; c: string }[] {
   const out: { t: string; c: string }[] = [];
-  const re = /(\/\/.*$|#.*$)|(f?"[^"]*"|'[^']*')|(\?\?=|\?|:|=>|!)|(\b[A-Za-z_$][\w$]*\b)|(\s+)|(.)/g;
+  // Python の // は割り算なので、コメントにしない
+  const re = py ? /(#.*$)|(f?"[^"]*"|'[^']*')|(\?\?=|\?|:|=>|!)|(\b[A-Za-z_$][\w$]*\b)|(\s+)|(.)/g : /(\/\/.*$|#.*$)|(f?"[^"]*"|'[^']*')|(\?\?=|\?|:|=>|!)|(\b[A-Za-z_$][\w$]*\b)|(\s+)|(.)/g;
   let m: RegExpExecArray | null;
   while ((m = re.exec(line))) {
     const [t] = m;
@@ -105,7 +106,7 @@ export const CodePanel: React.FC<{ snippet: Snippet; highlight?: number[]; at?: 
               )}
               <span style={{ position: 'relative', flexShrink: 0, width: 96, textAlign: 'right', paddingRight: 28, color: hot ? C.gold : C.dim }}>{no}</span>
               <span style={{ position: 'relative', opacity: highlight.length && !hot && f > at ? 0.45 : 1 }}>
-                {tokens(line).map((tk, j) => (
+                {tokens(line, snippet.file.endsWith('.py')).map((tk, j) => (
                   <span key={j} style={{ color: tk.c }}>
                     {tk.t}
                   </span>
