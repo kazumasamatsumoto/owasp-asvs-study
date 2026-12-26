@@ -508,5 +508,11 @@
     "video": "promptInjection",
     "cwe": "CWE-1427",
     "at": "2026-12-30T06:00:00+09:00"
+  },
+  {
+    "id": "1oz8-BtL9f4",
+    "video": "lookalikeLink",
+    "cwe": "CWE-1007",
+    "at": "2026-12-30T06:00:00+09:00"
   }
 ]
