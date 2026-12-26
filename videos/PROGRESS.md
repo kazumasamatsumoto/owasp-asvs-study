@@ -120,6 +120,7 @@
 | 112 | ページの中だけの確認（合格発表のページで、暗証番号を入れずに「ページのソースを表示」を押すだけで、受験生 320 人の名前と合否が、全部見える） | CWE-603 | labs/lab112 | checkInPage | 上げ待ち（題: 合格発表のページ｜「ソースを表示」だけで320人の合否が丸見え【CWE-603】、説明: drafts/desc-checkInPage.txt、サムネイル: out/thumbs/checkInPage.png、動画: out/checkInPage.mp4） | — | 4:29 | 未予約 |
 | 113 | 差出人の欄を信じる（なりすましメール。メールの差出人の欄に校長先生のアドレスを書くだけで、「あしたの始業式は、お休みです」が、校長先生の名前で保護者 480 人に届く） | CWE-290 | labs/lab113 | fromLine | 上げ待ち（題: 差出人を信じるメール｜校長の名前で「始業式は休み」が480人に【CWE-290】、説明: drafts/desc-fromLine.txt、サムネイル: out/thumbs/fromLine.png、動画: out/fromLine.mp4） | — | 4:26 | 未予約 |
 | 114 | 危ない字を消した後（`../` を消しているのに、「....//」と書くだけで、真ん中が消えて残りがくっつき、また `../` ができて、健康診断の結果 260 人分が、パスワードなしで読まれる） | CWE-182 | labs/lab114 | cutOnce | 上げ待ち（題: 消す対策の落とし穴｜「....//」と書くと健診結果260人分が読まれる【CWE-182】、説明: drafts/desc-cutOnce.txt、サムネイル: out/thumbs/cutOnce.png、動画: out/cutOnce.mp4） | — | 4:15 | 未予約 |
+| 115 | だれも見ていない返事（引き出しの関数が「できません」と返しているのに、見ずに次の行で入金するので、残高 0 円の口座から 100 万円が送れて、100 回で 1 億円になる） | CWE-252 | labs/lab115 | unreadReply | 上げ待ち（題: 返事を見ない送金｜残高0円の口座から100万円が送れてしまう【CWE-252】、説明: drafts/desc-unreadReply.txt、サムネイル: out/thumbs/unreadReply.png、動画: out/unreadReply.mp4） | — | 4:28 | 未予約 |
 
 ## ショート
 

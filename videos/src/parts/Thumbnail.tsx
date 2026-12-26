@@ -2,7 +2,7 @@ import { AbsoluteFill } from 'remotion';
 import { C, mono, sans } from '../theme';
 
 /** サムネイル 1 枚分のデータ。title は 1 行 7 文字ほどで \n で折る */
-export type Thumb = { cwe: string; title: string; hook: string; glyph: string; tags: string[] };
+export type Thumb = { cwe: string; title: string; hook: string; glyph: string; tags: string[]; /** 年末年始より後に公開する回は false（季節の帯を出さない） */ season?: boolean };
 
 const CYAN = '#38e1ff';
 /** 季節の帯（右上）。空にすると出ない。2026-12-25、ユーザー「サムネイルも年末年始にセキュリティを学ぼう的な感じにして」。年末年始（〜2027-01-03 公開分）が済んだら '' に戻す */
@@ -12,6 +12,7 @@ const RIGHT_W = 440;
 
 /** 1280×720。Rust の回（金と橙）と見分けやすいよう、赤のバッジと水色の記号にする */
 export const Thumbnail: React.FC<{ thumb: Thumb }> = ({ thumb }) => {
+  const season = thumb.season === false ? '' : SEASON;
   const lines = thumb.title.split('\n');
   const longest = Math.max(...lines.map((l) => [...l].length));
   const titleSize = Math.min(lines.length === 1 ? 190 : 140, Math.floor(LEFT_W / longest));
@@ -32,12 +33,12 @@ export const Thumbnail: React.FC<{ thumb: Thumb }> = ({ thumb }) => {
           {thumb.cwe}
         </div>
         {/* 季節の帯を出すときは、重なるのでシリーズ名は出さない（帯に「セキュリティ」が入っている） */}
-        {SEASON ? null : <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 40, color: C.dim }}>Webセキュリティ</div>}
+        {season ? null : <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 40, color: C.dim }}>Webセキュリティ</div>}
       </div>
       {/* 右上: 季節の帯 */}
-      {SEASON ? (
+      {season ? (
         <div lang="ja" style={{ position: 'absolute', right: 36, top: 44, fontFamily: sans, fontWeight: 900, fontSize: 42, color: '#fff', background: `linear-gradient(90deg, ${C.red}, #ff7a3d)`, border: `4px solid ${C.gold}`, borderRadius: 999, padding: '8px 26px', whiteSpace: 'nowrap', transform: 'rotate(2deg)', boxShadow: '6px 6px 0 #000' }}>
-          {SEASON}
+          {season}
         </div>
       ) : null}
       {/* 左: 弱点の名前と、ひとことの結果 */}
