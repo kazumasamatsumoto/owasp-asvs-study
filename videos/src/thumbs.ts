@@ -160,4 +160,5 @@ export const THUMBS: Record<string, Thumb> = {
   purpleYen: { cwe: 'CWE-1284', title: '残高500円で\n1,283万円', hook: '金額の欄に3文字打つだけ', glyph: 'nan > 500', tags: ['スマホ決済', '数ではない値', 'むらさき円', 'vLLMの例'], season: false },
   jokerCard: { cwe: 'CWE-155', title: '1文字で\n1,500席', hook: '正しいコードの人が入れない', glyph: "LIKE '%'", tags: ['電子チケット', '記号1つ', 'ジョーカー', 'WordPressの例'], season: false },
   commaName: { cwe: 'CWE-140', title: '子ども券1枚で\n大人500人', hook: '名前の欄に「,」を書いただけ', glyph: '1 → ,500', tags: ['遊園地のQR', '署名は本物', '区切り文字', 'WordPressの例'], season: false },
+  oneCard: { cwe: 'CWE-375', title: '1,600軒の\n留守が届く', hook: '自分の通知先を足しただけ', glyph: 'return FIRST', tags: ['スマートロック', '原本と写し', 'Camelの例'], season: false },
 };
