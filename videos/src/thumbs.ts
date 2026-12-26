@@ -145,4 +145,5 @@ export const THUMBS: Record<string, Thumb> = {
   sameCloset: { cwe: 'CWE-521', title: '50人の給与が\n丸見えに', hook: '1人に1回試しただけで', glyph: 'Winter2026!', tags: ['給与明細アプリ', '記号の決まり', 'パスワード', 'NIST'], season: false },
   spareKey: { cwe: 'CWE-266', title: '386万円が\n消えた', hook: '招待メール1通だけで', glyph: '係→👑', tags: ['町内会の積立金', 'もちつきの係', '招待の役', 'Python'], season: false },
   mailedPassword: { cwe: 'CWE-257', title: 'パスワードが\nメールで届く', hook: '親切に見えて危ない店の印', glyph: '🔒→📩', tags: ['お取り寄せの店', '300人分', '暗号化', 'ハッシュ'], season: false },
+  obedientWaiter: { cwe: 'CWE-470', title: '注文200品が\n全部消えた', hook: '席のタブレットの1語だけで', glyph: '💧→🚪', tags: ['ファミレス', '注文タブレット', '名前で動く', 'GitHubの事例'], season: false },
 };
