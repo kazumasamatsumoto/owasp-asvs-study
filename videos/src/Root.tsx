@@ -287,6 +287,7 @@ import { SCRIPT as SCISSORS_TAPE } from './videos/scissorsTape/script';
 import { SCRIPT as ROUND_SHELF } from './videos/roundShelf/script';
 import { SCRIPT as NESTED_DOLLS } from './videos/nestedDolls/script';
 import { SCRIPT as ZERO_STATIONS } from './videos/zeroStations/script';
+import { SCRIPT as FIVE_FINGERS } from './videos/fiveFingers/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -344,6 +345,7 @@ import { SCENES as SCISSORS_TAPE_SCENES } from './videos/scissorsTape/Scenes';
 import { SCENES as ROUND_SHELF_SCENES } from './videos/roundShelf/Scenes';
 import { SCENES as NESTED_DOLLS_SCENES } from './videos/nestedDolls/Scenes';
 import { SCENES as ZERO_STATIONS_SCENES } from './videos/zeroStations/Scenes';
+import { SCENES as FIVE_FINGERS_SCENES } from './videos/fiveFingers/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -401,6 +403,7 @@ import scissorsTapeDurations from './videos/scissorsTape/durations.json';
 import roundShelfDurations from './videos/roundShelf/durations.json';
 import nestedDollsDurations from './videos/nestedDolls/durations.json';
 import zeroStationsDurations from './videos/zeroStations/durations.json';
+import fiveFingersDurations from './videos/fiveFingers/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -551,6 +554,7 @@ const scissorsTape = makeVideo('scissorsTape', SCISSORS_TAPE, SCISSORS_TAPE_SCEN
 const roundShelf = makeVideo('roundShelf', ROUND_SHELF, ROUND_SHELF_SCENES, roundShelfDurations, { credit });
 const nestedDolls = makeVideo('nestedDolls', NESTED_DOLLS, NESTED_DOLLS_SCENES, nestedDollsDurations, { credit });
 const zeroStations = makeVideo('zeroStations', ZERO_STATIONS, ZERO_STATIONS_SCENES, zeroStationsDurations, { credit });
+const fiveFingers = makeVideo('fiveFingers', FIVE_FINGERS, FIVE_FINGERS_SCENES, fiveFingersDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -690,6 +694,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="RoundShelf" component={roundShelf.Video} durationInFrames={roundShelf.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="NestedDolls" component={nestedDolls.Video} durationInFrames={nestedDolls.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ZeroStations" component={zeroStations.Video} durationInFrames={zeroStations.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="FiveFingers" component={fiveFingers.Video} durationInFrames={fiveFingers.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

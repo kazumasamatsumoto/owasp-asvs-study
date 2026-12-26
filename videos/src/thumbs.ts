@@ -137,4 +137,5 @@ export const THUMBS: Record<string, Thumb> = {
   roundShelf: { cwe: 'CWE-129', title: '第0話を開くと\n最終回が出た', hook: '12週間先なのに犯人がばれる', glyph: '48→0', tags: ['まんがアプリ', '12話ぶん', '番号の確かめ', 'Android'], season: false },
   nestedDolls: { cwe: 'CWE-674', title: '運動会の朝\n連絡板が全滅', hook: 'しりとりの返信996回で停止', glyph: '((((…', tags: ['学校の連絡板', '返信の返信', '再帰', 'OpenLDAP'], season: false },
   zeroStations: { cwe: 'CWE-253', title: '卵焼きに\n「卵なし」', hook: '親子丼は正しく出るのに', glyph: '0→❌', tags: ['給食の献立アプリ', '見落とし5品', 'find', 'SAMLの事例'], season: false },
+  fiveFingers: { cwe: 'CWE-193', title: '帰った客の鍵で\n部屋が開く', hook: '花子さんが寝ている夜に', glyph: '+1→🔓', tags: ['旅館のスマホの鍵', '239組', '2泊3日', 'sudo'], season: false },
 };
