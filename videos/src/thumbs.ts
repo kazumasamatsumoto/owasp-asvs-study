@@ -118,4 +118,5 @@ export const THUMBS: Record<string, Thumb> = {
   cutOnce: { cwe: 'CWE-182', title: '消したのに\n危ない字が復活', hook: '健診結果260人分が丸見え', glyph: '....//', tags: ['健診センター', 'フォルダ', '消す対策', 'Cuberite'] },
   unreadReply: { cwe: 'CWE-252', title: '残高0円から\n100万円送金', hook: '「できません」を無視', glyph: 'False', tags: ['銀行の送金', '返事を見ない', '1億円まで増えた', 'NASAの事例'], season: false },
   searchPeek: { cwe: 'CWE-612', title: '検索したら\n24人の異動先', hook: '開けない文書が読めた', glyph: '🔍異動', tags: ['社内検索', '抜粋に出る', '件数でも分かる', 'OpenSearch'], season: false },
+  nameAnswer: { cwe: 'CWE-804', title: '300席を\n1人で買い占め', hook: '答えはファイル名に', glyph: 'C29XM', tags: ['チケット', '絵の文字の確認', 'CAPTCHA', 'ルーターの事例'], season: false },
 };
