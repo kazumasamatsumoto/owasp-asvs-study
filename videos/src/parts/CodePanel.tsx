@@ -3,7 +3,7 @@ import { C, mono, sans } from '../theme';
 import type { Snippet } from './snippet';
 import { pop } from './motion';
 
-const KW = /\b(const|return|export|async|function|await|if|else|def|import|from|None|raise|is|not|in)\b/;
+const KW = /\b(const|return|export|async|function|await|if|else|def|import|from|None|raise|is|not|in|try|except|finally)\b/;
 
 /** とても小さな色分け: コメント・文字列・キーワード・関数呼び出し・型 */
 function tokens(line: string): { t: string; c: string }[] {

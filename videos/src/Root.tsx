@@ -304,6 +304,7 @@ import { SCRIPT as SAME_PAPER } from './videos/samePaper/script';
 import { SCRIPT as EARLY_EXIT } from './videos/earlyExit/script';
 import { SCRIPT as UNWIPED_BOARD } from './videos/unwipedBoard/script';
 import { SCRIPT as BOTH_WRONG } from './videos/bothWrong/script';
+import { SCRIPT as RED_SLIP } from './videos/redSlip/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -378,6 +379,7 @@ import { SCENES as SAME_PAPER_SCENES } from './videos/samePaper/Scenes';
 import { SCENES as EARLY_EXIT_SCENES } from './videos/earlyExit/Scenes';
 import { SCENES as UNWIPED_BOARD_SCENES } from './videos/unwipedBoard/Scenes';
 import { SCENES as BOTH_WRONG_SCENES } from './videos/bothWrong/Scenes';
+import { SCENES as RED_SLIP_SCENES } from './videos/redSlip/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -452,6 +454,7 @@ import samePaperDurations from './videos/samePaper/durations.json';
 import earlyExitDurations from './videos/earlyExit/durations.json';
 import unwipedBoardDurations from './videos/unwipedBoard/durations.json';
 import bothWrongDurations from './videos/bothWrong/durations.json';
+import redSlipDurations from './videos/redSlip/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -619,6 +622,7 @@ const samePaper = makeVideo('samePaper', SAME_PAPER, SAME_PAPER_SCENES, samePape
 const earlyExit = makeVideo('earlyExit', EARLY_EXIT, EARLY_EXIT_SCENES, earlyExitDurations, { credit });
 const unwipedBoard = makeVideo('unwipedBoard', UNWIPED_BOARD, UNWIPED_BOARD_SCENES, unwipedBoardDurations, { credit });
 const bothWrong = makeVideo('bothWrong', BOTH_WRONG, BOTH_WRONG_SCENES, bothWrongDurations, { credit });
+const redSlip = makeVideo('redSlip', RED_SLIP, RED_SLIP_SCENES, redSlipDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -775,6 +779,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="EarlyExit" component={earlyExit.Video} durationInFrames={earlyExit.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="UnwipedBoard" component={unwipedBoard.Video} durationInFrames={unwipedBoard.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="BothWrong" component={bothWrong.Video} durationInFrames={bothWrong.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="RedSlip" component={redSlip.Video} durationInFrames={redSlip.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

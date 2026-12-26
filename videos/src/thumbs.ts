@@ -154,4 +154,5 @@ export const THUMBS: Record<string, Thumb> = {
   earlyExit: { cwe: 'CWE-483', title: '電話番号だけ\nで乗っ取り', hook: '2,400人のSIMが再発行できた', glyph: '␣␣␣␣return', tags: ['携帯会社', '空白4つ', '確かめ3つ', 'goto fail'], season: false },
   unwipedBoard: { cwe: 'CWE-456', title: '給料が他人の\n口座に入った', hook: '人数も合計も合っているのに', glyph: '💴→👨', tags: ['給料の振り込み', '23人分', 'ふき忘れた黒板', 'libvipsの例'], season: false },
   bothWrong: { cwe: 'CWE-480', title: 'でたらめで\n映った部屋', hook: '見守りカメラ1,800台が全部開く', glyph: 'and → or', tags: ['見守りカメラ', '間違いは1語', '確かめ2つ', 'proxy.py'], season: false },
+  redSlip: { cwe: 'CWE-584', title: '貸金庫が\n全部開いた', hook: 'パン屋のポイントカードで900個', glyph: 'finally: return', tags: ['貸金庫', '捨てられた例外', '記録は残る', 'Python 3.14'], season: false },
 };
