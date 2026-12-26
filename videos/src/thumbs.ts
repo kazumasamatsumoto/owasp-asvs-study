@@ -125,4 +125,5 @@ export const THUMBS: Record<string, Thumb> = {
   replyForever: { cwe: 'CWE-835', title: '1通のメールが\n2万通になる', hook: '自動返信どうしが会話', glyph: '✉️⇄✉️', tags: ['お店の自動返信', '3:33に上限', '確認メール0通', '1日1通'], season: false },
   reusedNumber: { cwe: 'CWE-226', title: '登録したら\n他人の日記', hook: '退会した人の番号を使い回す', glyph: 'No.52', tags: ['日記アプリ', '31日分', '1文字も書いてない', '番号52'], season: false },
   openedEarly: { cwe: 'CWE-323', title: '5年後の手紙\n今日読まれた', hook: '暗号なのに鍵なしで35人分', glyph: '🔒→📖', tags: ['クラスの手紙', 'AES-GCM', 'nonceの使い回し', 'KRACK'], season: false },
+  cutOffAddress: { cwe: 'CWE-359', title: '切り取った\n住所がもどる', hook: '当選はがきの写真から48人分', glyph: '✂️🏠', tags: ['掲示板の写真', '後ろに残る', 'Pixel', 'Windows'], season: false },
 };

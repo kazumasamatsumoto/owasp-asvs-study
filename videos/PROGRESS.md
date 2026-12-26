@@ -129,6 +129,7 @@
 | 121 | 終わらない自動返信（花屋さんを名乗るメールが 1 通届いただけで、ケーキ屋さんと花屋さんの自動返信が返事をし合い、真夜中に 2 万通。1 日に送れる 1 万通を 3:33 に使い切り、朝の予約 60 人の確認メールが、1 通も送れない） | CWE-835 | labs/lab121 | replyForever | 上げ待ち（題: 自動返信｜メール1通で2つの店が返事をし合い一晩で2万通【CWE-835】、説明: drafts/desc-replyForever.txt、サムネイル: out/thumbs/replyForever.png、動画: out/replyForever.mp4） | — | 4:28 | 未予約 |
 | 122 | 退会した人の番号（会員番号の使い回し。退会した花子さんの 52 番を、次に登録した人にまた付けるので、まだ 1 文字も書いていない太郎さんの日記アプリに、花子さんの日記が 31 日分出る） | CWE-226 | labs/lab122 | reusedNumber | 上げ待ち（題: 退会した人の番号｜登録したら他人の日記31日分が書いてあった【CWE-226】、説明: drafts/desc-reusedNumber.txt、サムネイル: out/thumbs/reusedNumber.png、動画: out/reusedNumber.mp4） | — | 4:34 | 未予約 |
 | 123 | 5 年後に開く手紙（nonce の使い回し。暗号にして配ったクラスの手紙に、同じ nonce を使ったので、自分の手紙の中身を知っている太郎さんが、花子さんの「太郎くんのことが好きです」も、35 人分を今日、鍵なしで全部読む） | CWE-323 | labs/lab123 | openedEarly | 上げ待ち（題: 5年後に開く手紙｜暗号化したのに同級生35人の手紙が今日読める【CWE-323】、説明: drafts/desc-openedEarly.txt、サムネイル: out/thumbs/openedEarly.png、動画: out/openedEarly.mp4） | — | 4:26 | 未予約 |
+| 124 | 切り取ったはずの住所（短くなった写真を同じファイルに上書きするだけなので、後ろに前の写真が残る。当選はがきの写真から住所を切り取って掲示板に載せた 48 人の住所が、全員分、その写真から出てくる） | CWE-359 | labs/lab124 | cutOffAddress | 上げ待ち（題: 切り取った写真｜消したはずの住所が48人分そのまま出てきた【CWE-359】、説明: drafts/desc-cutOffAddress.txt、サムネイル: out/thumbs/cutOffAddress.png、動画: out/cutOffAddress.mp4） | — | 4:28 | 未予約 |
 
 ## ショート
 
