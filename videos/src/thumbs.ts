@@ -167,4 +167,5 @@ export const THUMBS: Record<string, Thumb> = {
   beefTag: { cwe: 'CWE-1288', title: '398万円の\n旅が800円', hook: '料金の番号を1つ変えただけ', glyph: '771 → 101', tags: ['旅行サイト', '組み合わせ', 'もやしの値札', 'TYPO3の例'], season: false },
   occupiedSign: { cwe: 'CWE-412', title: '避難所の案内が\n朝まで直せない', hook: '編集画面を開いて帰っただけ', glyph: '編集中', tags: ['市のサイト', '外からの鍵', 'トイレの札', 'Nextcloudの例'], season: false },
   cookFirst: { cwe: 'CWE-408', title: '86人の連絡が\n届かない朝', hook: 'カエルの声を50本断っただけ', glyph: '🐸×50', tags: ['小児科', '確かめる順番', 'AIの料金', 'OpenClawの例'], season: false },
+  politeGoat: { cwe: 'CWE-184', title: '「見るだけ」で\n1.9億円消えた', hook: '240人の口座が朝0円になった', glyph: '🐐', tags: ['銀行アプリ', '予約振込', 'お断りの張り紙', 'Rowboatの例'], season: false },
 };

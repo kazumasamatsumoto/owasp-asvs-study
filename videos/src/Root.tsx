@@ -317,6 +317,7 @@ import { SCRIPT as PARROT_RETURN } from './videos/parrotReturn/script';
 import { SCRIPT as BEEF_TAG } from './videos/beefTag/script';
 import { SCRIPT as OCCUPIED_SIGN } from './videos/occupiedSign/script';
 import { SCRIPT as COOK_FIRST } from './videos/cookFirst/script';
+import { SCRIPT as POLITE_GOAT } from './videos/politeGoat/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -404,6 +405,7 @@ import { SCENES as PARROT_RETURN_SCENES } from './videos/parrotReturn/Scenes';
 import { SCENES as BEEF_TAG_SCENES } from './videos/beefTag/Scenes';
 import { SCENES as OCCUPIED_SIGN_SCENES } from './videos/occupiedSign/Scenes';
 import { SCENES as COOK_FIRST_SCENES } from './videos/cookFirst/Scenes';
+import { SCENES as POLITE_GOAT_SCENES } from './videos/politeGoat/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -491,6 +493,7 @@ import parrotReturnDurations from './videos/parrotReturn/durations.json';
 import beefTagDurations from './videos/beefTag/durations.json';
 import occupiedSignDurations from './videos/occupiedSign/durations.json';
 import cookFirstDurations from './videos/cookFirst/durations.json';
+import politeGoatDurations from './videos/politeGoat/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -671,6 +674,7 @@ const parrotReturn = makeVideo('parrotReturn', PARROT_RETURN, PARROT_RETURN_SCEN
 const beefTag = makeVideo('beefTag', BEEF_TAG, BEEF_TAG_SCENES, beefTagDurations, { credit });
 const occupiedSign = makeVideo('occupiedSign', OCCUPIED_SIGN, OCCUPIED_SIGN_SCENES, occupiedSignDurations, { credit });
 const cookFirst = makeVideo('cookFirst', COOK_FIRST, COOK_FIRST_SCENES, cookFirstDurations, { credit });
+const politeGoat = makeVideo('politeGoat', POLITE_GOAT, POLITE_GOAT_SCENES, politeGoatDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -840,6 +844,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BeefTag" component={beefTag.Video} durationInFrames={beefTag.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="OccupiedSign" component={occupiedSign.Video} durationInFrames={occupiedSign.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="CookFirst" component={cookFirst.Video} durationInFrames={cookFirst.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="PoliteGoat" component={politeGoat.Video} durationInFrames={politeGoat.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
