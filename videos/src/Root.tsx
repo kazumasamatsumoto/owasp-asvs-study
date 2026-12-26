@@ -253,6 +253,7 @@ import { SCRIPT as SHARED_MEMO } from './videos/sharedMemo/script';
 import { SCRIPT as FLIP_COOKIE } from './videos/flipCookie/script';
 import { SCRIPT as TINY_EXCHANGE } from './videos/tinyExchange/script';
 import { SCRIPT as SILENT_ALARM } from './videos/silentAlarm/script';
+import { SCRIPT as OLD_SIGNPOST } from './videos/oldSignpost/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -276,6 +277,7 @@ import { SCENES as SHARED_MEMO_SCENES } from './videos/sharedMemo/Scenes';
 import { SCENES as FLIP_COOKIE_SCENES } from './videos/flipCookie/Scenes';
 import { SCENES as TINY_EXCHANGE_SCENES } from './videos/tinyExchange/Scenes';
 import { SCENES as SILENT_ALARM_SCENES } from './videos/silentAlarm/Scenes';
+import { SCENES as OLD_SIGNPOST_SCENES } from './videos/oldSignpost/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -299,6 +301,7 @@ import sharedMemoDurations from './videos/sharedMemo/durations.json';
 import flipCookieDurations from './videos/flipCookie/durations.json';
 import tinyExchangeDurations from './videos/tinyExchange/durations.json';
 import silentAlarmDurations from './videos/silentAlarm/durations.json';
+import oldSignpostDurations from './videos/oldSignpost/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -415,6 +418,7 @@ const sharedMemo = makeVideo('sharedMemo', SHARED_MEMO, SHARED_MEMO_SCENES, shar
 const flipCookie = makeVideo('flipCookie', FLIP_COOKIE, FLIP_COOKIE_SCENES, flipCookieDurations, { credit });
 const tinyExchange = makeVideo('tinyExchange', TINY_EXCHANGE, TINY_EXCHANGE_SCENES, tinyExchangeDurations, { credit });
 const silentAlarm = makeVideo('silentAlarm', SILENT_ALARM, SILENT_ALARM_SCENES, silentAlarmDurations, { credit });
+const oldSignpost = makeVideo('oldSignpost', OLD_SIGNPOST, OLD_SIGNPOST_SCENES, oldSignpostDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -520,6 +524,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FlipCookie" component={flipCookie.Video} durationInFrames={flipCookie.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="TinyExchange" component={tinyExchange.Video} durationInFrames={tinyExchange.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SilentAlarm" component={silentAlarm.Video} durationInFrames={silentAlarm.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="OldSignpost" component={oldSignpost.Video} durationInFrames={oldSignpost.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

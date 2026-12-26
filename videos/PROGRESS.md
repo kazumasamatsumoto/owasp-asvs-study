@@ -107,6 +107,7 @@
 | 99 | 暗号化しただけの Cookie（鍵を知らず中身も読めないまま、Cookie を 1 文字変えるだけで、5% 引きが 95% 引きになり、初売りの 98,000 円のテレビが 4,900 円になる） | CWE-649 | labs/lab99 | flipCookie | 上げ待ち（題: 暗号化したCookie｜1文字変えると98,000円のテレビが4,900円に【CWE-649】、説明: drafts/desc-flipCookie.txt、サムネイル: out/thumbs/flipCookie.png、動画: out/flipCookie.mp4） | — | 4:37 | 未予約 |
 | 100 | 1 円ずつの両替（端数を四捨五入しているので、1 円をドルにして戻すと 2 円になり、3 往復で、お年玉の 10,000 円が 80,000 円になる） | CWE-1339 | labs/lab100 | tinyExchange | 上げ待ち（題: 1円ずつの両替｜端数の四捨五入でお年玉1万円が8万円に増える【CWE-1339】、説明: drafts/desc-tinyExchange.txt、サムネイル: out/thumbs/tinyExchange.png、動画: out/tinyExchange.mp4） | — | 4:29 | 未予約 |
 | 101 | 鳴らない警報（ログインの失敗を記録していないので、お正月休みの 3 日間、会員 3,000 人に 1 回ずつ試されて 36 人のページが開かれても、警報が 1 回も鳴らない） | CWE-778 | labs/lab101 | silentAlarm | 上げ待ち（題: 鳴らない警報｜3日で36人のページが開かれてもお店は気づけない【CWE-778】、説明: drafts/desc-silentAlarm.txt、サムネイル: out/thumbs/silentAlarm.png、動画: out/silentAlarm.mp4） | — | 4:43 | 未予約 |
+| 102 | 消したページの案内（サブドメインの乗っ取り。去年の福袋のページは消したのに、DNS の案内が残っていて、去年のメールの本物の URL を開いただけで、144 人のマイページが、知らない人に開かれる） | CWE-672 | labs/lab102 | oldSignpost | 上げ待ち（題: 消したページの案内｜去年のリンクを開くと144人のマイページが丸見え【CWE-672】、説明: drafts/desc-oldSignpost.txt、サムネイル: out/thumbs/oldSignpost.png、動画: out/oldSignpost.mp4） | — | 4:36 | 未予約 |
 
 ## ショート
 
