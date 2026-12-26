@@ -562,5 +562,11 @@
     "video": "react2shell",
     "cwe": "CWE-502",
     "at": "2026-12-31T18:00:00+09:00"
+  },
+  {
+    "id": "iU-21WAjW7E",
+    "video": "socialLogin",
+    "cwe": "CWE-287",
+    "at": "2026-12-31T18:00:00+09:00"
   }
 ]
