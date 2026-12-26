@@ -165,6 +165,9 @@ const Friend = () => {
 const Scan = () => {
   const at = useAt();
   const p = useGo(at(0.35), at(0.86));
+  // 左に出した行の分は、数えに入れる（番号が進み始める前に「0 冊」と出さない）
+  const f = useCurrentFrame();
+  const n = Math.max(foundAt(p), BAD.first.slice(0, 5).filter((_, i) => f >= at(0.14 + i * 0.07)).length);
   return (
     <Center gap={26}>
       <Row gap={50}>
@@ -177,7 +180,7 @@ const Scan = () => {
         </Stack>
         <Stack gap={16}><Title size={36} color={C.dim}>{num(REC.families)} 冊（<span style={{ color: C.red }}>■</span> 1 つで 20 冊）</Title><Shelf found={foundAt(p)} cols={15} cell={40} /></Stack>
       </Row>
-      <Title size={64} color={C.red}>{num(foundAt(p))} 冊　見つかった</Title>
+      <Title size={64} color={C.red}>{num(n)} 冊　見つかった</Title>
       <Note>手元の パソコンでの 記録：{BAD.seconds} 秒（1 秒に およそ {num(BAD.perSecond)} 回）</Note>
     </Center>
   );
