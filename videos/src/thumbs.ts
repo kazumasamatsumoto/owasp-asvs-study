@@ -161,4 +161,5 @@ export const THUMBS: Record<string, Thumb> = {
   jokerCard: { cwe: 'CWE-155', title: '1文字で\n1,500席', hook: '正しいコードの人が入れない', glyph: "LIKE '%'", tags: ['電子チケット', '記号1つ', 'ジョーカー', 'WordPressの例'], season: false },
   commaName: { cwe: 'CWE-140', title: '子ども券1枚で\n大人500人', hook: '名前の欄に「,」を書いただけ', glyph: '1 → ,500', tags: ['遊園地のQR', '署名は本物', '区切り文字', 'WordPressの例'], season: false },
   oneCard: { cwe: 'CWE-375', title: '1,600軒の\n留守が届く', hook: '自分の通知先を足しただけ', glyph: 'return FIRST', tags: ['スマートロック', '原本と写し', 'Camelの例'], season: false },
+  kimonoSign: { cwe: 'CWE-694', title: '結婚式の写真\n800枚が消えた', hook: '開いたら知らない夫婦の式', glyph: '1/11=11/1', tags: ['結婚アルバム', '同じ名前', 'はきものと着物', 'Next.jsの例'], season: false },
 };
