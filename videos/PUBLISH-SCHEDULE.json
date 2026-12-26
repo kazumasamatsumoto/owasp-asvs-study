@@ -514,5 +514,11 @@
     "video": "lookalikeLink",
     "cwe": "CWE-1007",
     "at": "2026-12-30T06:00:00+09:00"
+  },
+  {
+    "id": "NsmKqJ4VJMk",
+    "video": "fakeUpdate",
+    "cwe": "CWE-494",
+    "at": "2026-12-30T18:00:00+09:00"
   }
 ]
