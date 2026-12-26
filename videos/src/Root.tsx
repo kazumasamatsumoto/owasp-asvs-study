@@ -301,6 +301,7 @@ import { SCRIPT as CANCEL_BUYS } from './videos/cancelBuys/script';
 import { SCRIPT as DEAD_SWITCH } from './videos/deadSwitch/script';
 import { SCRIPT as TWO_CARDS } from './videos/twoCards/script';
 import { SCRIPT as SAME_PAPER } from './videos/samePaper/script';
+import { SCRIPT as EARLY_EXIT } from './videos/earlyExit/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -372,6 +373,7 @@ import { SCENES as CANCEL_BUYS_SCENES } from './videos/cancelBuys/Scenes';
 import { SCENES as DEAD_SWITCH_SCENES } from './videos/deadSwitch/Scenes';
 import { SCENES as TWO_CARDS_SCENES } from './videos/twoCards/Scenes';
 import { SCENES as SAME_PAPER_SCENES } from './videos/samePaper/Scenes';
+import { SCENES as EARLY_EXIT_SCENES } from './videos/earlyExit/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -443,6 +445,7 @@ import cancelBuysDurations from './videos/cancelBuys/durations.json';
 import deadSwitchDurations from './videos/deadSwitch/durations.json';
 import twoCardsDurations from './videos/twoCards/durations.json';
 import samePaperDurations from './videos/samePaper/durations.json';
+import earlyExitDurations from './videos/earlyExit/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -607,6 +610,7 @@ const cancelBuys = makeVideo('cancelBuys', CANCEL_BUYS, CANCEL_BUYS_SCENES, canc
 const deadSwitch = makeVideo('deadSwitch', DEAD_SWITCH, DEAD_SWITCH_SCENES, deadSwitchDurations, { credit });
 const twoCards = makeVideo('twoCards', TWO_CARDS, TWO_CARDS_SCENES, twoCardsDurations, { credit });
 const samePaper = makeVideo('samePaper', SAME_PAPER, SAME_PAPER_SCENES, samePaperDurations, { credit });
+const earlyExit = makeVideo('earlyExit', EARLY_EXIT, EARLY_EXIT_SCENES, earlyExitDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -760,6 +764,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DeadSwitch" component={deadSwitch.Video} durationInFrames={deadSwitch.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="TwoCards" component={twoCards.Video} durationInFrames={twoCards.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SamePaper" component={samePaper.Video} durationInFrames={samePaper.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="EarlyExit" component={earlyExit.Video} durationInFrames={earlyExit.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

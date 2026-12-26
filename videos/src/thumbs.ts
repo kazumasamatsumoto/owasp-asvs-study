@@ -151,4 +151,5 @@ export const THUMBS: Record<string, Thumb> = {
   deadSwitch: { cwe: 'CWE-447', title: 'オンなのに\n入られた', hook: 'パスワードだけで312人', glyph: '✅→🔓', tags: ['二段階認証', '保存しました', '飾りのスイッチ', 'IEの事例'], season: false },
   twoCards: { cwe: 'CWE-683', title: 'ブロックした\nのに見える', hook: '430人の日記が相手に丸見え', glyph: '👩⇄🕵️', tags: ['日記アプリ', '渡す順番が逆', '今いる店', 'WikkaWikiの事例'], season: false },
   samePaper: { cwe: 'CWE-595', title: '止めたカード\nで開いた', hook: '75枚のうち62枚で玄関が開く', glyph: '1412≠1412', tags: ['マンション', '257番から先', 'is と ==', 'Netmaskの例'], season: false },
+  earlyExit: { cwe: 'CWE-483', title: '電話番号だけ\nで乗っ取り', hook: '2,400人のSIMが再発行できた', glyph: '␣␣␣␣return', tags: ['携帯会社', '空白4つ', '確かめ3つ', 'goto fail'], season: false },
 };
