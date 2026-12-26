@@ -147,4 +147,5 @@ export const THUMBS: Record<string, Thumb> = {
   mailedPassword: { cwe: 'CWE-257', title: 'パスワードが\nメールで届く', hook: '親切に見えて危ない店の印', glyph: '🔒→📩', tags: ['お取り寄せの店', '300人分', '暗号化', 'ハッシュ'], season: false },
   obedientWaiter: { cwe: 'CWE-470', title: '注文200品が\n全部消えた', hook: '席のタブレットの1語だけで', glyph: '💧→🚪', tags: ['ファミレス', '注文タブレット', '名前で動く', 'GitHubの事例'], season: false },
   anyPaper: { cwe: 'CWE-704', title: '「いいえ」と\n答えたのに', hook: '190人の住所が名簿に載った', glyph: '"false"', tags: ['同窓会アプリ', '住所を見せる？', 'bool()', 'edXの事例'], season: false },
+  cancelBuys: { cwe: 'CWE-783', title: '「やめる」で\n買えた', hook: '子どものゲームで29万円', glyph: '🚪→💎', tags: ['親の暗証番号', '30回押すだけ', '優先順位', 'Linuxの事例'], season: false },
 };
