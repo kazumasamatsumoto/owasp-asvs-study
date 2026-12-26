@@ -1,0 +1,18 @@
+一晩で、86 万 4,000 円の請求。太郎さんがしたのは、お店の「確認コードを SMS で送る」ボタンを、海外の番号を変えながら、機械で押し続けたことだけです。サーバーには入られず、情報も漏れないのに、お店のお金だけが減っていく手口「SMS ポンピング」を、「無料タクシーのボタン」の例えと、手元のテスト用アプリを実際に動かした記録で解説します。
+
+0:00 ボタンを押し続けただけで、86 万 4,000 円
+0:22 1. 無料タクシーのボタン
+1:02 2. 実際に動かしてみる（1 秒に 1 回、6 時間押し続けた記録）
+1:50 3. 実際の事例（Okta の報告と、CVE-2026-106007）
+2:31 4. 防ぐには（届ける国・番号ごと・お店全体の、3 つの上限）
+3:31 まとめ
+3:55 クイズ（同じ番号には 3 通まで、だけだと？）
+
+画面のコードは owasp-asvs-study の labs/lab109_sms_bill のソースそのままです。お店も人も電話番号も架空のもので、手元だけで動かし、SMS は 1 通も送っていません。1 通の料金（日本 10 円、海外 40 円）や回数は、この演習で決めた値です。自分のものではないサイトに、試さないでください。
+演習（自分で直せます）: https://github.com/kazumasamatsumoto/owasp-asvs-study/tree/main/labs/lab109_sms_bill
+
+関連: CWE-799（やり取りの頻度の不適切な制限）／ OWASP Top 10:2025 A06（安全でない設計）／ ASVS V2.4.1 ／ OWASP API Security Top 10 2023 API4
+CVSS は NVD に載っている WPScan の採点です（CVE-2026-106007: CVSS 3.1 で 5.3 AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L、2026 年 12 月 26 日に確認。この CVE の弱点の番号は CWE-770）。
+Okta の報告（2025 年 10 月 14 日）: https://www.okta.com/blog/threat-intelligence/opportunistic-sms-pumping-attacks-target-customer-sign-up-pages/
+
+VOICEVOX:青山龍星

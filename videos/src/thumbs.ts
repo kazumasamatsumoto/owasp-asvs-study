@@ -110,4 +110,5 @@ export const THUMBS: Record<string, Thumb> = {
   secretSurvey: { cwe: 'CWE-202', title: '匿名なのに\n名前がばれる', hook: '「転職したい」が部長に', glyph: '1人=100%', tags: ['アンケート', '絞り込み', '引き算', 'Ash'] },
   lockedOut: { cwe: 'CWE-645', title: '正しいのに\n入れない', hook: '5回間違えて相手を締め出す', glyph: '✕5→🔒', tags: ['オークション', 'ロック', '端末の印', 'Payload'] },
   poisonedCache: { cwe: 'CWE-349', title: '本物の店が\n偽物行きに', hook: '300人の「買う」がすり替わる', glyph: '1→300', tags: ['キャッシュ', '元日の福袋', 'ヘッダ1行', 'Nuxt'] },
+  smsBill: { cwe: 'CWE-799', title: '一晩で\n86万円請求', hook: '送信ボタンを押し続けただけ', glyph: '¥40×∞', tags: ['SMS', '確認コード', '海外の番号', 'Okta の報告'] },
 };

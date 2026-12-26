@@ -114,6 +114,7 @@
 | 106 | 匿名アンケートの絞り込み（名前を書かない会社のアンケートなのに、結果のページで「経理」と「30代」に絞るだけで、花子さんの「転職を考えている」が、部長に分かる） | CWE-202 | labs/lab106 | secretSurvey | 上げ待ち（題: 匿名アンケート｜絞り込むだけで花子さんの「転職したい」が部長に【CWE-202】、説明: drafts/desc-secretSurvey.txt、サムネイル: out/thumbs/secretSurvey.png、動画: out/secretSurvey.mp4） | — | 4:36 | 未予約 |
 | 107 | わざと起こすロック（オークションの終了 2 分前に、花子さんの名前で 5 回間違えるだけで、花子さんは正しいパスワードでも入れなくなり、温泉の宿泊券を太郎さんが 30,500 円で競り落とす） | CWE-645 | labs/lab107 | lockedOut | 上げ待ち（題: わざと起こすロック｜5回間違えるだけでオークションの相手を締め出す【CWE-645】、説明: drafts/desc-lockedOut.txt、サムネイル: out/thumbs/lockedOut.png、動画: out/lockedOut.mp4） | — | 4:20 | 未予約 |
 | 108 | キャッシュポイズニング（1 人がヘッダを 1 行足して福袋のページを開くだけで、その返事が共有キャッシュに置かれ、次に本物の URL を開いた 300 人全員の「買う」ボタンが、偽のお店に向く） | CWE-349 | labs/lab108 | poisonedCache | 上げ待ち（題: キャッシュポイズニング｜1行足すだけで300人の「買う」が偽のお店へ【CWE-349】、説明: drafts/desc-poisonedCache.txt、サムネイル: out/thumbs/poisonedCache.png、動画: out/poisonedCache.mp4） | — | 4:35 | 未予約 |
+| 109 | SMS の確認コード（SMS ポンピング。会員登録の「確認コードを送る」ボタンを、海外の番号を変えながら一晩押し続けられるだけで、お店に 864,000 円の請求が来る） | CWE-799 | labs/lab109 | smsBill | 上げ待ち（題: SMSの確認コード｜送信ボタンを押し続けるだけで一晩86万円の請求【CWE-799】、説明: drafts/desc-smsBill.txt、サムネイル: out/thumbs/smsBill.png、動画: out/smsBill.mp4） | — | 4:36 | 未予約 |
 
 ## ショート
 
