@@ -658,5 +658,11 @@
     "video": "testCode",
     "cwe": "CWE-489",
     "at": "2027-01-03T06:00:00+09:00"
+  },
+  {
+    "id": "QyWdalYURcg",
+    "video": "halfRead",
+    "cwe": "CWE-777",
+    "at": "2027-01-03T18:00:00+09:00"
   }
 ]
