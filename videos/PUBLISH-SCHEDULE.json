@@ -616,5 +616,11 @@
     "video": "backButton",
     "cwe": "CWE-525",
     "at": "2027-01-02T06:00:00+09:00"
+  },
+  {
+    "id": "DpBt3yN3O5Q",
+    "video": "keepsGoing",
+    "cwe": "CWE-698",
+    "at": "2027-01-02T06:00:00+09:00"
   }
 ]
