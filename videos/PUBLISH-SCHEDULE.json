@@ -568,5 +568,11 @@
     "video": "socialLogin",
     "cwe": "CWE-287",
     "at": "2026-12-31T18:00:00+09:00"
+  },
+  {
+    "id": "omDJ_qW0T0g",
+    "video": "smallTotal",
+    "cwe": "CWE-841",
+    "at": "2027-01-01T06:00:00+09:00"
   }
 ]
