@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<h1>みなと中学校 合格発表</h1>
+<p>受験番号 <input id="no"> 暗証番号 <input id="code"> <button onclick="show()">見る</button></p>
+<p id="out"></p>
+<script>
+const $ = (id) => document.getElementById(id);
+async function show() {
+  const body = JSON.stringify({ no: $("no").value, code: $("code").value });
+  const res = await fetch("/show", { method: "POST", body });
+  const me = await res.json();
+  $("out").textContent = res.ok ? me.name + " さん：" + me.result : "番号が違います";
+}
+</script>

@@ -263,6 +263,7 @@ import { SCRIPT as POISONED_CACHE } from './videos/poisonedCache/script';
 import { SCRIPT as SMS_BILL } from './videos/smsBill/script';
 import { SCRIPT as TEST_CODE } from './videos/testCode/script';
 import { SCRIPT as HALF_READ } from './videos/halfRead/script';
+import { SCRIPT as CHECK_IN_PAGE } from './videos/checkInPage/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -296,6 +297,7 @@ import { SCENES as POISONED_CACHE_SCENES } from './videos/poisonedCache/Scenes';
 import { SCENES as SMS_BILL_SCENES } from './videos/smsBill/Scenes';
 import { SCENES as TEST_CODE_SCENES } from './videos/testCode/Scenes';
 import { SCENES as HALF_READ_SCENES } from './videos/halfRead/Scenes';
+import { SCENES as CHECK_IN_PAGE_SCENES } from './videos/checkInPage/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -329,6 +331,7 @@ import poisonedCacheDurations from './videos/poisonedCache/durations.json';
 import smsBillDurations from './videos/smsBill/durations.json';
 import testCodeDurations from './videos/testCode/durations.json';
 import halfReadDurations from './videos/halfRead/durations.json';
+import checkInPageDurations from './videos/checkInPage/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -455,6 +458,7 @@ const poisonedCache = makeVideo('poisonedCache', POISONED_CACHE, POISONED_CACHE_
 const smsBill = makeVideo('smsBill', SMS_BILL, SMS_BILL_SCENES, smsBillDurations, { credit });
 const testCode = makeVideo('testCode', TEST_CODE, TEST_CODE_SCENES, testCodeDurations, { credit });
 const halfRead = makeVideo('halfRead', HALF_READ, HALF_READ_SCENES, halfReadDurations, { credit });
+const checkInPage = makeVideo('checkInPage', CHECK_IN_PAGE, CHECK_IN_PAGE_SCENES, checkInPageDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -570,6 +574,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SmsBill" component={smsBill.Video} durationInFrames={smsBill.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="TestCode" component={testCode.Video} durationInFrames={testCode.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="HalfRead" component={halfRead.Video} durationInFrames={halfRead.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="CheckInPage" component={checkInPage.Video} durationInFrames={checkInPage.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
