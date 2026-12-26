@@ -646,5 +646,11 @@
     "video": "poisonedCache",
     "cwe": "CWE-349",
     "at": "2027-01-03T06:00:00+09:00"
+  },
+  {
+    "id": "5TaXWDhy54I",
+    "video": "smsBill",
+    "cwe": "CWE-799",
+    "at": "2027-01-03T06:00:00+09:00"
   }
 ]
