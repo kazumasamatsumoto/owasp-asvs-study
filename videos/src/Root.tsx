@@ -324,6 +324,7 @@ import { SCRIPT as FOX_COURIER } from './videos/foxCourier/script';
 import { SCRIPT as CROW_INVITE } from './videos/crowInvite/script';
 import { SCRIPT as MISSING_PAGE } from './videos/missingPage/script';
 import { SCRIPT as ELEPHANT_ERRAND } from './videos/elephantErrand/script';
+import { SCRIPT as KITCHEN_DOOR } from './videos/kitchenDoor/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -418,6 +419,7 @@ import { SCENES as FOX_COURIER_SCENES } from './videos/foxCourier/Scenes';
 import { SCENES as CROW_INVITE_SCENES } from './videos/crowInvite/Scenes';
 import { SCENES as MISSING_PAGE_SCENES } from './videos/missingPage/Scenes';
 import { SCENES as ELEPHANT_ERRAND_SCENES } from './videos/elephantErrand/Scenes';
+import { SCENES as KITCHEN_DOOR_SCENES } from './videos/kitchenDoor/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -512,6 +514,7 @@ import foxCourierDurations from './videos/foxCourier/durations.json';
 import crowInviteDurations from './videos/crowInvite/durations.json';
 import missingPageDurations from './videos/missingPage/durations.json';
 import elephantErrandDurations from './videos/elephantErrand/durations.json';
+import kitchenDoorDurations from './videos/kitchenDoor/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -699,6 +702,7 @@ const foxCourier = makeVideo('foxCourier', FOX_COURIER, FOX_COURIER_SCENES, foxC
 const crowInvite = makeVideo('crowInvite', CROW_INVITE, CROW_INVITE_SCENES, crowInviteDurations, { credit });
 const missingPage = makeVideo('missingPage', MISSING_PAGE, MISSING_PAGE_SCENES, missingPageDurations, { credit });
 const elephantErrand = makeVideo('elephantErrand', ELEPHANT_ERRAND, ELEPHANT_ERRAND_SCENES, elephantErrandDurations, { credit });
+const kitchenDoor = makeVideo('kitchenDoor', KITCHEN_DOOR, KITCHEN_DOOR_SCENES, kitchenDoorDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -875,6 +879,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CrowInvite" component={crowInvite.Video} durationInFrames={crowInvite.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="MissingPage" component={missingPage.Video} durationInFrames={missingPage.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="ElephantErrand" component={elephantErrand.Video} durationInFrames={elephantErrand.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="KitchenDoor" component={kitchenDoor.Video} durationInFrames={kitchenDoor.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
