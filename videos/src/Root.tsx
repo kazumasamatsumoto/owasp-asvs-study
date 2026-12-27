@@ -321,6 +321,7 @@ import { SCRIPT as POLITE_GOAT } from './videos/politeGoat/script';
 import { SCRIPT as TANUKI_SHOULDERS } from './videos/tanukiShoulders/script';
 import { SCRIPT as HAMSTER_SEEDS } from './videos/hamsterSeeds/script';
 import { SCRIPT as FOX_COURIER } from './videos/foxCourier/script';
+import { SCRIPT as CROW_INVITE } from './videos/crowInvite/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -412,6 +413,7 @@ import { SCENES as POLITE_GOAT_SCENES } from './videos/politeGoat/Scenes';
 import { SCENES as TANUKI_SHOULDERS_SCENES } from './videos/tanukiShoulders/Scenes';
 import { SCENES as HAMSTER_SEEDS_SCENES } from './videos/hamsterSeeds/Scenes';
 import { SCENES as FOX_COURIER_SCENES } from './videos/foxCourier/Scenes';
+import { SCENES as CROW_INVITE_SCENES } from './videos/crowInvite/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -503,6 +505,7 @@ import politeGoatDurations from './videos/politeGoat/durations.json';
 import tanukiShouldersDurations from './videos/tanukiShoulders/durations.json';
 import hamsterSeedsDurations from './videos/hamsterSeeds/durations.json';
 import foxCourierDurations from './videos/foxCourier/durations.json';
+import crowInviteDurations from './videos/crowInvite/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -687,6 +690,7 @@ const politeGoat = makeVideo('politeGoat', POLITE_GOAT, POLITE_GOAT_SCENES, poli
 const tanukiShoulders = makeVideo('tanukiShoulders', TANUKI_SHOULDERS, TANUKI_SHOULDERS_SCENES, tanukiShouldersDurations, { credit });
 const hamsterSeeds = makeVideo('hamsterSeeds', HAMSTER_SEEDS, HAMSTER_SEEDS_SCENES, hamsterSeedsDurations, { credit });
 const foxCourier = makeVideo('foxCourier', FOX_COURIER, FOX_COURIER_SCENES, foxCourierDurations, { credit });
+const crowInvite = makeVideo('crowInvite', CROW_INVITE, CROW_INVITE_SCENES, crowInviteDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -860,6 +864,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TanukiShoulders" component={tanukiShoulders.Video} durationInFrames={tanukiShoulders.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="HamsterSeeds" component={hamsterSeeds.Video} durationInFrames={hamsterSeeds.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="FoxCourier" component={foxCourier.Video} durationInFrames={foxCourier.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="CrowInvite" component={crowInvite.Video} durationInFrames={crowInvite.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (

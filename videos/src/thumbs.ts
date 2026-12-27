@@ -171,4 +171,5 @@ export const THUMBS: Record<string, Thumb> = {
   tanukiShoulders: { cwe: 'CWE-268', title: '売店の係が夜に\n園長になった', hook: '62のおりが全部開いた', glyph: '🦁', tags: ['動物園', '権限をつなげる', '肩車のタヌキ', 'FooSales'], season: false },
   hamsterSeeds: { cwe: 'CWE-776', title: '11行の祝電が\n10億字の「笑」', hook: '結婚式の祝電が0通になった', glyph: '笑', tags: ['祝電の機械', '入れ子', 'ハムスターの種', 'Kubernetesの例'], season: false },
   foxCourier: { cwe: 'CWE-757', title: '病院の相談が\n空港で丸見え', hook: '強い暗号を持っていたのに', glyph: '🦊', tags: ['180人分', '弱い暗号へ', 'キツネの配達', 'Bluetoothの例'], season: false },
+  crowInvite: { cwe: 'CWE-299', title: '鍵を止めたのに\n130軒開いた', hook: '落としたスマホの合鍵', glyph: '🔑', tags: ['貸別荘', '拾った人の合鍵', 'カラスの招待状', 'MongoDBの例'], season: false },
 };
