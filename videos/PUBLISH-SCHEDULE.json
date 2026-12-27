@@ -688,5 +688,11 @@
     "video": "unreadReply",
     "cwe": "CWE-252",
     "at": "2027-01-04T18:00:00+09:00"
+  },
+  {
+    "id": "dPKgYApxbe4",
+    "video": "searchPeek",
+    "cwe": "CWE-612",
+    "at": "2027-01-05T06:00:00+09:00"
   }
 ]
