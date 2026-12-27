@@ -328,6 +328,7 @@ import { SCRIPT as KITCHEN_DOOR } from './videos/kitchenDoor/script';
 import { SCRIPT as OTTER_FRAME } from './videos/otterFrame/script';
 import { SCRIPT as HEDGEHOG_GATE } from './videos/hedgehogGate/script';
 import { SCRIPT as OWL_BASKET } from './videos/owlBasket/script';
+import { SCRIPT as HERMIT_PLATE } from './videos/hermitPlate/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -426,6 +427,7 @@ import { SCENES as KITCHEN_DOOR_SCENES } from './videos/kitchenDoor/Scenes';
 import { SCENES as OTTER_FRAME_SCENES } from './videos/otterFrame/Scenes';
 import { SCENES as HEDGEHOG_GATE_SCENES } from './videos/hedgehogGate/Scenes';
 import { SCENES as OWL_BASKET_SCENES } from './videos/owlBasket/Scenes';
+import { SCENES as HERMIT_PLATE_SCENES } from './videos/hermitPlate/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -524,6 +526,7 @@ import kitchenDoorDurations from './videos/kitchenDoor/durations.json';
 import otterFrameDurations from './videos/otterFrame/durations.json';
 import hedgehogGateDurations from './videos/hedgehogGate/durations.json';
 import owlBasketDurations from './videos/owlBasket/durations.json';
+import hermitPlateDurations from './videos/hermitPlate/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -715,6 +718,7 @@ const kitchenDoor = makeVideo('kitchenDoor', KITCHEN_DOOR, KITCHEN_DOOR_SCENES, 
 const otterFrame = makeVideo('otterFrame', OTTER_FRAME, OTTER_FRAME_SCENES, otterFrameDurations, { credit });
 const hedgehogGate = makeVideo('hedgehogGate', HEDGEHOG_GATE, HEDGEHOG_GATE_SCENES, hedgehogGateDurations, { credit });
 const owlBasket = makeVideo('owlBasket', OWL_BASKET, OWL_BASKET_SCENES, owlBasketDurations, { credit });
+const hermitPlate = makeVideo('hermitPlate', HERMIT_PLATE, HERMIT_PLATE_SCENES, hermitPlateDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -895,6 +899,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="OtterFrame" component={otterFrame.Video} durationInFrames={otterFrame.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="HedgehogGate" component={hedgehogGate.Video} durationInFrames={hedgehogGate.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="OwlBasket" component={owlBasket.Video} durationInFrames={owlBasket.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="HermitPlate" component={hermitPlate.Video} durationInFrames={hermitPlate.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
