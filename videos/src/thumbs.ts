@@ -173,4 +173,5 @@ export const THUMBS: Record<string, Thumb> = {
   foxCourier: { cwe: 'CWE-757', title: '病院の相談が\n空港で丸見え', hook: '強い暗号を持っていたのに', glyph: '🦊', tags: ['180人分', '弱い暗号へ', 'キツネの配達', 'Bluetoothの例'], season: false },
   crowInvite: { cwe: 'CWE-299', title: '鍵を止めたのに\n130軒開いた', hook: '落としたスマホの合鍵', glyph: '🔑', tags: ['貸別荘', '拾った人の合鍵', 'カラスの招待状', 'MongoDBの例'], season: false },
   missingPage: { cwe: 'CWE-354', title: '取り消したのに\n4800万円消えた', hook: '1行だけ捨てられていた', glyph: '🐧', tags: ['水族館', '印は全部本物', '抜けた紙芝居', 'SSHの例'], season: false },
+  elephantErrand: { cwe: 'CWE-441', title: '留守と鍵の場所\n郵便で届いた', hook: '注文したのは他人の箱', glyph: '🐘', tags: ['460軒', '印刷の注文', 'ゾウのお使い', 'クラウドの例'], season: false },
 };
