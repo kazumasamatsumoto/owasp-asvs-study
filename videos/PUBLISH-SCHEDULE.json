@@ -682,5 +682,11 @@
     "video": "cutOnce",
     "cwe": "CWE-182",
     "at": "2027-01-04T06:00:00+09:00"
+  },
+  {
+    "id": "frZJnyOjxSU",
+    "video": "unreadReply",
+    "cwe": "CWE-252",
+    "at": "2027-01-04T18:00:00+09:00"
   }
 ]
