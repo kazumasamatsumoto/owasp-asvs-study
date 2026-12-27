@@ -694,5 +694,11 @@
     "video": "searchPeek",
     "cwe": "CWE-612",
     "at": "2027-01-05T06:00:00+09:00"
+  },
+  {
+    "id": "f9-yLR3Znx8",
+    "video": "nameAnswer",
+    "cwe": "CWE-804",
+    "at": "2027-01-05T18:00:00+09:00"
   }
 ]
