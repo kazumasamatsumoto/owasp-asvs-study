@@ -676,5 +676,11 @@
     "video": "fromLine",
     "cwe": "CWE-290",
     "at": "2027-01-03T18:00:00+09:00"
+  },
+  {
+    "id": "dSyqnK3vihI",
+    "video": "cutOnce",
+    "cwe": "CWE-182",
+    "at": "2027-01-04T06:00:00+09:00"
   }
 ]
