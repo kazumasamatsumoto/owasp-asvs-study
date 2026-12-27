@@ -177,4 +177,5 @@ export const THUMBS: Record<string, Thumb> = {
   kitchenDoor: { cwe: 'CWE-420', title: '5回で止まるのに\n4072回試せた', hook: '旅の積み立てが0円に', glyph: '📞', tags: ['38万6千円', '電話の入り口', 'クマの台所の戸', 'AVideoの例'], season: false },
   otterFrame: { cwe: 'CWE-471', title: 'ねこの広告が\n給付金の罠に', hook: '審査は「合格」のまま', glyph: '💮', tags: ['駅前の大画面', '1,840人', 'カワウソの額ぶち', 'Cursorの例'], season: false },
   hedgehogGate: { cwe: 'CWE-301', title: '合言葉を\n扉が教えた', hook: '貸し倉庫240室が開いた', glyph: '🦔', tags: ['夜中の2時', '聞き返すだけ', 'ハリネズミの歌', 'Windowsの例'], season: false },
+  owlBasket: { cwe: 'CWE-392', title: 'ウイルス0件\n実は見てない', hook: '開けない箱に「検査ずみ」', glyph: '🦉', tags: ['412人が開いた', '合言葉つき', 'フクロウ', 'Tomcatの例'], season: false },
 };
