@@ -700,5 +700,11 @@
     "video": "nameAnswer",
     "cwe": "CWE-804",
     "at": "2027-01-05T18:00:00+09:00"
+  },
+  {
+    "id": "fIfAAhaBOLA",
+    "video": "shortLink",
+    "cwe": "CWE-334",
+    "at": "2027-01-06T06:00:00+09:00"
   }
 ]
