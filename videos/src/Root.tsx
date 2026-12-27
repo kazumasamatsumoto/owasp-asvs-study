@@ -319,6 +319,7 @@ import { SCRIPT as OCCUPIED_SIGN } from './videos/occupiedSign/script';
 import { SCRIPT as COOK_FIRST } from './videos/cookFirst/script';
 import { SCRIPT as POLITE_GOAT } from './videos/politeGoat/script';
 import { SCRIPT as TANUKI_SHOULDERS } from './videos/tanukiShoulders/script';
+import { SCRIPT as HAMSTER_SEEDS } from './videos/hamsterSeeds/script';
 import { SCENES as INTEGER_OVERFLOW_SCENES } from './videos/integerOverflow/Scenes';
 import { SCENES as LDAP_INJECTION_SCENES } from './videos/ldapInjection/Scenes';
 import { SCENES as UNLINKED_PAGE_SCENES } from './videos/unlinkedPage/Scenes';
@@ -408,6 +409,7 @@ import { SCENES as OCCUPIED_SIGN_SCENES } from './videos/occupiedSign/Scenes';
 import { SCENES as COOK_FIRST_SCENES } from './videos/cookFirst/Scenes';
 import { SCENES as POLITE_GOAT_SCENES } from './videos/politeGoat/Scenes';
 import { SCENES as TANUKI_SHOULDERS_SCENES } from './videos/tanukiShoulders/Scenes';
+import { SCENES as HAMSTER_SEEDS_SCENES } from './videos/hamsterSeeds/Scenes';
 import integerOverflowDurations from './videos/integerOverflow/durations.json';
 import ldapInjectionDurations from './videos/ldapInjection/durations.json';
 import unlinkedPageDurations from './videos/unlinkedPage/durations.json';
@@ -497,6 +499,7 @@ import occupiedSignDurations from './videos/occupiedSign/durations.json';
 import cookFirstDurations from './videos/cookFirst/durations.json';
 import politeGoatDurations from './videos/politeGoat/durations.json';
 import tanukiShouldersDurations from './videos/tanukiShoulders/durations.json';
+import hamsterSeedsDurations from './videos/hamsterSeeds/durations.json';
 import { SCRIPT as SESSION_EXPIRATION } from './videos/sessionExpiration/script';
 import { SCENES as SESSION_EXPIRATION_SCENES } from './videos/sessionExpiration/Scenes';
 import sessionExpirationDurations from './videos/sessionExpiration/durations.json';
@@ -679,6 +682,7 @@ const occupiedSign = makeVideo('occupiedSign', OCCUPIED_SIGN, OCCUPIED_SIGN_SCEN
 const cookFirst = makeVideo('cookFirst', COOK_FIRST, COOK_FIRST_SCENES, cookFirstDurations, { credit });
 const politeGoat = makeVideo('politeGoat', POLITE_GOAT, POLITE_GOAT_SCENES, politeGoatDurations, { credit });
 const tanukiShoulders = makeVideo('tanukiShoulders', TANUKI_SHOULDERS, TANUKI_SHOULDERS_SCENES, tanukiShouldersDurations, { credit });
+const hamsterSeeds = makeVideo('hamsterSeeds', HAMSTER_SEEDS, HAMSTER_SEEDS_SCENES, hamsterSeedsDurations, { credit });
 const sessionExpiration = makeVideo('sessionExpiration', SESSION_EXPIRATION, SESSION_EXPIRATION_SCENES, sessionExpirationDurations, { credit });
 const logInjection = makeVideo('logInjection', LOG_INJECTION, LOG_INJECTION_SCENES, logInjectionDurations, { credit });
 
@@ -850,6 +854,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CookFirst" component={cookFirst.Video} durationInFrames={cookFirst.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="PoliteGoat" component={politeGoat.Video} durationInFrames={politeGoat.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="TanukiShoulders" component={tanukiShoulders.Video} durationInFrames={tanukiShoulders.frames} fps={FPS} width={1920} height={1080} />
+    <Composition id="HamsterSeeds" component={hamsterSeeds.Video} durationInFrames={hamsterSeeds.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="SessionExpiration" component={sessionExpiration.Video} durationInFrames={sessionExpiration.frames} fps={FPS} width={1920} height={1080} />
     <Composition id="LogInjection" component={logInjection.Video} durationInFrames={logInjection.frames} fps={FPS} width={1920} height={1080} />
     {Object.entries(THUMBS).map(([id, thumb]) => (
