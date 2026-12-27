@@ -175,4 +175,5 @@ export const THUMBS: Record<string, Thumb> = {
   missingPage: { cwe: 'CWE-354', title: '取り消したのに\n4800万円消えた', hook: '1行だけ捨てられていた', glyph: '🐧', tags: ['水族館', '印は全部本物', '抜けた紙芝居', 'SSHの例'], season: false },
   elephantErrand: { cwe: 'CWE-441', title: '留守と鍵の場所\n郵便で届いた', hook: '注文したのは他人の箱', glyph: '🐘', tags: ['460軒', '印刷の注文', 'ゾウのお使い', 'クラウドの例'], season: false },
   kitchenDoor: { cwe: 'CWE-420', title: '5回で止まるのに\n4072回試せた', hook: '旅の積み立てが0円に', glyph: '📞', tags: ['38万6千円', '電話の入り口', 'クマの台所の戸', 'AVideoの例'], season: false },
+  otterFrame: { cwe: 'CWE-471', title: 'ねこの広告が\n給付金の罠に', hook: '審査は「合格」のまま', glyph: '💮', tags: ['駅前の大画面', '1,840人', 'カワウソの額ぶち', 'Cursorの例'], season: false },
 };
