@@ -1006,5 +1006,11 @@
     "video": "hamsterSeeds",
     "cwe": "CWE-776",
     "at": "2027-01-31T06:00:00+09:00"
+  },
+  {
+    "id": "raPNI76wiT8",
+    "video": "foxCourier",
+    "cwe": "CWE-757",
+    "at": "2027-01-31T18:00:00+09:00"
   }
 ]
