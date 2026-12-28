@@ -982,5 +982,11 @@
     "video": "occupiedSign",
     "cwe": "CWE-412",
     "at": "2027-01-29T06:00:00+09:00"
+  },
+  {
+    "id": "Jfce6crLmxM",
+    "video": "cookFirst",
+    "cwe": "CWE-408",
+    "at": "2027-01-29T18:00:00+09:00"
   }
 ]
