@@ -838,5 +838,11 @@
     "video": "sameShelf",
     "cwe": "CWE-407",
     "at": "2027-01-17T06:00:00+09:00"
+  },
+  {
+    "id": "L1E358wgmzE",
+    "video": "sameCloset",
+    "cwe": "CWE-521",
+    "at": "2027-01-17T18:00:00+09:00"
   }
 ]
