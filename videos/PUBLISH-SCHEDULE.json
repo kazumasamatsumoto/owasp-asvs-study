@@ -892,5 +892,11 @@
     "video": "samePaper",
     "cwe": "CWE-595",
     "at": "2027-01-21T18:00:00+09:00"
+  },
+  {
+    "id": "tQJnzNISqC0",
+    "video": "earlyExit",
+    "cwe": "CWE-483",
+    "at": "2027-01-22T06:00:00+09:00"
   }
 ]
