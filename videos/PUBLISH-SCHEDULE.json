@@ -1036,5 +1036,11 @@
     "video": "kitchenDoor",
     "cwe": "CWE-420",
     "at": "2027-02-02T18:00:00+09:00"
+  },
+  {
+    "id": "_moxdEDcEfQ",
+    "video": "otterFrame",
+    "cwe": "CWE-471",
+    "at": "2027-02-03T06:00:00+09:00"
   }
 ]
