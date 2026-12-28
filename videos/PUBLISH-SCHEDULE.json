@@ -904,5 +904,11 @@
     "video": "unwipedBoard",
     "cwe": "CWE-456",
     "at": "2027-01-22T18:00:00+09:00"
+  },
+  {
+    "id": "S9cj3qz08WY",
+    "video": "bothWrong",
+    "cwe": "CWE-480",
+    "at": "2027-01-23T06:00:00+09:00"
   }
 ]
