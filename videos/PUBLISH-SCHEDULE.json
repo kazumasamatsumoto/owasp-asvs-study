@@ -862,5 +862,11 @@
     "video": "obedientWaiter",
     "cwe": "CWE-470",
     "at": "2027-01-19T06:00:00+09:00"
+  },
+  {
+    "id": "tJR4xobs9vE",
+    "video": "anyPaper",
+    "cwe": "CWE-704",
+    "at": "2027-01-19T18:00:00+09:00"
   }
 ]
