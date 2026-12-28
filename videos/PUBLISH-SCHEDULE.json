@@ -934,5 +934,11 @@
     "video": "purpleYen",
     "cwe": "CWE-1284",
     "at": "2027-01-25T06:00:00+09:00"
+  },
+  {
+    "id": "UTsSI7h4udA",
+    "video": "jokerCard",
+    "cwe": "CWE-155",
+    "at": "2027-01-25T18:00:00+09:00"
   }
 ]
