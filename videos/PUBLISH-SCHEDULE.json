@@ -868,5 +868,11 @@
     "video": "anyPaper",
     "cwe": "CWE-704",
     "at": "2027-01-19T18:00:00+09:00"
+  },
+  {
+    "id": "qfaXQh-FBvk",
+    "video": "cancelBuys",
+    "cwe": "CWE-783",
+    "at": "2027-01-20T06:00:00+09:00"
   }
 ]
