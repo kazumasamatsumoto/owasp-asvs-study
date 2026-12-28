@@ -766,5 +766,11 @@
     "video": "farRuler",
     "cwe": "CWE-681",
     "at": "2027-01-11T06:00:00+09:00"
+  },
+  {
+    "id": "ToR7lF0Ib8I",
+    "video": "openedDoor",
+    "cwe": "CWE-650",
+    "at": "2027-01-11T18:00:00+09:00"
   }
 ]
