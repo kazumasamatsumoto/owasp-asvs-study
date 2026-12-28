@@ -826,5 +826,11 @@
     "video": "octopusTaxi",
     "cwe": "CWE-1389",
     "at": "2027-01-16T06:00:00+09:00"
+  },
+  {
+    "id": "bSr-3Hc_Yv8",
+    "video": "fullDoorbell",
+    "cwe": "CWE-779",
+    "at": "2027-01-16T18:00:00+09:00"
   }
 ]
