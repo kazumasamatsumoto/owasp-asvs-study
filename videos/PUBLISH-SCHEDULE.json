@@ -1042,5 +1042,11 @@
     "video": "otterFrame",
     "cwe": "CWE-471",
     "at": "2027-02-03T06:00:00+09:00"
+  },
+  {
+    "id": "6LzTRzamLXg",
+    "video": "hedgehogGate",
+    "cwe": "CWE-301",
+    "at": "2027-02-03T18:00:00+09:00"
   }
 ]
