@@ -1012,5 +1012,11 @@
     "video": "foxCourier",
     "cwe": "CWE-757",
     "at": "2027-01-31T18:00:00+09:00"
+  },
+  {
+    "id": "-xiCVwfRtUQ",
+    "video": "crowInvite",
+    "cwe": "CWE-299",
+    "at": "2027-02-01T06:00:00+09:00"
   }
 ]
