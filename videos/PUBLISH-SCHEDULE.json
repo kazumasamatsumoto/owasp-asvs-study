@@ -856,5 +856,11 @@
     "video": "mailedPassword",
     "cwe": "CWE-257",
     "at": "2027-01-18T18:00:00+09:00"
+  },
+  {
+    "id": "nyMCYIGGmgk",
+    "video": "obedientWaiter",
+    "cwe": "CWE-470",
+    "at": "2027-01-19T06:00:00+09:00"
   }
 ]
