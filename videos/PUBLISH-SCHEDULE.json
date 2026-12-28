@@ -922,5 +922,11 @@
     "video": "twoSpellings",
     "cwe": "CWE-180",
     "at": "2027-01-24T06:00:00+09:00"
+  },
+  {
+    "id": "vHmGLcpDeK8",
+    "video": "obeyedLetter",
+    "cwe": "CWE-150",
+    "at": "2027-01-24T18:00:00+09:00"
   }
 ]
