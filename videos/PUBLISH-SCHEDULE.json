@@ -1018,5 +1018,11 @@
     "video": "crowInvite",
     "cwe": "CWE-299",
     "at": "2027-02-01T06:00:00+09:00"
+  },
+  {
+    "id": "Ho7wllHQfaM",
+    "video": "missingPage",
+    "cwe": "CWE-354",
+    "at": "2027-02-01T18:00:00+09:00"
   }
 ]
