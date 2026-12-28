@@ -850,5 +850,11 @@
     "video": "spareKey",
     "cwe": "CWE-266",
     "at": "2027-01-18T06:00:00+09:00"
+  },
+  {
+    "id": "8aqDBMnUEyc",
+    "video": "mailedPassword",
+    "cwe": "CWE-257",
+    "at": "2027-01-18T18:00:00+09:00"
   }
 ]
