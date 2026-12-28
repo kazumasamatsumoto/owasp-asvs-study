@@ -808,5 +808,11 @@
     "video": "zeroStations",
     "cwe": "CWE-253",
     "at": "2027-01-14T18:00:00+09:00"
+  },
+  {
+    "id": "jgKu6b-wggQ",
+    "video": "fiveFingers",
+    "cwe": "CWE-193",
+    "at": "2027-01-15T06:00:00+09:00"
   }
 ]
