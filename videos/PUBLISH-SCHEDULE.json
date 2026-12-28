@@ -1048,5 +1048,11 @@
     "video": "hedgehogGate",
     "cwe": "CWE-301",
     "at": "2027-02-03T18:00:00+09:00"
+  },
+  {
+    "id": "280fET5mtE8",
+    "video": "owlBasket",
+    "cwe": "CWE-392",
+    "at": "2027-02-04T06:00:00+09:00"
   }
 ]
