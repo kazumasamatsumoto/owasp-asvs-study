@@ -946,5 +946,11 @@
     "video": "commaName",
     "cwe": "CWE-140",
     "at": "2027-01-26T06:00:00+09:00"
+  },
+  {
+    "id": "3CV2PvNtuFg",
+    "video": "oneCard",
+    "cwe": "CWE-375",
+    "at": "2027-01-26T18:00:00+09:00"
   }
 ]
