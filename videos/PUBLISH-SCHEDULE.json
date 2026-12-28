@@ -718,5 +718,11 @@
     "video": "toEveryone",
     "cwe": "CWE-201",
     "at": "2027-01-07T06:00:00+09:00"
+  },
+  {
+    "id": "nSJOqHdEzfw",
+    "video": "replyForever",
+    "cwe": "CWE-835",
+    "at": "2027-01-07T18:00:00+09:00"
   }
 ]
