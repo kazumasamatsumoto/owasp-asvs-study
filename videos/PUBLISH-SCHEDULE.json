@@ -952,5 +952,11 @@
     "video": "oneCard",
     "cwe": "CWE-375",
     "at": "2027-01-26T18:00:00+09:00"
+  },
+  {
+    "id": "xLCedStRp1k",
+    "video": "kimonoSign",
+    "cwe": "CWE-694",
+    "at": "2027-01-27T06:00:00+09:00"
   }
 ]
