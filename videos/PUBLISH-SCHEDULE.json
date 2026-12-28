@@ -790,5 +790,11 @@
     "video": "scissorsTape",
     "cwe": "CWE-833",
     "at": "2027-01-13T06:00:00+09:00"
+  },
+  {
+    "id": "1vO2rsFrpCA",
+    "video": "roundShelf",
+    "cwe": "CWE-129",
+    "at": "2027-01-13T18:00:00+09:00"
   }
 ]
