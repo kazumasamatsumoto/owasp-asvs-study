@@ -802,5 +802,11 @@
     "video": "nestedDolls",
     "cwe": "CWE-674",
     "at": "2027-01-14T06:00:00+09:00"
+  },
+  {
+    "id": "mv0cXmfExu4",
+    "video": "zeroStations",
+    "cwe": "CWE-253",
+    "at": "2027-01-14T18:00:00+09:00"
   }
 ]
