@@ -814,5 +814,11 @@
     "video": "fiveFingers",
     "cwe": "CWE-193",
     "at": "2027-01-15T06:00:00+09:00"
+  },
+  {
+    "id": "bnz0Bfp3o4c",
+    "video": "copyMachine",
+    "cwe": "CWE-281",
+    "at": "2027-01-15T18:00:00+09:00"
   }
 ]
