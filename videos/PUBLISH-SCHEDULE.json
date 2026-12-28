@@ -976,5 +976,11 @@
     "video": "beefTag",
     "cwe": "CWE-1288",
     "at": "2027-01-28T18:00:00+09:00"
+  },
+  {
+    "id": "K_03pxBYQ4I",
+    "video": "occupiedSign",
+    "cwe": "CWE-412",
+    "at": "2027-01-29T06:00:00+09:00"
   }
 ]
