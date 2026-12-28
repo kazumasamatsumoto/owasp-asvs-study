@@ -712,5 +712,11 @@
     "video": "unreturnedPen",
     "cwe": "CWE-460",
     "at": "2027-01-06T18:00:00+09:00"
+  },
+  {
+    "id": "Li542KZNoSw",
+    "video": "toEveryone",
+    "cwe": "CWE-201",
+    "at": "2027-01-07T06:00:00+09:00"
   }
 ]
