@@ -736,5 +736,11 @@
     "video": "openedEarly",
     "cwe": "CWE-323",
     "at": "2027-01-08T18:00:00+09:00"
+  },
+  {
+    "id": "lNB1MKA30I4",
+    "video": "cutOffAddress",
+    "cwe": "CWE-359",
+    "at": "2027-01-09T06:00:00+09:00"
   }
 ]
