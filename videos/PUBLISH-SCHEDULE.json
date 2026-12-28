@@ -820,5 +820,11 @@
     "video": "copyMachine",
     "cwe": "CWE-281",
     "at": "2027-01-15T18:00:00+09:00"
+  },
+  {
+    "id": "lgwwxjEeixc",
+    "video": "octopusTaxi",
+    "cwe": "CWE-1389",
+    "at": "2027-01-16T06:00:00+09:00"
   }
 ]
