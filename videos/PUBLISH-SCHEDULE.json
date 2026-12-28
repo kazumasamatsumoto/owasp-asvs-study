@@ -940,5 +940,11 @@
     "video": "jokerCard",
     "cwe": "CWE-155",
     "at": "2027-01-25T18:00:00+09:00"
+  },
+  {
+    "id": "DiCBDHbHDcM",
+    "video": "commaName",
+    "cwe": "CWE-140",
+    "at": "2027-01-26T06:00:00+09:00"
   }
 ]
