@@ -988,5 +988,11 @@
     "video": "cookFirst",
     "cwe": "CWE-408",
     "at": "2027-01-29T18:00:00+09:00"
+  },
+  {
+    "id": "9iUnUBF3tp4",
+    "video": "politeGoat",
+    "cwe": "CWE-184",
+    "at": "2027-01-30T06:00:00+09:00"
   }
 ]
