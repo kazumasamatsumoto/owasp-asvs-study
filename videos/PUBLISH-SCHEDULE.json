@@ -994,5 +994,11 @@
     "video": "politeGoat",
     "cwe": "CWE-184",
     "at": "2027-01-30T06:00:00+09:00"
+  },
+  {
+    "id": "ygNBsBr7kEo",
+    "video": "tanukiShoulders",
+    "cwe": "CWE-268",
+    "at": "2027-01-30T18:00:00+09:00"
   }
 ]
