@@ -874,5 +874,11 @@
     "video": "cancelBuys",
     "cwe": "CWE-783",
     "at": "2027-01-20T06:00:00+09:00"
+  },
+  {
+    "id": "LDb3hL_AQU8",
+    "video": "deadSwitch",
+    "cwe": "CWE-447",
+    "at": "2027-01-20T18:00:00+09:00"
   }
 ]
