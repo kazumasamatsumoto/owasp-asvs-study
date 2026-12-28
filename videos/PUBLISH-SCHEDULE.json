@@ -832,5 +832,11 @@
     "video": "fullDoorbell",
     "cwe": "CWE-779",
     "at": "2027-01-16T18:00:00+09:00"
+  },
+  {
+    "id": "CC3P8u8y6_A",
+    "video": "sameShelf",
+    "cwe": "CWE-407",
+    "at": "2027-01-17T06:00:00+09:00"
   }
 ]
