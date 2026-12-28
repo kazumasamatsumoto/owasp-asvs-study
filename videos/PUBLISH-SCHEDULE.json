@@ -1000,5 +1000,11 @@
     "video": "tanukiShoulders",
     "cwe": "CWE-268",
     "at": "2027-01-30T18:00:00+09:00"
+  },
+  {
+    "id": "OeFXJ8F8fMg",
+    "video": "hamsterSeeds",
+    "cwe": "CWE-776",
+    "at": "2027-01-31T06:00:00+09:00"
   }
 ]
