@@ -970,5 +970,11 @@
     "video": "parrotReturn",
     "cwe": "CWE-1341",
     "at": "2027-01-28T06:00:00+09:00"
+  },
+  {
+    "id": "CZCwx5wNLJ4",
+    "video": "beefTag",
+    "cwe": "CWE-1288",
+    "at": "2027-01-28T18:00:00+09:00"
   }
 ]
