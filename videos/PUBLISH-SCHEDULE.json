@@ -724,5 +724,11 @@
     "video": "replyForever",
     "cwe": "CWE-835",
     "at": "2027-01-07T18:00:00+09:00"
+  },
+  {
+    "id": "Z7HutNsrXpg",
+    "video": "reusedNumber",
+    "cwe": "CWE-226",
+    "at": "2027-01-08T06:00:00+09:00"
   }
 ]
