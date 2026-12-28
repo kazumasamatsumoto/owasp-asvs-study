@@ -706,5 +706,11 @@
     "video": "shortLink",
     "cwe": "CWE-334",
     "at": "2027-01-06T06:00:00+09:00"
+  },
+  {
+    "id": "m5YrSzfGfLI",
+    "video": "unreturnedPen",
+    "cwe": "CWE-460",
+    "at": "2027-01-06T18:00:00+09:00"
   }
 ]
