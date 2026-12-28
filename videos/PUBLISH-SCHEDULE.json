@@ -928,5 +928,11 @@
     "video": "obeyedLetter",
     "cwe": "CWE-150",
     "at": "2027-01-24T18:00:00+09:00"
+  },
+  {
+    "id": "JEbMa8q-Egs",
+    "video": "purpleYen",
+    "cwe": "CWE-1284",
+    "at": "2027-01-25T06:00:00+09:00"
   }
 ]
