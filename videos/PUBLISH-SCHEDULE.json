@@ -1030,5 +1030,11 @@
     "video": "elephantErrand",
     "cwe": "CWE-441",
     "at": "2027-02-02T06:00:00+09:00"
+  },
+  {
+    "id": "lzZLXYwxK-0",
+    "video": "kitchenDoor",
+    "cwe": "CWE-420",
+    "at": "2027-02-02T18:00:00+09:00"
   }
 ]
